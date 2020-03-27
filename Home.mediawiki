@@ -8,6 +8,7 @@
 電量的原始Github地址：[https://github.com/dianliang233/minecraft-lzh]。這裏用於資源包發布的事宜。請fork後提交pull requests以獲得Collaborator權限。
 
 == 方块 ==
+注：带灰色背景的方块没有物品形式。
 {| class="wikitable stikitable sortable"
 ! 方块 !! ID
 |-
@@ -86,7 +87,7 @@
 | height="32px"|  終界巖 
 | <code>end_stone</code>
 |-
-| height="32px"|  [[黑曜石]]
+| height="32px"|  黑曜石
 | <code>obsidian</code>
 |-
 | height="32px"|  基巖 
@@ -278,10 +279,10 @@
 | height="32px"|  黯柞葉 
 | <code>dark_oak_leaves</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[火]] 
+| style="background-color: #D3D3D3;" height="32px"|  火 
 | style="background-color: #D3D3D3;"| <code>fire</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[水]] 
+| style="background-color: #D3D3D3;" height="32px"|  水 
 | style="background-color: #D3D3D3;" | <code>water</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  氣柱 
@@ -290,13 +291,13 @@
 | style="background-color: #D3D3D3;" height="32px"|  熔巖 
 | style="background-color: #D3D3D3;" | <code>lava</code>
 |-
-| height="32px"|  [[雪]]
+| height="32px"|  雪
 | <code>snow</code>
 |-
 | height="32px"|  雪塊
 | <code>snow_block</code>
 |-
-| height="32px"|  [[冰]]
+| height="32px"|  冰
 | <code>ice</code>
 |-
 | height="32px"|  壓冰
@@ -305,7 +306,7 @@
 | height="32px"|  藍冰
 | <code>blue_ice</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[霜冰]]
+| style="background-color: #D3D3D3;" height="32px"|  霜冰
 | style="background-color: #D3D3D3;"| <code>frosted_ice</code>
 |-
 | height="32px"|  石英礦 
@@ -431,16 +432,16 @@
 |  燈
 | 
 |-
-| height="32px"|  [[南瓜灯]] 
+| height="32px"|  南瓜灯 
 | <code>jack_o_lantern</code> 
 |-
-| height="32px"|  [[荧石]] 
+| height="32px"|  荧石 
 | <code>glowstone</code>
 |-
 | height="32px"|  海磷燈
 | <code>sea_lantern</code>
 |-
-| height="32px"|  [[末地烛]]
+| height="32px"|  末地烛
 | <code>end_rod</code>
 |-
 | height="32px"|  界伏盒
@@ -500,10 +501,10 @@
 | height="32px"|  匣 
 | <code>chest</code>
 |-
-| height="32px"|  [[漏斗]]
+| height="32px"|  漏斗
 | <code>hopper</code>
 |-
-| height="32px"|  [[书架]]
+| height="32px"|  书架
 | <code>bookshelf</code>
 |-
 | height="32px"|  鍋
@@ -512,25 +513,25 @@
 | height="32px"|  留聲機 
 | <code>jukebox</code>
 |-
-|  [[堆肥桶]]
+|  堆肥桶
 | 
 |-
-|  [[木桶]]
+|  木桶
 | 
 |-
-| height="32px"|  [[工作台]] 
+| height="32px"|  工作台 
 | <code>crafting_table</code>
 |-
 | height="32px"|  爐 
 | <code>furnace</code>
 |-
-| height="32px"|  [[酿造台]]
+| height="32px"|  酿造台
 | <code>brewing_stand</code>
 |-
 | height="32px"|  施術台 
 | <code>enchanting_table</code>
 |-
-|  [[织布机]]
+|  织布机
 | 
 |-
 |  煙爐
@@ -539,22 +540,22 @@
 |  高爐
 | 
 |-
-|  [[制图台]]
+|  制图台
 | 
 |-
-|  [[制箭台]]
+|  制箭台
 | 
 |-
 |  錯
 | 
 |-
-|  [[讲台]]
+|  讲台
 | 
 |-
-|  [[锻造台]]
+|  锻造台
 | 
 |-
-|  [[切石机]]
+|  切石机
 | 
 |-
 | height="32px"|  白絨 
@@ -809,7 +810,7 @@
 | style="background-color: #D3D3D3;" height="32px"|  壁中紅石炬
 | style="background-color: #D3D3D3;" | <code>redstone_wall_torch</code>
 |-
-| height="32px"|  [[拉杆]] 
+| height="32px"|  拉杆 
 | <code>lever</code>
 |-
 | height="32px"|  石质压力板 
@@ -864,50 +865,50 @@
 | height="32px"|  機關匣
 | <code>trapped_chest</code>
 |-
-| height="32px"|  [[绊线钩]] 
+| height="32px"|  绊线钩 
 | <code>tripwire_hook</code> 
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[绊线]]
+| style="background-color: #D3D3D3;" height="32px"|  绊线
 | style="background-color: #D3D3D3;"| <code>tripwire</code>
 |-
-| height="32px"|  [[探测铁轨]] 
+| height="32px"|  探测铁轨 
 | <code>detector_rail</code>
 |-
-| height="32px"|  [[侦测器]]
+| height="32px"|  侦测器
 | <code>observer</code>
 |-
-| height="32px"|  [[阳光传感器]] 
+| height="32px"|  阳光传感器 
 | <code>daylight_detector</code>
 
 |-
-| height="32px"|  [[红石中继器]]
+| height="32px"|  红石中继器
 | <code>repeater</code>
 |-
-| height="32px"|  [[红石比较器]]
+| height="32px"|  红石比较器
 | <code>comparator</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  紅石粉 
 | style="background-color: #D3D3D3;"| <code>redstone_wire</code>
 |-
-| height="32px"|  [[发射器]] 
+| height="32px"|  发射器 
 | <code>dispenser</code>
 |-
-| height="32px"|  [[投掷器]] 
+| height="32px"|  投掷器 
 | <code>dropper</code>
 |-
-| height="32px"|  [[音符盒]] 
+| height="32px"|  音符盒 
 | <code>note_block</code>
 |-
-| height="32px"|  [[充能铁轨]] 
+| height="32px"|  充能铁轨 
 | <code>powered_rail</code>
 |-
-| height="32px"|  [[激活铁轨]] 
+| height="32px"|  激活铁轨 
 | <code>activator_rail</code>
 |-
 | height="32px"|  粘性活塞 
 | <code>sticky_piston</code>
 |-
-| height="32px"|  [[活塞]] 
+| height="32px"|  活塞 
 | <code>piston</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  活塞头 
@@ -919,7 +920,7 @@
 | height="32px"|  紅石燈 
 | <code>redstone_lamp</code>
 |-
-| height="32px"|  [[铁栏杆]] 
+| height="32px"|  铁栏杆 
 | <code>iron_bars</code>
 |-
 | height="32px"|  橡木栅栏 
@@ -1633,7 +1634,7 @@
 | height="32px"|  高草 
 | <code>tall_grass</code>
 |-
-| height="32px"|  [[蕨]] 
+| height="32px"|  蕨 
 | <code>fern</code>
 |-
 | height="32px"|  大蕨
@@ -1642,34 +1643,34 @@
 | height="32px"|  死木 
 | <code>dead_bush</code>
 |-
-| height="32px"|  [[仙人掌]] 
+| height="32px"|  仙人掌 
 | <code>cactus</code>
 |-
-| style="background-color: #D3D3D3;"|  [[甜浆果丛]]
+| style="background-color: #D3D3D3;"|  甜浆果丛
 | style="background-color: #D3D3D3;"| 
 |-
-| height="32px"|  [[海草]] 
+| height="32px"|  海草 
 | <code>seagrass</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  高海草 
 | style="background-color: #D3D3D3;" | <code>tall_seagrass</code> 
 |-
-| height="32px"|  [[海带]]
+| height="32px"|  海带
 | <code>kelp</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  海带植物
 | style="background-color: #D3D3D3;"| <code>kelp_plant</code>
 |-
-| height="32px"|  [[海泡菜]] 
+| height="32px"|  海泡菜 
 | <code>sea_pickle</code>
 |-
-| height="32px"|  [[地狱疣]]
+| height="32px"|  地狱疣
 | <code>nether_wart</code>
 |-
-| height="32px"|  [[紫颂植物]]
+| height="32px"|  紫颂植物
 | <code>chorus_plant</code>
 |-
-| height="32px"|  [[紫颂花]]
+| height="32px"|  紫颂花
 | <code>chorus_flower</code>
 |-
 | height="32px"|  蒲公英
@@ -1738,7 +1739,7 @@
 | height="32px"|  蘑菇柄 
 | <code>mushroom_stem</code>
 |-
-| height="32px"|  [[花盆]]
+| height="32px"|  花盆
 | <code>flower_pot</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  虞美人盆栽
@@ -1831,13 +1832,13 @@
 | height="32px"|  瓜 
 | <code>melon</code>
 |-
-| height="32px"|  [[南瓜]] 
+| height="32px"|  南瓜 
 | <code>pumpkin</code>
 |-
-| height="32px"|  [[雕刻过的南瓜]] 
+| height="32px"|  雕刻过的南瓜 
 | <code>carved_pumpkin</code>
 |-
-| height="32px"|  [[甘蔗]]
+| height="32px"|  甘蔗
 | <code>sugar_cane</code>
 |-
 |  竹
@@ -1846,22 +1847,22 @@
 | style="background-color: #D3D3D3;" |  笋
 | style="background-color: #D3D3D3;" | 
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[胡萝卜]]
+| style="background-color: #D3D3D3;" height="32px"|  胡萝卜
 | style="background-color: #D3D3D3;"| <code>carrots</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[甜菜]]
+| style="background-color: #D3D3D3;" height="32px"|  甜菜
 | style="background-color: #D3D3D3;"| <code>beetroots</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  小麦
 | style="background-color: #D3D3D3;"| <code>wheat</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[马铃薯]]
+| style="background-color: #D3D3D3;" height="32px"|  马铃薯
 | style="background-color: #D3D3D3;"| <code>potatoes</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[可可果]]
+| style="background-color: #D3D3D3;" height="32px"|  可可果
 | style="background-color: #D3D3D3;"| <code>cocoa</code>
 |-
-| height="32px"|  [[蛋糕]]
+| height="32px"|  蛋糕
 | <code>cake</code>
 |-
 | height="32px"|  髑顱
@@ -1894,7 +1895,7 @@
 | style="background-color: #D3D3D3;" height="32px"|  壁中苦力怕之首
 | style="background-color: #D3D3D3;"| <code>creeper_wall_head</code>
 |-
-| height="32px"|  [[龍首]]
+| height="32px"|  龍首
 | <code>dragon_head</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  壁中龍首
@@ -1999,10 +2000,10 @@
 |  鐘
 | 
 |-
-| height="32px"|  [[刷怪箱]]
+| height="32px"|  刷怪箱
 | <code>spawner</code>
 |-
-| height="32px"|  [[潮涌核心]]
+| height="32px"|  潮涌核心
 | <code>conduit</code>
 |-
 | style="background-color: #D3D3D3;" height="32px"|  下界門
@@ -2011,13 +2012,13 @@
 | style="background-color: #D3D3D3;" height="32px"|  終界門
 | style="background-color: #D3D3D3;"| <code>end_portal</code>
 |-
-| style="background-color: #D3D3D3;" height="32px"|  [[末地折跃门方块]]
+| style="background-color: #D3D3D3;" height="32px"|  末地折跃门方块
 | style="background-color: #D3D3D3;"| <code>end_gateway</code>
 |-
 | height="32px"|  終界門框 
 | <code>end_portal_frame</code>
 |-
-| height="32px"|  [[信标]]
+| height="32px"|  信标
 | <code>beacon</code>
 |-
 | height="32px"|  命令塊
@@ -2029,13 +2030,13 @@
 | height="32px"|  循環命令塊
 | <code>repeating_command_block</code>
 |-
-| height="32px"|  [[结构方块]]
+| height="32px"|  结构方块
 | <code>structure_block</code>
 |-
 | height="32px"|  结构空位
 | <code>structure_void</code>
 |-
-|  [[拼图方块]]
+|  拼图方块
 | 
 |-
 | height="32px"|  障
@@ -2048,13 +2049,13 @@
 {| class="wikitable stikitable sortable"
 ! 流体 !! ID
 |-
-|  [[水]]
+|  水
 | <code>water</code>
 |-
 |  流动的水
 | <code>flowing_water</code>
 |-
-|  [[熔岩]]
+|  熔岩
 | <code>lava</code>
 |-
 |  流动的熔岩
@@ -2206,16 +2207,16 @@
 | height="32px" |  龜殼
 | <code>turtle_helmet</code>
 |-
-| height="32px" |  [[鱗甲]]
+| height="32px" |  鱗甲
 | <code>scute</code>
 |-
-| height="32px" |  [[打火石]]
+| height="32px" |  打火石
 | <code>flint_and_steel</code>
 |-
-| height="32px" |  [[弓]]
+| height="32px" |  弓
 | <code>bow</code>
 |-
-| height="32px" |  [[箭]]
+| height="32px" |  箭
 | <code>arrow</code>
 |-
 | height="32px" |  蘋果
@@ -2230,19 +2231,19 @@
 | height="32px" |  金剛石
 | <code>diamond</code>
 |-
-| height="32px" |  [[铁锭]]
+| height="32px" |  铁锭
 | <code>iron_ingot</code>
 |-
-| height="32px" |  [[金锭]]
+| height="32px" |  金锭
 | <code>gold_ingot</code>
 |-
-| height="32px" |  [[木棍]]
+| height="32px" |  木棍
 | <code>stick</code>
 |-
-| height="32px" |  [[碗]]
+| height="32px" |  碗
 | <code>bowl</code>
 |-
-| height="32px" |  [[蘑菇煲]]
+| height="32px" |  蘑菇煲
 | <code>mushroom_stew</code>
 |-
 | height="32px" |  絲
@@ -2254,22 +2255,22 @@
 | height="32px" |  火藥
 | <code>gunpowder</code>
 |-
-| height="32px" |  [[小麦种子]]
+| height="32px" |  小麦种子
 | <code>wheat_seeds</code>
 |-
-| height="32px" |  [[小麦]]
+| height="32px" |  小麦
 | <code>wheat</code>
 |-
-| height="32px" |  [[面包]]
+| height="32px" |  面包
 | <code>bread</code>
 |-
-| height="32px" |  [[燧石]]
+| height="32px" |  燧石
 | <code>flint</code>
 |-
-| height="32px" |  [[生猪排]]
+| height="32px" |  生猪排
 | <code>porkchop</code>
 |-
-| height="32px" |  [[熟猪排]]
+| height="32px" |  熟猪排
 | <code>cooked_porkchop</code>
 |-
 | height="32px" |  畫
@@ -2281,28 +2282,28 @@
 | height="32px" |  術式金蘋果
 | <code>enchanted_golden_apple</code>
 |-
-| height="32px" |  [[桶]]
+| height="32px" |  桶
 | <code>bucket</code>
 |-
-| height="32px" |  [[水桶]]
+| height="32px" |  水桶
 | <code>water_bucket</code>
 |-
-| height="32px" |  [[熔岩桶]]
+| height="32px" |  熔岩桶
 | <code>lava_bucket</code>
 |-
-| height="32px" |  [[牛奶桶]]
+| height="32px" |  牛奶桶
 | <code>milk_bucket</code>
 |-
-| height="32px" |  [[矿车]]
+| height="32px" |  矿车
 | <code>minecart</code>
 |-
-| height="32px" |  [[鞍]]
+| height="32px" |  鞍
 | <code>saddle</code>
 |-
 | height="32px" |  紅石粉
 | <code>redstone</code>
 |-
-| height="32px" |  [[雪球]]
+| height="32px" |  雪球
 | <code>snowball</code>
 |-
 | height="32px" |  橡木舟
@@ -2344,10 +2345,10 @@
 | height="32px" |  陶土
 | <code>clay_ball</code>
 |-
-| height="32px" |  [[甘蔗]]
+| height="32px" |  甘蔗
 | <code>sugar_cane</code>
 |-
-| height="32px" |  [[海带]]
+| height="32px" |  海带
 | <code>kelp</code>
 |-
 | height="32px" |  紙
@@ -2356,22 +2357,22 @@
 | height="32px" |  書
 | <code>book</code>
 |-
-| height="32px" |  [[粘液球]]
+| height="32px" |  粘液球
 | <code>slime_ball</code>
 |-
-| height="32px" |  [[运输矿车]]
+| height="32px" |  运输矿车
 | <code>chest_minecart</code>
 |-
-| height="32px" |  [[动力矿车]]
+| height="32px" |  动力矿车
 | <code>furnace_minecart</code>
 |-
-| height="32px" |  [[TNT矿车]]
+| height="32px" |  TNT矿车
 | <code>tnt_minecart</code>
 |-
-| height="32px" |  [[漏斗矿车]]
+| height="32px" |  漏斗矿车
 | <code>hopper_minecart</code>
 |-
-| height="32px" |  [[命令方块矿车]]
+| height="32px" |  命令方块矿车
 | <code>command_block_minecart</code>
 |-
 | height="32px" |  卵
@@ -2380,157 +2381,157 @@
 | height="32px" |  司南
 | <code>compass</code>
 |-
-| height="32px" |  [[钓鱼竿]]
+| height="32px" |  钓鱼竿
 | <code>fishing_rod</code>
 |-
 | height="32px" |  表
 | <code>clock</code>
 |-
-| height="32px" |  [[荧石粉]]
+| height="32px" |  荧石粉
 | <code>glowstone_dust</code>
 |-
-| height="32px" |  [[生鳕鱼]]
+| height="32px" |  生鳕鱼
 | <code>cod</code>
 |-
-| height="32px" |  [[生鲑鱼]]
+| height="32px" |  生鲑鱼
 | <code>salmon</code>
 |-
-| height="32px" |  [[热带鱼]]
+| height="32px" |  热带鱼
 | <code>tropical_fish</code>
 |-
-| height="32px" |  [[河豚]]
+| height="32px" |  河豚
 | <code>pufferfish</code>
 |-
-| height="32px" |  [[熟鳕鱼]]
+| height="32px" |  熟鳕鱼
 | <code>cooked_cod</code>
 |-
-| height="32px" |  [[熟鲑鱼]]
+| height="32px" |  熟鲑鱼
 | <code>cooked_salmon</code>
 |-
-| height="32px" |  [[墨囊]]
+| height="32px" |  墨囊
 | <code>ink_sac</code>
 |-
-|  [[红色染料]]
+|  红色染料
 | 
 |-
-|  [[绿色染料]]
+|  绿色染料
 | 
 |-
-| height="32px" |  [[可可豆]]
+| height="32px" |  可可豆
 | <code>cocoa_beans</code>
 |-
-| height="32px" |  [[青金石]]
+| height="32px" |  青金石
 | <code>lapis_lazuli</code>
 |-
-| height="32px" |  [[紫色染料]]
+| height="32px" |  紫色染料
 | <code>purple_dye</code>
 |-
-| height="32px" |  [[青色染料]]
+| height="32px" |  青色染料
 | <code>cyan_dye</code>
 |-
-| height="32px" |  [[淡灰色染料]]
+| height="32px" |  淡灰色染料
 | <code>light_gray_dye</code>
 |-
-| height="32px" |  [[灰色染料]]
+| height="32px" |  灰色染料
 | <code>gray_dye</code>
 |-
-| height="32px" |  [[粉红色染料]]
+| height="32px" |  粉红色染料
 | <code>pink_dye</code>
 |-
-| height="32px" |  [[黄绿色染料]]
+| height="32px" |  黄绿色染料
 | <code>lime_dye</code>
 |-
-|  [[黄色染料]]
+|  黄色染料
 | 
 |-
-| height="32px" |  [[淡蓝色染料]]
+| height="32px" |  淡蓝色染料
 | <code>light_blue_dye</code>
 |-
-| height="32px" |  [[品红色染料]]
+| height="32px" |  品红色染料
 | <code>magenta_dye</code>
 |-
-| height="32px" |  [[橙色染料]]
+| height="32px" |  橙色染料
 | <code>orange_dye</code>
 |-
-| height="32px" |  [[骨粉]]
+| height="32px" |  骨粉
 | <code>bone_meal</code>
 |-
-|  [[蓝色染料]]
+|  蓝色染料
 | 
 |-
-|  [[棕色染料]]
+|  棕色染料
 | 
 |-
-|  [[黑色染料]]
+|  黑色染料
 | 
 |-
-|  [[白色染料]]
+|  白色染料
 | 
 |-
-| height="32px" |  [[骨头]]
+| height="32px" |  骨头
 | <code>bone</code>
 |-
-| height="32px" |  [[糖]]
+| height="32px" |  糖
 | <code>sugar</code>
 |-
-| height="32px" |  [[曲奇]]
+| height="32px" |  曲奇
 | <code>cookie</code>
 |-
-| height="32px" |  [[剪刀]]
+| height="32px" |  剪刀
 | <code>shears</code>
 |-
-| height="32px" |  [[西瓜片]]
+| height="32px" |  西瓜片
 | <code>melon_slice</code>
 |-
-| height="32px" |  [[干海带]]
+| height="32px" |  干海带
 | <code>dried_kelp</code>
 |-
-| height="32px" |  [[南瓜种子]]
+| height="32px" |  南瓜种子
 | <code>pumpkin_seeds</code>
 |-
-| height="32px" |  [[西瓜种子]]
+| height="32px" |  西瓜种子
 | <code>melon_seeds</code>
 |-
-| height="32px" |  [[生牛肉]]
+| height="32px" |  生牛肉
 | <code>beef</code>
 |-
-| height="32px" |  [[牛排]]
+| height="32px" |  牛排
 | <code>cooked_beef</code>
 |-
-| height="32px" |  [[生鸡肉]]
+| height="32px" |  生鸡肉
 | <code>chicken</code>
 |-
-| height="32px" |  [[熟鸡肉]]
+| height="32px" |  熟鸡肉
 | <code>cooked_chicken</code>
 |-
-| height="32px" |  [[腐肉]]
+| height="32px" |  腐肉
 | <code>rotten_flesh</code>
 |-
-| height="32px" |  [[末影珍珠]]
+| height="32px" |  末影珍珠
 | <code>ender_pearl</code>
 |-
-| height="32px" |  [[烈焰棒]]
+| height="32px" |  烈焰棒
 | <code>blaze_rod</code>
 |-
-| height="32px" |  [[恶魂之泪]]
+| height="32px" |  恶魂之泪
 | <code>ghast_tear</code>
 |-
-| height="32px" |  [[金粒]]
+| height="32px" |  金粒
 | <code>gold_nugget</code>
 |-
-| height="32px" |  [[地狱疣]]
+| height="32px" |  地狱疣
 | <code>nether_wart</code>
 |-
-| height="32px" |  [[玻璃瓶]]
+| height="32px" |  玻璃瓶
 | <code>glass_bottle</code>
 |-
-| height="32px" |  [[药水]]
+| height="32px" |  药水
 | <code>potion</code>
 |-
-| height="32px" |  [[喷溅药水]]
+| height="32px" |  喷溅药水
 | <code>splash_potion</code>
 |-
-| height="32px" |  [[滞留药水]]
+| height="32px" |  滞留药水
 | <code>lingering_potion</code>
 |-
 | height="32px" |  药箭
@@ -2539,76 +2540,76 @@
 | height="32px" |  光灵箭
 | <code>spectral_arrow</code>
 |-
-| height="32px" |  [[蜘蛛眼]]
+| height="32px" |  蜘蛛眼
 | <code>spider_eye</code>
 |-
-| height="32px" |  [[发酵蛛眼]]
+| height="32px" |  发酵蛛眼
 | <code>fermented_spider_eye</code>
 |-
-| height="32px" |  [[烈焰粉]]
+| height="32px" |  烈焰粉
 | <code>blaze_powder</code>
 |-
-| height="32px" |  [[岩浆膏]]
+| height="32px" |  岩浆膏
 | <code>magma_cream</code>
 |-
-| height="32px" |  [[末影之眼]]
+| height="32px" |  末影之眼
 | <code>ender_eye</code>
 |-
-| height="32px" |  [[闪烁的西瓜片]]
+| height="32px" |  闪烁的西瓜片
 | <code>glistering_melon_slice</code>
 |-
 | height="32px" |  施術瓶
 | <code>experience_bottle</code>
 |-
-| height="32px" |  [[火焰弹]]
+| height="32px" |  火焰弹
 | <code>fire_charge</code>
 |-
-| height="32px" |  [[书与笔]]
+| height="32px" |  书与笔
 | <code>writable_book</code>
 |-
-| height="32px" |  [[成书]]
+| height="32px" |  成书
 | <code>written_book</code>
 |-
 | height="32px" |  祖母綠
 | <code>emerald</code>
 |-
-| height="32px" |  [[物品展示框]]
+| height="32px" |  物品展示框
 | <code>item_frame</code>
 |-
-| height="32px" |  [[胡萝卜]]
+| height="32px" |  胡萝卜
 | <code>carrot</code>
 |-
-| height="32px" |  [[马铃薯]]
+| height="32px" |  马铃薯
 | <code>potato</code>
 |-
-| height="32px" |  [[烤马铃薯]]
+| height="32px" |  烤马铃薯
 | <code>baked_potato</code>
 |-
-| height="32px" |  [[毒马铃薯]]
+| height="32px" |  毒马铃薯
 | <code>poisonous_potato</code>
 |-
 | height="32px" |  空地图
 | <code>map</code>
 |-
-| height="32px" |  [[地图]]或[[探险家地图]]
+| height="32px" |  地图或探险家地图
 | <code>filled_map</code>
 |-
-| height="32px" |  [[金胡萝卜]]
+| height="32px" |  金胡萝卜
 | <code>golden_carrot</code>
 |-
-| height="32px" |  [[胡萝卜钓竿]]
+| height="32px" |  胡萝卜钓竿
 | <code>carrot_on_a_stick</code>
 |-
-| height="32px" |  [[下界之星]]
+| height="32px" |  下界之星
 | <code>nether_star</code>
 |-
-| height="32px" |  [[南瓜派]]
+| height="32px" |  南瓜派
 | <code>pumpkin_pie</code>
 |-
-| height="32px" |  [[烟花火箭]]
+| height="32px" |  烟花火箭
 | <code>firework_rocket</code>
 |-
-| height="32px" |  [[烟火之星]]
+| height="32px" |  烟火之星
 | <code>firework_star</code>
 |-
 | height="32px" |  術式本
@@ -2626,22 +2627,22 @@
 | height="32px" |  海磷晶
 | <code>prismarine_crystals</code>
 |-
-| height="32px" |  [[生兔肉]]
+| height="32px" |  生兔肉
 | <code>rabbit</code>
 |-
-| height="32px" |  [[熟兔肉]]
+| height="32px" |  熟兔肉
 | <code>cooked_rabbit</code>
 |-
-| height="32px" |  [[兔肉煲]]
+| height="32px" |  兔肉煲
 | <code>rabbit_stew</code>
 |-
-| height="32px" |  [[兔子脚]]
+| height="32px" |  兔子脚
 | <code>rabbit_foot</code>
 |-
-| height="32px" |  [[兔子皮]]
+| height="32px" |  兔子皮
 | <code>rabbit_hide</code>
 |-
-| height="32px" |  [[盔甲架]]
+| height="32px" |  盔甲架
 | <code>armor_stand</code>
 |-
 | height="32px" |  铁马铠
@@ -2653,67 +2654,67 @@
 | height="32px" |  钻石马铠
 | <code>diamond_horse_armor</code>
 |-
-| height="32px" |  [[拴绳]]
+| height="32px" |  拴绳
 | <code>lead</code>
 |-
-| height="32px" |  [[命名牌]]
+| height="32px" |  命名牌
 | <code>name_tag</code>
 |-
-| height="32px" |  [[生羊肉]]
+| height="32px" |  生羊肉
 | <code>mutton</code>
 |-
-| height="32px" |  [[熟羊肉]]
+| height="32px" |  熟羊肉
 | <code>cooked_mutton</code>
 |-
-| height="32px" |  [[末地水晶]]
+| height="32px" |  末地水晶
 | <code>end_crystal</code>
 |-
-| height="32px" |  [[紫颂果]]
+| height="32px" |  紫颂果
 | <code>chorus_fruit</code>
 |-
-| height="32px" |  [[爆裂紫颂果]]
+| height="32px" |  爆裂紫颂果
 | <code>popped_chorus_fruit</code>
 |-
-| height="32px" |  [[甜菜根]]
+| height="32px" |  甜菜根
 | <code>beetroot</code>
 |-
-| height="32px" |  [[甜菜种子]]
+| height="32px" |  甜菜种子
 | <code>beetroot_seeds</code>
 |-
-| height="32px" |  [[甜菜汤]]
+| height="32px" |  甜菜汤
 | <code>beetroot_soup</code>
 |-
-| height="32px" |  [[龙息]]
+| height="32px" |  龙息
 | <code>dragon_breath</code>
 |-
-| height="32px" |  [[盾牌]]
+| height="32px" |  盾牌
 | <code>shield</code>
 |-
-| height="32px" |  [[鞘翅]]
+| height="32px" |  鞘翅
 | <code>elytra</code>
 |-
-| height="32px" |  [[不死图腾]]
+| height="32px" |  不死图腾
 | <code>totem_of_undying</code>
 |-
-| height="32px" |  [[潜影壳]]
+| height="32px" |  潜影壳
 | <code>shulker_shell</code>
 |-
-| height="32px" |  [[铁粒]]
+| height="32px" |  铁粒
 | <code>iron_nugget</code>
 |-
-| height="32px" |  [[知识之书]]
+| height="32px" |  知识之书
 | <code>knowledge_book</code>
 |-
-| height="32px" |  [[三叉戟]]
+| height="32px" |  三叉戟
 | <code>trident</code>
 |-
-| height="32px" |  [[幻翼膜]]
+| height="32px" |  幻翼膜
 | <code>phantom_membrane</code>
 |-
-| height="32px" |  [[鹦鹉螺壳]]
+| height="32px" |  鹦鹉螺壳
 | <code>nautilus_shell</code>
 |-
-| height="32px" |  [[海洋之心]]
+| height="32px" |  海洋之心
 | <code>heart_of_the_sea</code>
 |-
 | height="32px" |  唱盤13
@@ -2752,190 +2753,190 @@
 | height="32px" |  唱盤Wait
 | <code>music_disc_wait</code>
 |-
-| height="32px" |  [[调试棒]]
+| height="32px" |  调试棒
 | <code>debug_stick</code>
 |-
-| height="32px" |  蝙蝠[[刷怪蛋]]
+| height="32px" |  蝙蝠刷怪蛋
 | <code>bat_spawn_egg</code>
 |-
-| height="32px" |  烈焰人[[刷怪蛋]]
+| height="32px" |  烈焰人刷怪蛋
 | <code>blaze_spawn_egg</code>
 |-
-|  猫[[刷怪蛋]]
+|  猫刷怪蛋
 | 
 |-
-| height="32px" |  洞穴蜘蛛[[刷怪蛋]]
+| height="32px" |  洞穴蜘蛛刷怪蛋
 | <code>cave_spider_spawn_egg</code>
 |-
-| height="32px" |  鸡[[刷怪蛋]]
+| height="32px" |  鸡刷怪蛋
 | <code>chicken_spawn_egg</code>
 |-
-| height="32px" |  鳕鱼[[刷怪蛋]]
+| height="32px" |  鳕鱼刷怪蛋
 | <code>cod_spawn_egg</code>
 |-
-| height="32px" |  牛[[刷怪蛋]]
+| height="32px" |  牛刷怪蛋
 | <code>cow_spawn_egg</code>
 |-
-| height="32px" |  苦力怕[[刷怪蛋]]
+| height="32px" |  苦力怕刷怪蛋
 | <code>creeper_spawn_egg</code>
 |-
-| height="32px" |  海豚[[刷怪蛋]]
+| height="32px" |  海豚刷怪蛋
 | <code>dolphin_spawn_egg</code>
 |-
-| height="32px" |  骡[[刷怪蛋]]
+| height="32px" |  骡刷怪蛋
 | <code>donkey_spawn_egg</code>
 |-
-| height="32px" |  溺尸[[刷怪蛋]]
+| height="32px" |  溺尸刷怪蛋
 | <code>drowned_spawn_egg</code>
 |-
-| height="32px" |  远古守卫者[[刷怪蛋]]
+| height="32px" |  远古守卫者刷怪蛋
 | <code>elder_guardian_spawn_egg</code>
 |-
-| height="32px" |  末影人[[刷怪蛋]]
+| height="32px" |  末影人刷怪蛋
 | <code>enderman_spawn_egg</code>
 |-
-| height="32px" |  末影螨[[刷怪蛋]]
+| height="32px" |  末影螨刷怪蛋
 | <code>endermite_spawn_egg</code>
 |-
-| height="32px" |  唤魔者[[刷怪蛋]]
+| height="32px" |  唤魔者刷怪蛋
 | <code>evoker_spawn_egg</code>
 |-
-| height="32px" |  恶魂[[刷怪蛋]]
+| height="32px" |  恶魂刷怪蛋
 | <code>ghast_spawn_egg</code>
 |-
-| height="32px" |  守卫者[[刷怪蛋]]
+| height="32px" |  守卫者刷怪蛋
 | <code>guardian_spawn_egg</code>
 |-
-| height="32px" |  马[[刷怪蛋]]
+| height="32px" |  马刷怪蛋
 | <code>horse_spawn_egg</code>
 |-
-| height="32px" |  尸壳[[刷怪蛋]]
+| height="32px" |  尸壳刷怪蛋
 | <code>husk_spawn_egg</code>
 |-
-|  劫掠兽[[刷怪蛋]]
+|  劫掠兽刷怪蛋
 | 
 |-
-| height="32px" |  羊驼[[刷怪蛋]]
+| height="32px" |  羊驼刷怪蛋
 | <code>llama_spawn_egg</code>
 |-
-| height="32px" |  岩浆怪[[刷怪蛋]]
+| height="32px" |  岩浆怪刷怪蛋
 | <code>magma_cube_spawn_egg</code>
 |-
-| height="32px" |  哞菇[[刷怪蛋]]
+| height="32px" |  哞菇刷怪蛋
 | <code>mooshroom_spawn_egg</code>
 |-
-| height="32px" |  骡[[刷怪蛋]]
+| height="32px" |  骡刷怪蛋
 | <code>mule_spawn_egg</code>
 |-
-| height="32px" |  豹猫[[刷怪蛋]]
+| height="32px" |  豹猫刷怪蛋
 | <code>ocelot_spawn_egg</code>
 |-
-|  熊猫[[刷怪蛋]]
+|  熊猫刷怪蛋
 | 
 |-
-| height="32px" |  鹦鹉[[刷怪蛋]]
+| height="32px" |  鹦鹉刷怪蛋
 | <code>parrot_spawn_egg</code>
 |-
-| height="32px" |  幻翼[[刷怪蛋]]
+| height="32px" |  幻翼刷怪蛋
 | <code>phantom _spawn_egg</code>
 |-
-| height="32px" |  猪[[刷怪蛋]]
+| height="32px" |  猪刷怪蛋
 | <code>pig_spawn_egg</code>
 |-
-|  掠夺者[[刷怪蛋]]
+|  掠夺者刷怪蛋
 | 
 |-
-| height="32px" |  北极熊[[刷怪蛋]]
+| height="32px" |  北极熊刷怪蛋
 | <code>polar_bear_spawn_egg</code>
 |-
-| height="32px" |  河豚[[刷怪蛋]]
+| height="32px" |  河豚刷怪蛋
 | <code>pufferfish_spawn_egg</code>
 |-
-| height="32px" |  兔子[[刷怪蛋]]
+| height="32px" |  兔子刷怪蛋
 | <code>rabbit_spawn_egg</code>
 |-
-| height="32px" |  鲑鱼[[刷怪蛋]]
+| height="32px" |  鲑鱼刷怪蛋
 | <code>salmon_spawn_egg</code>
 |-
-| height="32px" |  羊[[刷怪蛋]]
+| height="32px" |  羊刷怪蛋
 | <code>sheep_spawn_egg</code>
 |-
-| height="32px" |  潜影贝[[刷怪蛋]]
+| height="32px" |  潜影贝刷怪蛋
 | <code>shulker_spawn_egg</code>
 |-
-| height="32px" |  蠹虫[[刷怪蛋]]
+| height="32px" |  蠹虫刷怪蛋
 | <code>silverfish_spawn_egg</code>
 |-
-| height="32px" |  骷髅[[刷怪蛋]]
+| height="32px" |  骷髅刷怪蛋
 | <code>skeleton_spawn_egg</code>
 |-
-| height="32px" |  骷髅马[[刷怪蛋]]
+| height="32px" |  骷髅马刷怪蛋
 | <code>skeleton_horse_spawn_egg</code>
 |-
-| height="32px" |  史莱姆[[刷怪蛋]]
+| height="32px" |  史莱姆刷怪蛋
 | <code>slime_spawn_egg</code>
 |-
-| height="32px" |  蜘蛛[[刷怪蛋]]
+| height="32px" |  蜘蛛刷怪蛋
 | <code>spider_spawn_egg</code>
 |-
-| height="32px" |  鱿鱼[[刷怪蛋]]
+| height="32px" |  鱿鱼刷怪蛋
 | <code>squid_spawn_egg</code>
 |-
-| height="32px" |  流浪者[[刷怪蛋]]
+| height="32px" |  流浪者刷怪蛋
 | <code>stray_spawn_egg</code>
 |-
-| height="32px" |  热带鱼[[刷怪蛋]]
+| height="32px" |  热带鱼刷怪蛋
 | <code>tropical_fish_spawn_egg</code>
 |-
-| height="32px" |  海龟[[刷怪蛋]]
+| height="32px" |  海龟刷怪蛋
 | <code>turtle_spawn_egg</code>
 |-
-| height="32px" |  恼鬼[[刷怪蛋]]
+| height="32px" |  恼鬼刷怪蛋
 | <code>vex_spawn_egg</code>
 |-
-| height="32px" |  村民[[刷怪蛋]]
+| height="32px" |  村民刷怪蛋
 | <code>villager_spawn_egg</code>
 |-
-| height="32px" |  卫道士[[刷怪蛋]]
+| height="32px" |  卫道士刷怪蛋
 | <code>vindicator_spawn_egg</code>
 |-
-| height="32px" |  女巫[[刷怪蛋]]
+| height="32px" |  女巫刷怪蛋
 | <code>witch_spawn_egg</code>
 |-
-| height="32px" |  凋灵骷髅[[刷怪蛋]]
+| height="32px" |  凋灵骷髅刷怪蛋
 | <code>wither_skeleton_spawn_egg</code>
 |-
-| height="32px" |  狼[[刷怪蛋]]
+| height="32px" |  狼刷怪蛋
 | <code>wolf_spawn_egg</code>
 |-
-| height="32px" |  僵尸[[刷怪蛋]]
+| height="32px" |  僵尸刷怪蛋
 | <code>zombie_spawn_egg</code>
 |-
-| height="32px" |  僵尸马[[刷怪蛋]]
+| height="32px" |  僵尸马刷怪蛋
 | <code>zombie_horse_spawn_egg</code>
 |-
-| height="32px" |  僵尸猪人[[刷怪蛋]]
+| height="32px" |  僵尸猪人刷怪蛋
 | <code>zombie_pigman_spawn_egg</code>
 |-
-| height="32px" |  僵尸村民[[刷怪蛋]]
+| height="32px" |  僵尸村民刷怪蛋
 | <code>zombie_villager_spawn_egg</code>
 |-
-|  [[弩]]
+|  弩
 | 
 |-
-|  [[旗帜图案]]（花盾徽）
+|  旗帜图案（花盾徽）
 | 
 |-
-|  [[旗帜图案]]（苦力怕盾徽）
+|  旗帜图案（苦力怕盾徽）
 | 
 |-
-|  [[旗帜图案]]（头颅盾徽）
+|  旗帜图案（头颅盾徽）
 | 
 |-
-|  [[旗帜图案]]（Mojang盾徽）
+|  旗帜图案（Mojang盾徽）
 | 
 |-
-|  [[迷之炖菜]]
+|  迷之炖菜
 | 
 |}
 
@@ -2948,64 +2949,64 @@
 |-
 | height="32px" colspan="2" align="center" style="background-color: #eee;" | 生物
 |-
-| height="32px" |  [[烈焰人]]
+| height="32px" |  烈焰人
 | <code>blaze</code>
 |-
-| height="32px" |  [[洞穴蜘蛛]]
+| height="32px" |  洞穴蜘蛛
 | <code>cave_spider</code>
 |-
-| height="32px" |  [[苦力怕]]
+| height="32px" |  苦力怕
 | <code>creeper</code>
 |-
-| height="32px" |  [[溺尸]]
+| height="32px" |  溺尸
 | <code>drowned</code>
 |-
-| height="32px" |  [[远古守卫者]]
+| height="32px" |  远古守卫者
 | <code>elder_guardian</code>
 |-
-| height="32px" |  [[末影龙]]
+| height="32px" |  末影龙
 | <code>ender_dragon</code>
 |-
-| height="32px" |  [[末影人]]
+| height="32px" |  末影人
 | <code>enderman</code>
 |-
-| height="32px" |  [[末影螨]]
+| height="32px" |  末影螨
 | <code>endermite</code>
 |-
-| height="32px" |  [[唤魔者]]
+| height="32px" |  唤魔者
 | <code>evoker</code>
 |-
-| height="32px" |  [[恶魂]]
+| height="32px" |  恶魂
 | <code>ghast</code>
 |-
-| height="32px" |  [[巨人]]
+| height="32px" |  巨人
 | <code>giant</code>
 |-
-| height="32px" |  [[守卫者]]
+| height="32px" |  守卫者
 | <code>guardian</code>
 |-
-| height="32px" |  [[尸壳]]
+| height="32px" |  尸壳
 | <code>husk</code>
 |-
-|  [[劫掠兽]]
+|  劫掠兽
 | 
 |-
-| height="32px" |  [[幻术师]]
+| height="32px" |  幻术师
 | <code>illusioner</code>
 |-
-| height="32px" |  [[岩浆怪]]
+| height="32px" |  岩浆怪
 | <code>magma_cube</code>
 |-
-| height="32px" |  [[幻翼]]
+| height="32px" |  幻翼
 | <code>phantom</code>
 |-
-|  [[掠夺者]]
+|  掠夺者
 | 
 |-
-| height="32px" |  [[河豚]]
+| height="32px" |  河豚
 | <code>pufferfish</code>
 |-
-| height="32px" |  [[潜影贝]]
+| height="32px" |  潜影贝
 | <code>shulker</code>
 |-
 | height="32px" |  蠹蟲
@@ -3014,19 +3015,19 @@
 | height="32px" |  髑
 | <code>skeleton</code>
 |-
-| height="32px" |  [[史莱姆]]
+| height="32px" |  史莱姆
 | <code>slime</code>
 |-
-| height="32px" |  [[蜘蛛]]
+| height="32px" |  蜘蛛
 | <code>spider</code>
 |-
 | height="32px" |  流髑
 | <code>stray</code>
 |-
-| height="32px" |  [[恼鬼]]
+| height="32px" |  恼鬼
 | <code>vex</code>
 |-
-| height="32px" |  [[卫道士]]
+| height="32px" |  卫道士
 | <code>vindicator</code>
 |-
 | height="32px" |  巫
@@ -3041,13 +3042,13 @@
 | height="32px" |  尸
 | <code>zombie</code>
 |-
-| height="32px" |  [[僵尸猪人]]
+| height="32px" |  僵尸猪人
 | <code>zombie_pigman</code>
 |-
-| height="32px" |  [[僵尸村民]]
+| height="32px" |  僵尸村民
 | <code>zombie_villager</code>
 |-
-| height="32px" |  [[蝙蝠]]
+| height="32px" |  蝙蝠
 | <code>bat</code>
 |-
 |  貓
@@ -3056,13 +3057,13 @@
 | height="32px" |  雞
 | <code>chicken</code>
 |-
-| height="32px" |  [[鳕鱼]]
+| height="32px" |  鳕鱼
 | <code>cod</code>
 |-
-| height="32px" |  [[牛]]
+| height="32px" |  牛
 | <code>cow</code>
 |-
-| height="32px" |  [[海豚]]
+| height="32px" |  海豚
 | <code>dolphin</code>
 |-
 | height="32px" |  馿
@@ -3071,13 +3072,13 @@
 | height="32px" |  馬
 | <code>horse</code>
 |-
-| height="32px" |  [[铁傀儡]]
+| height="32px" |  铁傀儡
 | <code>iron_golem</code>
 |-
-| height="32px" |  [[羊驼]]
+| height="32px" |  羊驼
 | <code>llama</code>
 |-
-| height="32px" |  [[哞菇]]
+| height="32px" |  哞菇
 | <code>mooshroom</code>
 |-
 | height="32px" |  騾
@@ -3086,22 +3087,22 @@
 | height="32px" |  豹貓
 | <code>ocelot</code>
 |-
-|  [[熊猫]]
+|  熊猫
 | 
 |-
-| height="32px" |  [[鹦鹉]]
+| height="32px" |  鹦鹉
 | <code>parrot</code>
 |-
 | height="32px" |  豕
 | <code>pig</code>
 |-
-| height="32px" |  [[北极熊]]
+| height="32px" |  北极熊
 | <code>polar_bear</code>
 |-
 | height="32px" |  兔
 | <code>rabbit</code>
 |-
-| height="32px" |  [[鲑鱼]]
+| height="32px" |  鲑鱼
 | <code>salmon</code>
 |-
 | height="32px" |  羊
@@ -3110,22 +3111,22 @@
 | height="32px" |  髑馬
 | <code>skeleton_horse</code>
 |-
-| height="32px" |  [[雪傀儡]]
+| height="32px" |  雪傀儡
 | <code>snow_golem</code>
 |-
-| height="32px" |  [[鱿鱼]]
+| height="32px" |  鱿鱼
 | <code>squid</code>
 |-
-| height="32px" |  [[热带鱼]]
+| height="32px" |  热带鱼
 | <code>tropical_fish</code>
 |-
 | height="32px" |  龜
 | <code>turtle</code>
 |-
-| height="32px" |  [[村民]]
+| height="32px" |  村民
 | <code>villager</code>
 |-
-| height="32px" |  [[狼]]
+| height="32px" |  狼
 | <code>wolf</code>
 |-
 | height="32px" |  尸馬
@@ -3136,69 +3137,69 @@
 | height="32px" | 效果区域云
 | <code>area_effect_cloud</code>
 |-
-| height="32px" |  [[拴绳]]
+| height="32px" |  拴绳
 | <code>leash_knot</code>
 |-
-| height="32px" |  [[画]] 
+| height="32px" |  画 
 | <code>painting</code>
 |-
-| height="32px" |  [[物品展示框]] 
+| height="32px" |  物品展示框 
 | <code>item_frame</code>
 |-
-| height="32px" |  [[盔甲架]] 
+| height="32px" |  盔甲架 
 | <code>armor_stand</code>
 |-
 | height="32px" |  唤魔者尖牙
 | <code>evoker_fangs</code>
 |-
-| height="32px" |  [[末地水晶]]
+| height="32px" |  末地水晶
 | <code>end_crystal</code>
 |-
 | height="32px" colspan="2" align="center" style="background-color: #eee;" | 弹射物
 |-
-| height="32px" |  掷出的[[鸡蛋]]
+| height="32px" |  掷出的鸡蛋
 | <code>egg</code>
 |-
-| height="32px" |  射出的[[箭]]或[[药箭]]
+| height="32px" |  射出的箭或药箭
 | <code>arrow</code>
 |-
-| height="32px" |   射出的[[光灵箭]]
+| height="32px" |   射出的光灵箭
 | <code>spectral_arrow</code>
 |-
-| height="32px" |  [[三叉戟]]
+| height="32px" |  三叉戟
 | <code>trident</code>
 |-
-| height="32px" |   掷出的[[雪球]]
+| height="32px" |   掷出的雪球
 | <code>snowball</code>
 |-
-| height="32px" |  [[恶魂火球]]
+| height="32px" |  恶魂火球
 | <code>fireball</code>
 |-
-| height="32px" |  烈焰人火球]]或[[火焰弹
+| height="32px" |  烈焰人火球或火焰弹
 | <code>small_fireball</code>
 |-
-| height="32px" |  掷出的[[末影珍珠]]
+| height="32px" |  掷出的末影珍珠
 | <code>ender_pearl</code>
 |-
-| height="32px" |  掷出的[[末影之眼]]
+| height="32px" |  掷出的末影之眼
 | <code>eye_of_ender</code>
 |-
-| height="32px" |  掷出的[[药水]]
+| height="32px" |  掷出的药水
 | <code>potion</code>
 |-
-| height="32px" |  掷出的[[附魔之瓶]]
+| height="32px" |  掷出的附魔之瓶
 | <code>experience_bottle</code>
 |-
-| height="32px" |  [[凋灵之首]]
+| height="32px" |  凋灵之首
 | <code>wither_skull</code>
 |-
-| height="32px" |  [[烟花火箭]]
+| height="32px" |  烟花火箭
 | <code>firework_rocket</code>
 |-
 | height="32px" |  潜影贝导弹
 | <code>shulker_bullet</code>
 |-
-| height="32px" |  [[末影龙火球]]
+| height="32px" |  末影龙火球
 | <code>dragon_fireball</code>
 |-
 | height="32px" |  羊驼的口水
@@ -3206,28 +3207,28 @@
 |-
 | height="32px" colspan="2" align="center" style="background-color: #eee;" | 载具
 |-
-| height="32px" |  [[命令方块矿车]]
+| height="32px" |  命令方块矿车
 | <code>command_block_minecart</code>
 |-
 | height="32px" |  舟
 | <code>boat</code>
 |-
-| height="32px" |  [[矿车]]
+| height="32px" |  矿车
 | <code>minecart</code>
 |-
-| height="32px" |  [[运输矿车]]
+| height="32px" |  运输矿车
 | <code>chest_minecart</code>
 |-
-| height="32px" |  [[动力矿车]]
+| height="32px" |  动力矿车
 | <code>furnace_minecart</code>
 |-
-| height="32px" |  [[TNT矿车]]
+| height="32px" |  TNT矿车
 | <code>tnt_minecart</code>
 |-
-| height="32px" |  [[漏斗矿车]]
+| height="32px" |  漏斗矿车
 | <code>hopper_minecart</code>
 |-
-| height="32px" |  [[刷怪箱矿车]]
+| height="32px" |  刷怪箱矿车
 | <code>spawner_minecart</code>
 |-
 | height="32px" colspan="2" align="center" style="background-color: #eee;" | 方块
@@ -3243,7 +3244,7 @@
 | height="32px" | 物品
 | <code>item</code>
 |-
-| height="32px" |  [[经验球]]
+| height="32px" |  经验球
 | <code>experience_orb</code>
 |}
 
@@ -3252,7 +3253,7 @@
 == 状态效果 ==
 
 {| class="wikitable stikitable sortable"
-! 效果 !! [[命名空间ID]] !! 数字ID !! 颗粒
+! 效果 !! 命名空间ID !! 数字ID !! 颗粒
 |-
 |  速度
 |  
@@ -3417,31 +3418,31 @@
 {| class="wikitable stikitable sortable"
 ! 魔咒 !! ID
 |-
-| height="32px" | [[横扫之刃]]
+| height="32px" | 横扫之刃
 | <code>sweeping</code> 
 |-
-| height="32px" | [[水下速掘]]
+| height="32px" | 水下速掘
 | <code>aqua_affinity</code> 
 |-
-| height="32px" | [[深海探索者]]
+| height="32px" | 深海探索者
 | <code>depth_strider</code> 
 |-
-| height="32px" | [[水下呼吸]]
+| height="32px" | 水下呼吸
 | <code>respiration</code>
 |-
-| height="32px" | [[饵钓]]
+| height="32px" | 饵钓
 | <code>lure</code>
 |-
-| height="32px" | [[火焰附加]]
+| height="32px" | 火焰附加
 | <code>fire_aspect</code>
 |-
-| height="32px" | [[抢夺]]
+| height="32px" | 抢夺
 | <code>looting</code>
 |-
-| height="32px" | [[引雷]]
+| height="32px" | 引雷
 | <code>channeling</code>
 |-
-| height="32px" | [[海之眷顾]]
+| height="32px" | 海之眷顾
 | <code>luck_of_the_Sea</code>
 |-
 | height="32px" | 剋亡
@@ -3450,31 +3451,31 @@
 | height="32px" | 羽落
 | <code>feather_falling</code>
 |-
-| height="32px" | [[效率]]
+| height="32px" | 效率
 | <code>efficiency</code>
 |-
-| height="32px" | [[穿刺]]
+| height="32px" | 穿刺
 | <code>impaling</code>
 |-
-| height="32px" | [[荆棘]]
+| height="32px" | 荆棘
 | <code>thorns</code>
 |-
-| height="32px" | [[火矢]]
+| height="32px" | 火矢
 | <code>flame</code>
 |-
 | height="32px" | 剋節
 | <code>bane_of_arthropods</code>
 |-
-| height="32px" | [[时运]]
+| height="32px" | 时运
 | <code>fortune</code>
 |-
 | height="32px" | 冲击
 | <code>punch</code>
 |-
-| height="32px" | [[激流]]
+| height="32px" | 激流
 | <code>riptide</code>
 |-
-| height="32px" | [[无限]]
+| height="32px" | 无限
 | <code>infinity</code>
 |-
 | height="32px" | 忠
@@ -3501,19 +3502,19 @@
 | height="32px" | 勁
 | <code>power</code>
 |-
-| height="32px" | [[经验修补]]
+| height="32px" | 经验修补
 | <code>mending</code>
 |-
 | height="32px" | 退
 | <code>knockback</code>
 |-
-| height="32px" | [[冰霜行者]]
+| height="32px" | 冰霜行者
 | <code>frost_walker</code>
 |-
 | height="32px" | 恆
 | <code>unbreaking</code>
 |-
-| height="32px" | [[精准采集]]
+| height="32px" | 精准采集
 | <code>silk_touch</code>
 |-
 | height="32px" | 銳
@@ -3526,38 +3527,38 @@
 
 {| class="wikitable stikitable sortable"
 ! 名称
-! [[命名空间ID]]
+! 命名空间ID
 ! 数字ID
 |-
-|  [[海洋]]
+|  海洋
 | <code>ocean</code>
 | 0
 |-
-|  [[平原]]
+|  平原
 | <code>plains</code>
 | 1
 |-
-|  [[沙漠]]
+|  沙漠
 | <code>desert</code>
 | 2
 |-
-|  [[山地]]
+|  山地
 | <code>mountains</code>
 | 3
 |-
-|  [[森林]]
+|  森林
 | <code>forest</code>
 | 4
 |-
-|  [[针叶林]]
+|  针叶林
 | <code>taiga</code>
 | 5
 |-
-|  [[沼泽]]
+|  沼泽
 | <code>swamp</code>
 | 6
 |-
-|  [[河流]]
+|  河流
 | <code>river</code>
 | 7
 |-
@@ -3569,167 +3570,167 @@
 | <code>the_end</code>
 | 9
 |-
-|  [[冻洋]]
+|  冻洋
 | <code>frozen_ocean</code>
 | 10
 |-
-|  [[冻河]]
+|  冻河
 | <code>frozen_river</code>
 | 11
 |-
-|  [[积雪的冻原]]
+|  积雪的冻原
 | <code>snowy_tundra</code>
 | 12
 |-
-|  [[雪山]]
+|  雪山
 | <code>snowy_mountains</code>
 | 13
 |-
-|  [[蘑菇岛]]
+|  蘑菇岛
 | <code>mushroom_fields</code>
 | 14
 |-
-|  [[蘑菇岛岸]]
+|  蘑菇岛岸
 | <code>mushroom_field_shore</code>
 | 15
 |-
-|  [[沙滩]]
+|  沙滩
 | <code>beach</code>
 | 16
 |-
-|  [[沙漠丘陵]]
+|  沙漠丘陵
 | <code>desert_hills</code>
 | 17
 |-
-|  [[繁茂的丘陵]]
+|  繁茂的丘陵
 | <code>wooded_hills</code>
 | 18
 |-
-|  [[针叶林丘陵]]
+|  针叶林丘陵
 | <code>taiga_hills</code>
 | 19
 |-
-|  [[山地边缘]]
+|  山地边缘
 | <code>mountain_edge</code>
 | 20
 |-
-|  [[丛林]]
+|  丛林
 | <code>jungle</code>
 | 21
 |-
-|  [[丛林丘陵]]
+|  丛林丘陵
 | <code>jungle_hills</code>
 | 22
 |-
-|  [[丛林边缘]]
+|  丛林边缘
 | <code>jungle_edge</code>
 | 23
 |-
-|  [[深海]]
+|  深海
 | <code>deep_ocean</code>
 | 24
 |-
-|  [[石岸]]
+|  石岸
 | <code>stone_shore</code>
 | 25
 |-
-|  [[积雪的沙滩]]
+|  积雪的沙滩
 | <code>snowy_beach</code>
 | 26
 |-
-|  [[桦木森林]]
+|  桦木森林
 | <code>birch_forest</code>
 | 27
 |-
-|  [[桦木森林丘陵]]
+|  桦木森林丘陵
 | <code>birch_forest_hills</code>
 | 28
 |-
-|  [[黑森林]]
+|  黑森林
 | <code>dark_forest</code>
 | 29
 |-
-|  [[积雪的针叶林]]
+|  积雪的针叶林
 | <code>snowy_taiga</code>
 | 30
 |-
-|  [[积雪的针叶林丘陵]]
+|  积雪的针叶林丘陵
 | <code>snowy_taiga_hills</code>
 | 31
 |-
-|  [[巨型针叶林]]
+|  巨型针叶林
 | <code>giant_tree_taiga</code>
 | 32
 |-
-|  [[巨型针叶林丘陵]]
+|  巨型针叶林丘陵
 | <code>giant_tree_taiga_hills</code>
 | 33
 |-
-|  [[繁茂的山地]]
+|  繁茂的山地
 | <code>wooded_mountains</code>
 | 34
 |-
-|  [[热带草原]]
+|  热带草原
 | <code>savanna</code>
 | 35
 |-
-|  [[热带高原]]
+|  热带高原
 | <code>savanna_plateau</code>
 | 36
 |-
-|  [[恶地]]
+|  恶地
 | <code>badlands</code>
 | 37
 |-
-|  [[繁茂的恶地高原]]
+|  繁茂的恶地高原
 | <code>wooded_badlands_plateau</code>
 | 38
 |-
-|  [[恶地高原]]
+|  恶地高原
 | <code>badlands_plateau</code>
 | 39
 |-
-|  [[末地小型岛屿]]
+|  末地小型岛屿
 | <code>small_end_islands</code>
 | 40
 |-
-|  [[末地中型岛屿]]
+|  末地中型岛屿
 | <code>end_midlands</code>
 | 41
 |-
-|  [[末地高岛]]
+|  末地高岛
 | <code>end_highlands</code>
 | 42
 |-
-|  [[末地荒岛]]
+|  末地荒岛
 | <code>end_barrens</code>
 | 43
 |-
-|  [[暖水海洋]]
+|  暖水海洋
 | <code>warm_ocean</code>
 | 44
 |-
-|  [[温水海洋]]
+|  温水海洋
 | <code>lukewarm_ocean</code>
 | 45
 |-
-|  [[冷水海洋]]
+|  冷水海洋
 | <code>cold_ocean</code>
 | 46
 |-
-|  [[暖水深海]]
+|  暖水深海
 | <code>deep_warm_ocean</code>
 | 47
 |-
-|  [[温水深海]]
+|  温水深海
 | <code>deep_lukewarm_ocean</code>
 | 48
 |-
-|  [[冷水深海]]
+|  冷水深海
 | <code>deep_cold_ocean</code>
 | 49
 |-
-|  [[封冻深海]]
+|  封冻深海
 | <code>deep_frozen_ocean</code>
 | 50
 |-
@@ -3737,95 +3738,95 @@
 | <code>the_void</code>
 | 127
 |-
-|  [[向日葵平原]]
+|  向日葵平原
 | <code>sunflower_plains</code>
 | 129
 |-
-|  [[沙漠湖泊]]
+|  沙漠湖泊
 | <code>desert_lakes</code>
 | 130
 |-
-|  [[沙砾山地]]
+|  沙砾山地
 | <code>gravelly_mountains</code>
 | 131
 |-
-|  [[繁花森林]]
+|  繁花森林
 | <code>flower_forest</code>
 | 132
 |-
-|  [[针叶林山地]]
+|  针叶林山地
 | <code>taiga_mountains</code>
 | 133
 |-
-|  [[沼泽山丘]]
+|  沼泽山丘
 | <code>swamp_hills</code>
 | 134
 |-
-|  [[冰刺平原]]
+|  冰刺平原
 | <code>ice_spikes</code>
 | 140
 |-
-|  [[丛林变种]]
+|  丛林变种
 | <code>modified_jungle</code>
 | 149
 |-
-|  [[丛林边缘变种]]
+|  丛林边缘变种
 | <code>modified_jungle_edge</code>
 | 151
 |-
-|  [[高大桦木森林]]
+|  高大桦木森林
 | <code>tall_birch_forest</code>
 | 155
 |-
-|  [[高大桦木丘陵]]
+|  高大桦木丘陵
 | <code>tall_birch_hills</code>
 | 156
 |-
-|  [[黑森林丘陵]]
+|  黑森林丘陵
 | <code>dark_forest_hills</code>
 | 157
 |-
-|  [[积雪的针叶林山地]]
+|  积雪的针叶林山地
 | <code>snowy_taiga_mountains</code>
 | 158
 |-
-|  [[巨型云杉针叶林]]
+|  巨型云杉针叶林
 | <code>giant_spruce_taiga</code>
 | 160
 |-
-|  [[巨型云杉针叶林丘陵]]
+|  巨型云杉针叶林丘陵
 | <code>giant_spruce_taiga_hills</code>
 | 161
 |-
-|  [[沙砾山地+]]
+|  沙砾山地+
 | <code>modified_gravelly_mountains</code>
 | 162
 |-
-|  [[破碎的热带草原]]
+|  破碎的热带草原
 | <code>shattered_savanna</code>
 | 163
 |-
-|  [[破碎的热带高原]]
+|  破碎的热带高原
 | <code>shattered_savanna_plateau</code>
 | 164
 |-
-|  [[被风蚀的恶地]]
+|  被风蚀的恶地
 | <code>eroded_badlands</code>
 | 165
 |-
-|  [[繁茂的恶地高原变种]]
+|  繁茂的恶地高原变种
 | <code>modified_wooded_badlands_plateau</code>
 | 166
 |-
-|  [[恶地高原变种]]
+|  恶地高原变种
 | <code>modified_badlands_plateau</code>
 | 167
 |-
-|  [[竹林]]
+|  竹林
 | <code>bamboo_jungle</code>
 | 168
 |-
-|  [[竹林丘陵]]
+|  竹林丘陵
 | <code>bamboo_jungle_hills</code>
 | 169
 |-
@@ -4234,7 +4235,7 @@
 |Grass Block
 |戲之中，戲之繹
 |—
-|在物品栏中获得[[工作台]]。
+|在物品栏中获得工作台。
 |story/root
 }}
 {{Advancements
@@ -4242,7 +4243,7 @@
 |Wooden Pickaxe
 |把鎬以破巖
 |礦藝
-|在物品栏中获得[[圆石]]。
+|在物品栏中获得圆石。
 |story/mine_stone
 }}
 {{Advancements
@@ -4258,7 +4259,7 @@
 |Iron Ingot
 |冶鐵
 |更上層樓
-|在物品栏中获得[[铁锭]]。
+|在物品栏中获得铁锭。
 |story/smelt_iron
 }}
 {{Advancements
@@ -4266,7 +4267,7 @@
 |Iron Chestplate
 |披以鐵鎧
 |鐵藝
-|在物品栏中获得任意类型的铁[[盔甲]]。
+|在物品栏中获得任意类型的铁盔甲。
 |story/obtain_armor
 }}
 {{Advancements
@@ -4274,7 +4275,7 @@
 |Lava Bucket
 |盛桶以熔巖
 |鐵藝
-|在物品栏中获得[[熔岩桶]]。
+|在物品栏中获得熔岩桶。
 |story/lava_bucket
 }}
 {{Advancements
@@ -4290,7 +4291,7 @@
 |Shield
 |持盾以禦矢
 |戎裝
-|用[[盾牌]]弹开一个弹射物。
+|用盾牌弹开一个弹射物。
 |story/deflect_arrow
 }}
 {{Advancements
@@ -4298,7 +4299,7 @@
 |Obsidian
 |取黑耀之巖
 |炙手可熱
-|在物品栏中获得[[黑曜石]]。
+|在物品栏中获得黑曜石。
 |story/form_obsidian
 }}
 {{Advancements
@@ -4306,7 +4307,7 @@
 |Diamond
 |破金剛之礦
 |莫非鐵鎬耶
-|在物品栏中获得[[钻石]]。
+|在物品栏中获得钻石。
 |story/mine_diamond
 }}
 {{Advancements
@@ -4314,7 +4315,7 @@
 |Flint and Steel
 |作下界之門
 |冰火凝萃
-|进入[[下界]]维度。
+|进入下界维度。
 |story/enter_the_nether
 }}
 {{Advancements
@@ -4322,7 +4323,7 @@
 |Diamond Chestplate
 |善哉，金剛之甲
 |金剛石！
-|在物品栏中获得任意类型的钻石[[盔甲]]。
+|在物品栏中获得任意类型的钻石盔甲。
 |story/shiny_gear
 }}
 {{Advancements
@@ -4347,7 +4348,7 @@
 |Eye of Ender
 |與終界瞳遊
 |獄火填膺
-|进入[[要塞]]。
+|进入要塞。
 |story/follow_ender_eye
 }}
 {{Advancements
@@ -4356,7 +4357,7 @@
 |End Stone
 |入終界之門
 |望眼欲穿
-|进入[[末路之地]]维度。
+|进入末路之地维度。
 |story/enter_the_end
 }}
 
@@ -4372,7 +4373,7 @@
 |Red Nether Bricks
 |记得带夏装。
 |—
-|进入[[下界]]维度。
+|进入下界维度。
 |nether/root
 }}
 {{Advancements
@@ -4381,9 +4382,9 @@
 |Fire Charge
 |用一团火球干掉一只恶魂
 |阿鼻地獄
-|用[[恶魂火球]]杀死恶魂。
+|用恶魂火球杀死恶魂。
 |nether/return_to_sender
-|50[[经验]]
+|50经验
 }}
 {{Advancements
 |title=天上人間
@@ -4393,14 +4394,14 @@
 |阿鼻地獄
 |利用下界移动对应主世界两个点至少7000个方块的水平距离。（相当于在下界移动875格）
 |nether/fast_travel
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |title=赤堢
 |Nether Bricks
 |用你的方式进入下界要塞
 |阿鼻地獄
-|进入[[下界要塞]]。
+|进入下界要塞。
 |nether/find_fortress
 }}
 {{Advancements
@@ -4409,30 +4410,30 @@
 |Ghast Tear
 |把一只恶魂从下界救出，将其安全带到主世界……然后干掉它。
 |還治彼身
-|在主世界中杀死一只[[恶魂]]。
+|在主世界中杀死一只恶魂。
 |nether/uneasy_alliance
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |title=死靈塗炭
 |Wither Skeleton Skull
 |获得凋灵骷髅的头颅
 |赤堢
-|在物品栏中获得凋灵骷髅[[头颅]]。
+|在物品栏中获得凋灵骷髅头颅。
 |nether/get_wither_skull
 }}
 {{Advancements
 |title=赴湯蹈火
 |Blaze Rod
-|让[[烈焰人]]从[[烈焰棒]]中解放吧
+|让烈焰人从烈焰棒中解放吧
 |赤堢
-|在物品栏中获得[[烈焰棒]]。
+|在物品栏中获得烈焰棒。
 |nether/obtain_blaze_rod
 }}
 {{Advancements
 |title=墜星隕石
 |Nether Star
-|召唤一只[[凋灵]]
+|召唤一只凋灵
 |死靈塗炭
 |凋灵生成时玩家处于以凋灵为中心的100.9×100.9×103.5区域里。
 |nether/summon_wither
@@ -4440,9 +4441,9 @@
 {{Advancements
 |title=瓊漿玉液
 |Potion of Regeneration
-|酿造一瓶[[药水]]
+|酿造一瓶药水
 |赴湯蹈火
-|从[[酿造台]]的输出栏取得[[药水]]。将药水放入再取出也能达标。
+|从酿造台的输出栏取得药水。将药水放入再取出也能达标。
 |nether/brew_potion
 }}
 {{Advancements
@@ -4450,7 +4451,7 @@
 |Beacon
 |建造并放置一个信标
 |墜星隕石
-|当[[信标]]被激活时，处在以其为中心的20×20×14区域里。
+|当信标被激活时，处在以其为中心的20×20×14区域里。
 |nether/create_beacon
 }}
 {{Advancements
@@ -4461,7 +4462,7 @@
 |瓊漿玉液
 |在你身上同时拥有。
 |nether/all_potions
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |title=璜臺千層
@@ -4481,7 +4482,7 @@
 |紙迷金醉
 |在你身上同时拥有。
 |nether/all_effects
-|1000[[经验]]
+|1000经验
 }}
 
 === 末地 ===
@@ -4496,7 +4497,7 @@
 |End Stone
 |还是开始了？
 |—
-|进入[[末路之地]]维度。
+|进入末路之地维度。
 |end/root
 }}
 {{Advancements
@@ -4504,7 +4505,7 @@
 |Dragon Head
 |祝君好运
 |終焉之境
-|杀死[[末影龙]]。
+|杀死末影龙。
 |end/kill_dragon
 }}
 {{Advancements
@@ -4513,7 +4514,7 @@
 |Dragon Egg
 |获得龙蛋
 |弒螭
-|在物品栏中获得[[龙蛋]]。
+|在物品栏中获得龙蛋。
 |end/dragon_egg
 }}
 {{Advancements
@@ -4521,7 +4522,7 @@
 |Ender Pearl
 |逃离这个岛屿
 |弒螭
-|扔[[末影珍珠]]或直接进入[[末地折跃门]]。
+|扔末影珍珠或直接进入末地折跃门。
 |end/enter_end_gateway
 }}
 {{Advancements
@@ -4530,16 +4531,16 @@
 |End Crystal
 |复活末影龙。
 |弒螭
-|召唤[[末影龙]]。
+|召唤末影龙。
 |end/respawn_dragon
 }}
 {{Advancements
 |title=口吐蓮花
 |bg=oval
 |Dragon's Breath
-|用玻璃瓶收集一些[[龙息]]。
+|用玻璃瓶收集一些龙息。
 |弒螭
-|在物品栏中获得[[龙息]]。
+|在物品栏中获得龙息。
 |end/dragon_breath
 }}
 {{Advancements
@@ -4547,7 +4548,7 @@
 |Purpur Block
 |进去吧，又能发生什么呢？
 |倏忽而逝
-|进入[[末地城]]。
+|进入末地城。
 |end/find_end_city
 }}
 {{Advancements
@@ -4556,7 +4557,7 @@
 |Elytra
 |找到鞘翅
 |終無之城
-|在物品栏中获得[[鞘翅]]。
+|在物品栏中获得鞘翅。
 |end/elytra
 }}
 {{Advancements
@@ -4566,9 +4567,9 @@
 |Shulker Shell
 |利用潜影贝的攻击向上漂浮50个方块。
 |終無之城
-|拥有[[飘浮]]状态效果，并移动垂直距离50个方块。
+|拥有飘浮状态效果，并移动垂直距离50个方块。
 |end/levitate
-|50[[经验]]
+|50经验
 }}
 
 === 冒险 ===
@@ -4583,7 +4584,7 @@
 |Empty Map
 |冒险、探索与战斗
 |—
-|杀死任意[[实体]]，或被任意[[实体]]杀死。
+|杀死任意实体，或被任意实体杀死。
 |adventure/root
 }}
 {{Advancements
@@ -4632,23 +4633,23 @@
 |Red Bed
 |改变你的重生点
 |闖蕩江湖
-|在[[床]]上睡觉，玩家一上床即可获得该成就，即使没有成功入眠。
+|在床上睡觉，玩家一上床即可获得该成就，即使没有成功入眠。
 |adventure/sleep_in_bed
 }}
 {{Advancements
 |bg=fancy
 |title=村鎮豪傑
 |Ominous Banner
-|成功在一场[[袭击]]中保卫村庄。
+|成功在一场袭击中保卫村庄。
 |自投四裔
 |—
 |adventure/hero_of_the_village
-|100 [[经验]]
+|100 经验
 }}
 {{Advancements
 |title=亡戟得矛
 |Trident
-|往什么东西扔出[[三叉戟]]。<br>注：别把你唯一的武器也抖掉了。
+|往什么东西扔出三叉戟。<br>注：别把你唯一的武器也抖掉了。
 |獵魔道士
 |—
 |adventure/throw_trident
@@ -4658,7 +4659,7 @@
 |Bow
 |用弓箭射点什么
 |獵魔道士
-|拉[[弓]]，让[[箭]]射到[[实体]]上。
+|拉弓，让箭射到实体上。
 |adventure/shoot_arrow
 }}
 {{Advancements
@@ -4669,13 +4670,13 @@
 |獵魔道士
 |杀死。其他生物被此进度忽略。
 |adventure/kill_all_mobs
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |title=雖死猶生
 |bg=oval
 |Totem of Undying
-|利用[[不死图腾]]逃离死神
+|利用不死图腾逃离死神
 |獵魔道士
 |—
 |adventure/totem_of_undying
@@ -4684,7 +4685,7 @@
 |title=招兵買馬
 |bg=oval
 |Carved Pumpkin
-|召唤一只[[铁傀儡]]来帮忙守卫村庄
+|召唤一只铁傀儡来帮忙守卫村庄
 |市不二價
 |生成一只铁傀儡。
 |adventure/summon_iron_golem
@@ -4697,7 +4698,7 @@
 |弩箭離弦
 |用带有贯穿附魔的弩和一支箭杀死两只幻翼
 |adventure/two_birds_one_arrow
-|65[[经验]]
+|65经验
 }}
 {{Advancements
 |title=天道好還
@@ -4715,7 +4716,7 @@
 |弩箭離弦
 |使用带穿透IV的弩一箭射杀5种不同的生物。
 |adventure/arbalistic
-|85[[经验]]
+|85经验
 }}
 {{Advancements
 |title=踏破鐵鞋
@@ -4725,14 +4726,14 @@
 |高枕無憂
 |到访。其他生物群系会被此进度忽略。
 |adventure/adventuring_time
-|500[[经验]]
+|500经验
 }}
 {{Advancements
 |title=一震之威
 |Trident
 |雷击一名村民
 |亡戟得矛
-|用带有引雷附魔的[[三叉戟]]产生的雷电击中[[村民]]。
+|用带有引雷附魔的三叉戟产生的雷电击中村民。
 |adventure/very_very_frightening
 }}
 {{Advancements
@@ -4742,9 +4743,9 @@
 |Arrow
 |从50米外干掉一只骷髅
 |箭無虛發
-|当玩家使用[[弓]]或[[三叉戟]]射杀一只[[骷髅]]时与其水平距离超过50米。
+|当玩家使用弓或三叉戟射杀一只骷髅时与其水平距离超过50米。
 |adventure/sniper_duel
-|50[[经验]]
+|50经验
 }}
 
 === 农牧业 ===
@@ -4791,7 +4792,7 @@
 |Fishing Rod
 |钓到一条鱼
 |行牧且耕
-|用[[钓鱼竿]]钓上一条鱼。
+|用钓鱼竿钓上一条鱼。
 |husbandry/fishy_business
 }}
 {{Advancements
@@ -4818,7 +4819,7 @@
 |吾命何來？
 |使中的每一种进行繁殖。其他生物被此进度忽略。
 |husbandry/bred_all_animals
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |title=齊貓要術
@@ -4828,14 +4829,14 @@
 |馴靜之交
 |
 |husbandry/complete_catalogue
-|50[[经验]]
+|50经验
 }}
 {{Advancements
 |title=緵罟漁獵
 |Bucket of Pufferfish
 |不用钓鱼竿抓住一条鱼！
 |漁涉
-|对着[[鱼]]使用[[水桶]]，获得[[鱼桶]]。
+|对着鱼使用水桶，获得鱼桶。
 |husbandry/tactical_fishing
 }}
 {{Advancements
@@ -4846,7 +4847,7 @@
 |鹹播秬黍
 |吃下中的每一种。其他食物被此进度忽略。
 |husbandry/balanced_diet
-|100[[经验]]
+|100经验
 }}
 {{Advancements
 |foot=1
@@ -4857,7 +4858,7 @@
 |鹹播秬黍
 |用光钻石锄的所有耐久，使其损毁。
 |husbandry/break_diamond_hoe
-|100[[经验]]
+|100经验
 }}
 
 ==终末之诗==
