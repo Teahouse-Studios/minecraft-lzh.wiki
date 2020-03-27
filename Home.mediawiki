@@ -1,0 +1,5323 @@
+本頁面描述了文言文標準譯名。
+
+文言文資源包中所有譯名'''必須按照本頁面譯名'''為準。書寫時請儘量使用繁體字。部分譯名可以參照[[wikipedia:lzh:礦藝|維基大典]]。
+
+* 小提示：可用Ctrl+F来找到自己想要校对的译名。
+* 介於版本的不斷更新，新的譯名會不斷加入，請密切關注更改。
+
+電量的原始Github地址：[https://github.com/dianliang233/minecraft-lzh]。這裏用於資源包發布的事宜。請fork後提交pull requests以獲得Collaborator權限。
+
+== 方块 ==
+注：带灰色背景的方块没有物品形式。
+{| class="wikitable stikitable sortable"
+! 方块 !! ID
+|-
+| height="32px"| [[空气|氣]]
+| <code>air</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[空气|穴氣]]
+| style="background-color: #D3D3D3;"| <code>cave_air</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[空气|虛氣]]
+| style="background-color: #D3D3D3;"| <code>void_air</code>
+|-
+| height="32px"| [[File:Stone.png|30px]] [[石头|巖]]
+| <code>stone</code>
+|-
+| height="32px"| [[File:Smooth Stone.png|30px]] [[平滑石头|潤巖]] 
+| <code>smooth_stone</code>
+|-
+| height="32px"| [[File:Granite.png|30px]] [[花岗岩|花剛巖]]
+| <code>granite</code>
+|-
+| height="32px"| [[File:Polished Granite.png|30px]] [[花岗岩|蓥花剛]]
+| <code>polished_granite</code>
+|-
+| height="32px"| [[File:Diorite.png|30px]] [[闪长岩|閃綠石]]
+| <code>diorite</code>
+|-
+| height="32px"| [[File:Polished Diorite.png|30px]] [[闪长岩|蓥閃綠]]
+| <code>polished_diorite</code>
+|-
+| height="32px"| [[File:Andesite.png|30px]] [[安山岩|鈉滑碤]]
+| <code>andesite</code>
+|-
+| height="32px"| [[File:Polished Andesite.png|30px]] [[安山岩|蓥鈉滑]] 
+| <code>polished_andesite</code>
+|-
+| height="32px"| [[File:Sandstone.png|30px]] [[砂岩|砂]] 
+| <code>sandstone</code> 
+|-
+| height="32px"| [[File:Smooth Sandstone.png|30px]] [[平滑砂岩|潤砂]] 
+| <code>smooth_sandstone</code>
+|-
+| height="32px"| [[File:Chiseled Sandstone.png|30px]] [[砂岩|鏨砂]] 
+| <code>chiseled_sandstone</code>
+|-
+| height="32px"| [[File:Cut Sandstone.png|30px]] [[砂岩|割砂]] 
+| <code>cut_sandstone</code>
+|-
+| height="32px"| [[File:Red Sandstone.png|30px]] [[砂岩|赤砂]]
+| <code>red_sandstone</code>
+|-
+| height="32px"| [[File:Smooth Red Sandstone.png|30px]] [[砂岩|潤赤砂]] 
+| <code>smooth_red_sandstone</code>
+|-
+| height="32px"| [[File:Chiseled Red Sandstone.png|30px]] [[砂岩|鏨赤砂]]
+| <code>chiseled_red_sandstone</code>
+|-
+| height="32px"| [[File:Cut Red Sandstone.png|30px]] [[砂岩|割赤砂]]
+| <code>cut_red_sandstone</code>
+|-
+| height="32px"| [[File:Cobblestone.png|30px]] [[圆石|䃮]]
+| <code>cobblestone</code>
+|-
+| height="32px"| [[File:Mossy Cobblestone.png|30px]] [[苔石|苔䃮]]
+| <code>mossy_cobblestone</code>
+|-
+| height="32px"| [[File:Prismarine.png|30px]] [[海晶石|海磷]]
+| <code>prismarine</code>
+|-
+| height="32px"| [[File:Dark Prismarine.png|30px]] [[暗海晶石|黯磷]]
+| <code>dark_prismarine</code>
+|-
+| height="32px"| [[File:Netherrack.png|30px]] [[地狱岩|下界椸]] 
+| <code>netherrack</code>
+|-
+| height="32px"| [[File:End Stone.png|30px]] [[末地石|終界巖]] 
+| <code>end_stone</code>
+|-
+| height="32px"| [[File:Obsidian.png|30px]] [[黑曜石]]
+| <code>obsidian</code>
+|-
+| height="32px"| [[File:Bedrock.png|30px]] [[基岩|基巖]] 
+| <code>bedrock</code>
+|-
+| height="32px"| [[File:Sand.png|30px]] [[沙子|沙]] 
+| <code>sand</code> 
+|-
+| height="32px"| [[File:Red Sand.png|30px]] [[红沙|赤沙]] 
+| <code>red_sand</code>
+|-
+| height="32px"| [[File:Gravel.png|30px]] [[沙砾|礫]] 
+| <code>gravel</code>
+|-
+| height="32px"| [[File:Soul Sand.png|30px]] [[灵魂沙|魂沙]] 
+| <code>soul_sand</code>
+|-
+| height="32px"| [[File:Stone Bricks.png|30px]] [[石砖|巖甎]]
+| <code>stone_bricks</code>
+|-
+| height="32px"| [[File:Mossy Stone Bricks.png|30px]] [[石砖|苔甎]]
+| <code>mossy_stone_bricks</code>
+|-
+| height="32px"| [[File:Cracked Stone Bricks.png|30px]] [[石砖|裂甎]]
+| <code>cracked_stone_bricks</code>
+|-
+| height="32px"| [[File:Chiseled Stone Bricks.png|30px]] [[石砖|鏨甎]]
+| <code>chiseled_stone_bricks</code>
+|-
+| height="32px"| [[File:Prismarine Bricks.png|30px]] [[海晶石砖|海磷甎]]
+| <code>prismarine_bricks</code>
+|-
+| height="32px"| [[File:End Stone Bricks.png|30px]] [[末地石砖|界巖甎]] 
+| <code>end_stone_bricks</code>
+|-
+| height="32px"| [[File:Bricks.png|30px]] [[砖块|甎]] 
+| <code>bricks</code>
+|-
+| height="32px"| [[File:Nether Bricks.png|30px]] [[地狱砖块|下界甎]] 
+| <code>nether_bricks</code>
+|-
+| height="32px"| [[File:Red Nether Bricks.png|30px]] [[红色地狱砖块|下界赤甎]]
+| <code>red_nether_bricks</code>
+|-
+| height="32px"| [[File:Grass Block.png|30px]] [[草方块|艸方]]
+| <code>grass_block</code>
+|-
+| height="32px"| [[File:Dirt.png|30px]] [[泥土|土]]
+| <code>dirt</code>
+|-
+| height="32px"| [[File:Coarse Dirt.png|30px]] [[砂土|堚]]
+| <code>coarse_dirt</code>
+|-
+| height="32px"| [[File:Podzol.png|30px]] [[灰化土|灰土]]
+| <code>podzol</code>
+|-
+| height="32px"| [[File:Farmland.png|30px]] [[耕地|疇]] 
+| <code>farmland</code>
+|-
+| height="32px"| [[File:Grass Path.png|30px]] [[草径|艸徑]]
+| <code>grass_path</code>
+|-
+| height="32px"| [[File:Mycelium.png|30px]] [[菌丝|潟]] 
+| <code>mycelium</code>
+|-
+| height="32px"| [[File:Oak Planks.png|30px]] [[木板|柞板]]
+| <code>oak_planks</code> 
+|-
+| height="32px"| [[File:Spruce Planks.png|30px]] [[木板|樅板]] 
+| <code>spruce_planks</code>
+|-
+| height="32px"| [[File:Birch Planks.png|30px]] [[木板|樺板]] 
+| <code>birch_planks</code> 
+|-
+| height="32px"| [[File:Jungle Planks.png|30px]] [[木板|叢莽板]] 
+| <code>jungle_planks</code>
+|-
+| height="32px"| [[File:Acacia Planks.png|30px]] [[木板|㭜板]] 
+| <code>acacia_planks</code> 
+|-
+| height="32px"| [[File:Dark Oak Planks.png|30px]] [[木板|黯柞板]] 
+| <code>dark_oak_planks</code>
+|-
+| height="32px"| [[File:Oak Sapling.png|30px]] [[树苗|柞秧]] 
+| <code>oak_sapling</code> 
+|-
+| height="32px"| [[File:Spruce Sapling.png|30px]] [[树苗|樅秧]] 
+| <code>spruce_sapling</code> 
+|-
+| height="32px"| [[File:Birch Sapling.png|30px]] [[树苗|樺秧]] 
+| <code>birch_sapling</code> 
+|-
+| height="32px"| [[File:Jungle Sapling.png|30px]] [[树苗|叢莽秧]] 
+| <code>jungle_sapling</code>
+|-
+| height="32px"| [[File:Acacia Sapling.png|30px]] [[树苗|㭜秧]] 
+| <code>acacia_sapling</code> 
+|-
+| height="32px"| [[File:Dark Oak Sapling.png|30px]] [[树苗|黯柞秧]] 
+| <code>dark_oak_sapling</code>
+|-
+| height="32px"| [[File:Oak Log Axis Y JE5 BE3.png|30px]] [[原木|柞樁]]
+| <code>oak_log</code> 
+|-
+| height="32px"| [[File:Spruce Log.png|30px]] [[原木|樅樁]]
+| <code>spruce_log</code>
+|-
+| height="32px"| [[File:Birch Log.png|30px]] [[原木|樺樁]]
+| <code>birch_log</code> 
+|-
+| height="32px"| [[File:Jungle Log.png|30px]] [[原木|叢莽樁]]
+| <code>jungle_log</code>
+|-
+| height="32px"| [[File:Acacia Log.png|30px]] [[原木|㭜樁]]
+| <code>acacia_log</code> 
+|-
+| height="32px"| [[File:Dark Oak Log.png|30px]] [[原木|黯柞樁]]
+| <code>dark_oak_log</code>
+|-
+| height="32px"| [[File:Stripped Oak Log.png|30px]] [[原木|既扡柞樁]]
+| <code>stripped_oak_log</code> 
+|-
+| height="32px"| [[File:Stripped Spruce Log.png|30px]] [[原木|既扡樅樁]]
+| <code>stripped_spruce_log</code>
+|-
+| height="32px"| [[File:Stripped Birch Log.png|30px]] [[原木|既扡樺樁]]
+| <code>stripped_birch_log</code> 
+|-
+| height="32px"| [[File:Stripped Jungle Log.png|30px]] [[原木|既扡叢莽樁]]
+| <code>stripped_jungle_log</code>
+|-
+| height="32px"| [[File:Stripped Acacia Log.png|30px]] [[原木|既扡㭜樁]]
+| <code>stripped_acacia_log</code> 
+|-
+| height="32px"| [[File:Stripped Dark Oak Log.png|30px]] [[原木|既扡黯柞樁]]
+| <code>stripped_dark_oak_log</code>
+|-
+| height="32px"| [[File:Stripped Oak Wood.png|30px]] [[木头|既扡柞木]]
+| <code>stripped_oak_wood</code> 
+|-
+| height="32px"| [[File:Stripped Spruce Wood.png|30px]] [[木头|既扡樅木]]
+| <code>stripped_spruce_wood</code>
+|-
+| height="32px"| [[File:Stripped Birch Wood.png|30px]] [[木头|既扡樺木]]
+| <code>stripped_birch_wood</code> 
+|-
+| height="32px"| [[File:Stripped Jungle Wood.png|30px]] [[木头|既扡叢莽木]]
+| <code>stripped_jungle_wood</code>
+|-
+| height="32px"| [[File:Stripped Acacia Wood.png|30px]] [[木头|既扡㭜木]]
+| <code>stripped_acacia_wood</code> 
+|-
+| height="32px"| [[File:Stripped Dark Oak Wood.png|30px]] [[木头|既扡黯柞木]]
+| <code>stripped_dark_oak_wood</code>
+|-
+| height="32px"| [[File:Oak Wood.png|30px]] [[木头|柞木]]
+| <code>oak_wood</code> 
+|-
+| height="32px"| [[File:Spruce Wood.png|30px]] [[木头|樅木]]
+| <code>spruce_wood</code>
+|-
+| height="32px"| [[File:Birch Wood.png|30px]] [[木头|樺木]]
+| <code>birch_wood</code> 
+|-
+| height="32px"| [[File:Jungle Wood.png|30px]] [[木头|叢莽木]]
+| <code>jungle_wood</code>
+|-
+| height="32px"| [[File:Acacia Wood.png|30px]] [[木头|㭜木]]
+| <code>acacia_wood</code> 
+|-
+| height="32px"| [[File:Dark Oak Wood.png|30px]] [[木头|黯柞木]]
+| <code>dark_oak_wood</code>
+|-
+| height="32px"| [[File:Oak Leaves.png|30px]] [[树叶|柞葉]] 
+| <code>oak_leaves</code> 
+|-
+| height="32px"| [[File:Spruce Leaves.png|30px]] [[树叶|樅葉]] 
+| <code>spruce_leaves</code>
+|-
+| height="32px"| [[File:Birch Leaves.png|30px]] [[树叶|樺葉]] 
+| <code>birch_leaves</code> 
+|-
+| height="32px"| [[File:Jungle Leaves.png|30px]] [[树叶|叢莽葉]] 
+| <code>jungle_leaves</code>
+|-
+| height="32px"| [[File:Acacia Leaves.png|30px]] [[树叶|㭜葉]] 
+| <code>acacia_leaves</code> 
+|-
+| height="32px"| [[File:Dark Oak Leaves.png|30px]] [[树叶|黯柞葉]] 
+| <code>dark_oak_leaves</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Fire.png|30px]] [[火]] 
+| style="background-color: #D3D3D3;"| <code>fire</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Water.png|30px]] [[水]] 
+| style="background-color: #D3D3D3;" | <code>water</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Bubble column.png|30px]] [[气泡柱|氣柱]] 
+| style="background-color: #D3D3D3;" | <code>bubble_column</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Lava.png|30px]] [[熔岩|熔巖]] 
+| style="background-color: #D3D3D3;" | <code>lava</code>
+|-
+| height="32px"| [[File:Snow.png|30px]] [[雪]]
+| <code>snow</code>
+|-
+| height="32px"| [[File:Snow Block.png|30px]] [[雪块|雪塊]]
+| <code>snow_block</code>
+|-
+| height="32px"| [[File:Ice.png|30px]] [[冰]]
+| <code>ice</code>
+|-
+| height="32px"| [[File:Packed Ice.png|30px]] [[浮冰|壓冰]]
+| <code>packed_ice</code>
+|-
+| height="32px"| [[File:Blue Ice.png|30px]] [[蓝冰|藍冰]]
+| <code>blue_ice</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Frosted ice1.png|30px]] [[霜冰]]
+| style="background-color: #D3D3D3;"| <code>frosted_ice</code>
+|-
+| height="32px"| [[File:Nether Quartz Ore.png|30px]] [[下界石英矿石|石英礦]] 
+| <code>nether_quartz_ore</code>
+|-
+| height="32px"| [[File:Block of Quartz.png|30px]] [[石英块|石英塊]]
+| <code>quartz_block</code>
+|-
+| height="32px"| [[File:Block of Quartz.png|30px]] [[石英块|潤石英塊]] 
+| <code>smooth_quartz</code>
+|-
+| height="32px"| [[File:Quartz Pillar.png|30px]] [[石英块|石英梁]]
+| <code>quartz_pillar</code>
+|-
+| height="32px"| [[File:Chiseled Quartz Block.png|30px]] [[石英块|鏨石英]]
+| <code>chiseled_quartz_block</code>
+|-
+| height="32px"| [[File:Purpur Block.png|30px]] [[紫珀块|紫珀]]
+| <code>purpur_block</code>
+|-
+| height="32px"| [[File:Purpur Pillar.png|30px]] [[紫珀柱|紫梁]]
+| <code>purpur_pillar</code>
+|-
+| height="32px"| [[File:Magma Block.png|30px]] [[岩浆块|岩漿塊]]
+| <code>magma_block</code>
+|-
+| height="32px"| [[File:Clay Block.png|30px]] [[粘土块|埴塊]] 
+| <code>clay</code>
+|-
+| height="32px"| [[File:Hay Bale.png|30px]] [[干草块|芻束]]
+| <code>hay_block</code>
+|-
+| height="32px"| [[File:Dried Kelp Block.png|30px]] [[干海带块|乾海帶塊]]
+| <code>dried_kelp_block</code>
+|-
+| height="32px"| [[File:Slime Block.png|30px]] [[粘液块|史萊姆塊]]
+| <code>slime_block</code>
+|-
+| height="32px"| [[File:Nether Wart Block.png|30px]] [[地狱疣块|下界疣塊]]
+| <code>nether_wart_block</code>
+|-
+| height="32px"| [[File:Bone Block.png|30px]] [[骨块|骨塊]]
+| <code>bone_block</code>
+|-
+| height="32px"| [[File:Redstone Ore.png|30px]] [[红石矿石|紅石礦]] 
+| <code>redstone_ore</code>
+|-
+| height="32px"| [[File:Block of Redstone.png|30px]] [[红石块|紅石塊]] 
+| <code>redstone_block</code>
+|-
+| height="32px"| [[File:Gold Ore.png|30px]] [[金矿石|金礦]]
+| <code>gold_ore</code>
+|-
+| height="32px"| [[File:Block of Gold.png|30px]] [[金块|金塊]]
+| <code>gold_block</code>
+|-
+| height="32px"| [[File:Iron Ore.png|30px]] [[铁矿石|鐵礦]]
+| <code>iron_ore</code>
+|-
+| height="32px"| [[File:Block of Iron.png|30px]] [[铁块|鐵塊]]
+| <code>iron_block</code>
+|-
+| height="32px"| [[File:Coal Ore.png|30px]] [[煤矿石|煤礦]]
+| <code>coal_ore</code>
+|-
+| height="32px"| [[File:Block of Coal.png|30px]] [[煤炭块|煤塊]]
+| <code>coal_block</code>
+|-
+| height="32px"| [[File:Lapis Lazuli Ore.png|30px]] [[青金石矿石|琅玕青礦]] 
+| <code>lapis_ore</code>
+|-
+| height="32px"| [[File:Lapis Lazuli Block.png|30px]] [[青金石块|琅玕青塊]] 
+| <code>lapis_block</code>
+|-
+| height="32px"| [[File:Emerald Ore.png|30px]] [[绿宝石矿石|祖母綠礦]] 
+| <code>emerald_ore</code>
+|-
+| height="32px"| [[File:Block of Emerald.png|30px]] [[绿宝石块|祖母綠塊]] 
+| <code>emerald_block</code>
+|-
+| height="32px"| [[File:Diamond Ore.png|30px]] [[钻石矿石|金剛石礦]] 
+| <code>diamond_ore</code>
+|-
+| height="32px"| [[File:Block of Diamond.png|30px]] [[钻石块|金剛石塊]] 
+| <code>diamond_block</code>
+|-
+| height="32px"| [[File:Sponge.png|30px]] [[海绵|綿]] 
+| <code>sponge</code> 
+|-
+| height="32px"| [[File:Wet Sponge.png|30px]] [[湿海绵|㵖綿]] 
+| <code>wet_sponge</code> 
+|-
+| height="32px"| [[File:Cobweb.png|30px]] [[蜘蛛网|蛛網]] 
+| <code>cobweb</code>
+|-
+| height="32px"| [[File:Vines.png|30px]] [[藤蔓|藤]] 
+| <code>vine</code>
+|-
+| height="32px"| [[File:Lily Pad.png|30px]] [[睡莲|蓮葉]] 
+| <code>lily_pad</code>
+|-
+| height="32px"| [[File:Ladder.png|30px]] [[梯子|梯]] 
+| <code>ladder</code>
+|-
+| [[File:Standing_Scaffolding.png|30px]] [[脚手架|桟架]]
+| {{code|scaffolding}}
+|-
+| height="32px"| [[File:Rail.png|30px]] [[铁轨|軌]] 
+| <code>rail</code>
+|-
+| height="32px"| [[File:TNT.png|30px]] [[TNT|炸藥]] 
+| <code>tnt</code>
+|-
+| height="32px"| [[File:Torch.png|30px]] [[火把|炬]]
+| <code>torch</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Wall Torch.png|30px]] [[火把|壁中炬]]
+| style="background-color: #D3D3D3;"| <code>wall_torch</code>
+|-
+| [[File:Campfire.png|30px]] [[营火|營火]]
+| {{code|campfire}}
+|-
+| [[File:Lantern.png|30px]] [[灯笼|燈]]
+| {{code|lantern}}
+|-
+| height="32px"| [[File:Jack o'Lantern.png|30px]] [[南瓜灯]] 
+| <code>jack_o_lantern</code> 
+|-
+| height="32px"| [[File:Glowstone.png|30px]] [[荧石]] 
+| <code>glowstone</code>
+|-
+| height="32px"| [[File:Sea Lantern.png|30px]] [[海晶灯|海磷燈]]
+| <code>sea_lantern</code>
+|-
+| height="32px"| [[File:End Rod.png|30px]] [[末地烛]]
+| <code>end_rod</code>
+|-
+| height="32px"| [[File:Shulker Box.png|30px]] [[潜影盒|界伏盒]]
+| <code>shulker_box</code>
+|-
+| height="32px"| [[File:White Shulker Box.png|30px]] [[潜影盒|白界伏盒]]
+| <code>white_shulker_box</code>
+|-
+| height="32px"| [[File:Orange Shulker Box.png|30px]] [[潜影盒|橘界伏盒]]
+| <code>orange_shulker_box</code>
+|-
+| height="32px"| [[File:Magenta Shulker Box.png|30px]] [[潜影盒|洋紅界伏盒]]
+| <code>magenta_shulker_box</code>
+|-
+| height="32px"| [[File:Light Blue Shulker Box.png|30px]] [[潜影盒|亮蘭界伏盒]]
+| <code>light_blue_shulker_box</code>
+|-
+| height="32px"| [[File:Yellow Shulker Box.png|30px]] [[潜影盒|黃界伏盒]]
+| <code>yellow_shulker_box</code>
+|-
+| height="32px"| [[File:Lime Shulker Box.png|30px]] [[潜影盒|櫻草界伏盒]]
+| <code>lime_shulker_box</code>
+|-
+| height="32px"| [[File:Pink Shulker Box.png|30px]] [[潜影盒|粉紅界伏盒]]
+| <code>pink_shulker_box</code>
+|-
+| height="32px"| [[File:Gray Shulker Box.png|30px]] [[潜影盒|灰界伏盒]]
+| <code>gray_shulker_box</code>
+|-
+| height="32px"| [[File:Light Gray Shulker Box.png|30px]] [[潜影盒|銀界伏盒]]
+| <code>light_gray_shulker_box</code>
+|-
+| height="32px"| [[File:Cyan Shulker Box.png|30px]] [[潜影盒|青界伏盒]]
+| <code>cyan_shulker_box</code>
+|-
+| height="32px"| [[File:Purple Shulker Box.png|30px]] [[潜影盒|紫界伏盒]]
+| <code>purple_shulker_box</code>
+|-
+| height="32px"| [[File:Blue Shulker Box.png|30px]] [[潜影盒|藍界伏盒]]
+| <code>blue_shulker_box</code>
+|-
+| height="32px"| [[File:Brown Shulker Box.png|30px]] [[潜影盒|褐界伏盒]]
+| <code>brown_shulker_box</code>
+|-
+| height="32px"| [[File:Green Shulker Box.png|30px]] [[潜影盒|綠界伏盒]]
+| <code>green_shulker_box</code>
+|-
+| height="32px"| [[File:Red Shulker Box.png|30px]] [[潜影盒|赤界伏盒]]
+| <code>red_shulker_box</code>
+|-
+| height="32px"| [[File:Black Shulker Box.png|30px]] [[潜影盒|黑界伏盒]]
+| <code>black_shulker_box</code>
+|-
+| height="32px"| [[File:Ender Chest.png|30px]] [[末地箱|終界匣]] 
+| <code>ender_chest</code>
+|-
+| height="32px"| [[File:Chest.png|30px]] [[箱子|匣]] 
+| <code>chest</code>
+|-
+| height="32px"| [[File:Hopper.png|30px]] [[漏斗]]
+| <code>hopper</code>
+|-
+| height="32px"| [[File:Bookshelf.png|30px]] [[书架]]
+| <code>bookshelf</code>
+|-
+| height="32px"| [[File:Cauldron.png|30px]] [[炼药锅|鍋]]
+| <code>cauldron</code>
+|-
+| height="32px"| [[File:Jukebox.png|30px]] [[唱片机|留聲機]] 
+| <code>jukebox</code>
+|-
+| [[File:Composter.png|30px]] [[堆肥桶]]
+| {{code|composter}}
+|-
+| [[File:Barrel.png|30px]] [[木桶]]
+| {{code|barrel}}
+|-
+| height="32px"| [[File:Crafting Table.png|30px]] [[工作台]] 
+| <code>crafting_table</code>
+|-
+| height="32px"| [[File:Furnace.png|30px]] [[熔炉|爐]] 
+| <code>furnace</code>
+|-
+| height="32px"| [[File:Brewing Stand.png|30px]] [[酿造台]]
+| <code>brewing_stand</code>
+|-
+| height="32px"| [[File:Enchantment Table.png|30px]] [[附魔台|施術台]] 
+| <code>enchanting_table</code>
+|-
+| [[File:Loom.png|30px]] [[织布机]]
+| {{code|loom}}
+|-
+| [[File:Smoker.png|30px]] [[烟熏炉|煙爐]]
+| {{code|smoker}}
+|-
+| [[File:Blast Furnace.png|30px]] [[高炉|高爐]]
+| {{code|blast_furnace}}
+|-
+| [[File:Cartography Table.png|30px]] [[制图台]]
+| {{code|cartography_table}}
+|-
+| [[File:Fletching Table.png|30px]] [[制箭台]]
+| {{code|fletching_table}}
+|-
+| [[File:Grindstone.png|30px]] [[砂轮|錯]]
+| {{code|grindstone}}
+|-
+| [[File:Lectern.png|30px]] [[讲台]]
+| {{code|lectern}}
+|-
+| [[File:Smithing Table.png|30px]] [[锻造台]]
+| {{code|smithing_table}}
+|-
+| [[File:Stonecutter.png|30px]] [[切石机]]
+| {{code|stonecutter}}
+|-
+| height="32px"| [[File:White Wool.png|30px]] [[羊毛|白絨]] 
+| <code>white_wool</code>
+|-
+| height="32px"| [[File:Orange Wool.png|30px]] [[羊毛|橘絨]]
+| <code>orange_wool</code>
+|-
+| height="32px"| [[File:Magenta Wool.png|30px]] [[羊毛|洋紅絨]]
+| <code>magenta_wool</code>
+|-
+| height="32px"| [[File:Light Blue Wool.png|30px]] [[羊毛|亮蘭絨]]
+| <code>light_blue_wool</code>
+|-
+| height="32px"| [[File:Yellow Wool.png|30px]] [[羊毛|黃絨]]
+| <code>yellow_wool</code>
+|-
+| height="32px"| [[File:Lime Wool.png|30px]] [[羊毛|櫻草絨]]
+| <code>lime_wool</code>
+|-
+| height="32px"| [[File:Pink Wool.png|30px]] [[羊毛|粉紅絨]]
+| <code>pink_wool</code>
+|-
+| height="32px"| [[File:Gray Wool.png|30px]] [[羊毛|灰絨]]
+| <code>gray_wool</code>
+|-
+| height="32px"| [[File:Light Gray Wool.png|30px]] [[羊毛|銀絨]]
+| <code>light_gray_wool</code>
+|-
+| height="32px"| [[File:Cyan Wool.png|30px]] [[羊毛|青絨]]
+| <code>cyan_wool</code>
+|-
+| height="32px"| [[File:Purple Wool.png|30px]] [[羊毛|紫絨]]
+| <code>purple_wool</code>
+|-
+| height="32px"| [[File:Blue Wool.png|30px]] [[羊毛|藍絨]]
+| <code>blue_wool</code>
+|-
+| height="32px"| [[File:Brown Wool.png|30px]] [[羊毛|褐絨]]
+| <code>brown_wool</code>
+|-
+| height="32px"| [[File:Green Wool.png|30px]] [[羊毛|綠絨]]
+| <code>green_wool</code>
+|-
+| height="32px"| [[File:Red Wool.png|30px]] [[羊毛|赤絨]]
+| <code>red_wool</code>
+|-
+| height="32px"| [[File:Black Wool.png|30px]] [[羊毛|黑絨]]
+| <code>black_wool</code>
+|-
+| height="32px"| [[File:Oak Slab.png|30px]] [[台阶|橡木版]] 
+| <code>oak_slab</code>
+|-
+| height="32px"| [[File:Oak Slab.png|30px]] [[台阶|巖化橡木版]]
+| <code>petrified_oak_slab</code>
+|-
+| height="32px"| [[File:Spruce Slab.png|30px]] [[台阶|杉木版]] 
+| <code>spruce_slab</code>
+|-
+| height="32px"| [[File:Birch Slab.png|30px]] [[台阶|樺木版]] 
+| <code>birch_slab</code> 
+|-
+| height="32px"| [[File:Jungle Slab.png|30px]] [[台阶|喬木版]] 
+| <code>jungle_slab</code>
+|-
+| height="32px"| [[File:Acacia Slab.png|30px]] [[台阶|合歡木版]] 
+| <code>acacia_slab</code> 
+|-
+| height="32px"| [[File:Dark Oak Slab.png|30px]] [[台阶|老橡木版]] 
+| <code>dark_oak_slab</code>
+|-
+| height="32px"| [[File:Stone Slab.png|30px]] [[台阶|巖版]] 
+| <code>stone_slab</code>
+|-
+| [[File:Smooth Stone Slab.png|30px]] [[台阶|潤巖版]]
+| {{code|smooth_stone_slab}}
+|-
+| [[File:Granite Slab.png|30px]] [[台阶|花崗巖版]]
+| {{code|granite_slab}}
+|-
+| [[File:Polished Granite Slab.png|30px]] [[台阶|錯花崗版]]
+| {{code|polished_granite_slab}}
+|-
+| [[File:Diorite Slab.png|30px]] [[台阶|閃綠版]]
+| {{code|diorite_slab}}
+|-
+| [[File:Polished Diorite Slab.png|30px]] [[台阶|錯閃綠版]]
+| {{code|polished_diorite_slab}}
+|-
+| [[File:Andesite Slab.png|30px]] [[台阶|鈉滑版]]
+| {{code|andesite_slab}}
+|-
+| [[File:Polished Andesite Slab.png|30px]] [[台阶|錯鈉滑版]]
+| {{code|polished_andesite_slab}}
+|-
+| height="32px"| [[File:Sandstone Slab.png|30px]] [[台阶|砂版]] 
+| <code>sandstone_slab</code>
+|-
+| [[File:Smooth Sandstone Slab.png|30px]] [[台阶|潤砂版]]
+| {{code|smooth_sandstone_slab}}
+|-
+| [[File:Cut Sandstone Slab.png|30px]] [[台阶|割砂版]]
+| {{code|cut_sandstone_slab}}
+|-
+| height="32px"| [[File:Red Sandstone Slab.png|30px]] [[台阶|赤砂版]] 
+| <code>red_sandstone_slab</code>
+|-
+| [[File:Smooth Red Sandstone Slab.png |30px]] [[台阶|潤赤砂版]]
+| {{code|smooth_red_sandstone_slab}}
+|-
+| [[File:Cut Red Sandstone Slab.png|30px]] [[台阶|割赤砂版]]
+| {{code|cut_red_sandstone_slab}}
+|-
+| height="32px"| [[File:Cobblestone Slab.png|30px]] [[台阶|礓版]] 
+| <code>cobblestone_slab</code>
+|-
+| [[File:Mossy Cobblestone Slab.png|30px]] [[台阶|苔礓版]]
+| {{code|mossy_cobblestone_slab}}
+|-
+| height="32px"| [[File:Prismarine Slab.png|30px]] [[台阶|海磷版]] 
+| <code>prismarine_slab</code>
+|-
+| height="32px"| [[File:Dark Prismarine Slab.png|30px]] [[台阶|黯磷版]] 
+| <code>dark_prismarine_slab</code>
+|-
+| height="32px"| [[File:Stone Brick Slab.png|30px]] [[台阶|巖甎版]] 
+| <code>stone_brick_slab</code>
+|-
+| [[File:Mossy Stone Brick Slab.png|30px]] [[台阶|苔甎版]]
+| {{code|mossy_stone_brick_slab}}
+|-
+| height="32px"| [[File:Prismarine Brick Slab.png|30px]] [[台阶|海磷甎版]] 
+| <code>prismarine_brick_slab</code>
+|-
+| height="32px"| [[File:end Stone Brick Slab.png|30px]] [[台阶|界巖甎版]] 
+| <code>end_stone_brick_slab</code>
+|-
+| height="32px"| [[File:Brick Slab.png|30px]] [[台阶|甎版]] 
+| <code>brick_slab</code>
+|-
+| height="32px"| [[File:Nether Brick Slab.png|30px]] [[台阶|下界甎版]] 
+| <code>nether_brick_slab</code>
+|-
+| [[File:Red Nether Brick Slab.png|30px]] [[台阶|下界赤甎版]]
+| {{code|red_nether_brick_slab}}
+|-
+| height="32px"| [[File:Quartz Slab.png|30px]] [[台阶|石英版]] 
+| <code>quartz_slab</code>
+|-
+| [[File:Quartz Slab.png|30px]] [[台阶|潤石英版]]
+| {{code|smooth_quartz_slab}}
+|-
+| height="32px"| [[File:Purpur Slab.png|30px]] [[台阶|紫珀版]] 
+| <code>purpur_slab</code>
+|-
+| height="32px"| [[File:Oak Stairs.png|30px]] [[楼梯|橡木階]] 
+| <code>oak_stairs</code> 
+|-
+| height="32px"| [[File:Spruce Stairs.png|30px]] [[楼梯|杉木階]] 
+| <code>spruce_stairs</code>
+|-
+| height="32px"| [[File:Birch Stairs.png|30px]] [[楼梯|樺木階]] 
+| <code>birch_stairs</code> 
+|-
+| height="32px"| [[File:Jungle Stairs.png|30px]] [[楼梯|喬木階]] 
+| <code>jungle_stairs</code>
+|-
+| height="32px"| [[File:Acacia Stairs.png|30px]] [[楼梯|合歡木階]] 
+| <code>acacia_stairs</code>
+|-
+| height="32px"| [[File:Dark Oak Stairs.png|30px]] [[楼梯|老橡木階]] 
+| <code>dark_oak_stairs</code> 
+|-
+| [[File:Stone Stairs.png|30px]] [[楼梯|巖階]]
+| {{code|stone_stairs}}
+|-
+| [[File:Granite Stairs.png|30px]] [[楼梯|花崗階]]
+| {{code|granite_stairs}}
+|-
+| [[File:Polished Granite Stairs.png|30px]] [[楼梯|錯花崗階]]
+| {{code|polished_granite_stairs}}
+|-
+| [[File:Diorite Stairs.png|30px]] [[楼梯|閃綠階]]
+| {{code|diorite_stairs}}
+|-
+| [[File:Polished Diorite Stairs.png|30px]] [[楼梯|錯閃綠階]]
+| {{code|polished_diorite_stairs}}
+|-
+| [[File:Andesite Stairs.png|30px]] [[楼梯|鈉滑階]]
+| {{code|andesite_stairs}}
+|-
+| [[File:Polished Andesite Stairs.png|30px]] [[楼梯|錯鈉滑階]]
+| {{code|polished_andesite_stairs}}
+|-
+| height="32px"| [[File:Cobblestone Stairs.png|30px]] [[楼梯|礓階]] 
+| <code>cobblestone_stairs</code>
+|-
+| [[File:Mossy Cobblestone Stairs.png|30px]] [[楼梯|苔礓階]]
+| {{code|mossy_cobblestone_stairs}}
+|-
+| height="32px"| [[File:Prismarine Stairs.png|30px]] [[楼梯|海磷階]]
+| <code>prismarine_stairs</code>
+|-
+| height="32px"| [[File:Dark Prismarine Stairs.png|30px]] [[楼梯|黯磷階]]
+| <code>dark_prismarine_stairs</code>
+|-
+| height="32px"| [[File:Sandstone Stairs.png|30px]] [[楼梯|砂階]] 
+| <code>sandstone_stairs</code>
+|-
+| [[File:Smooth Sandstone Stairs.png|30px]] [[楼梯|潤砂階]]
+| {{code|smooth_sandstone_stairs}}
+|-
+| height="32px"| [[File:Red Sandstone Stairs.png|30px]] [[楼梯|赤砂階]]
+| <code>red_sandstone_stairs</code>
+|-
+| [[File:Smooth Red Sandstone Stairs.png|30px]] [[楼梯|潤赤砂階]]
+| {{code|smooth_red_sandstone_stairs}}
+|-
+| height="32px"| [[File:Stone Brick Stairs.png|30px]] [[楼梯|巖甎階]] 
+| <code>stone_brick_stairs</code>
+|-
+| [[File:Mossy Stone Brick Stairs.png|30px]] [[楼梯|苔甎階]]
+| {{code|mossy_stone_brick_stairs}}
+|-
+| height="32px"| [[File:Prismarine Brick Stairs.png|30px]] [[楼梯|海磷甎階]]
+| <code>prismarine_brick_stairs</code>
+|-
+| [[File:End Stone Brick Stairs.png|30px]] [[楼梯|界巖甎階]]
+| {{code|end_stone_brick_stairs}}
+|-
+| height="32px"| [[File:Brick Stairs.png|30px]] [[楼梯|甎階]] 
+| <code>brick_stairs</code> 
+|-
+| height="32px"| [[File:Nether Brick Stairs.png|30px]] [[楼梯|下界甎階]] 
+| <code>nether_brick_stairs</code>
+|-
+| [[File:Red Nether Brick Stairs.png|30px]] [[楼梯|下界赤甎階]]
+| {{code|red_nether_brick_stairs}}
+|-
+| height="32px"| [[File:Quartz Stairs.png|30px]] [[楼梯|石英階]] 
+| <code>quartz_stairs</code>
+|-
+| [[File:Quartz Stairs.png|30px]] [[楼梯|潤石英階]]
+| {{code|smooth_quartz_stairs}}
+|-
+| height="32px"| [[File:Purpur Stairs.png|30px]] [[楼梯|紫珀階]]
+| <code>purpur_stairs</code>
+|-
+| height="32px"| [[File:Redstone Torch.png|30px]] [[红石火把|紅石炬]]
+| <code>redstone_torch</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Redstone Wall Torch.png|30px]] [[红石火把|壁中紅石炬]]
+| style="background-color: #D3D3D3;" | <code>redstone_wall_torch</code>
+|-
+| height="32px"| [[File:Lever.png|30px]] [[拉杆]] 
+| <code>lever</code>
+|-
+| height="32px"| [[File:Stone Pressure Plate.png|30px]] [[压力板|石质压力板]] 
+| <code>stone_pressure_plate</code>
+|-
+| height="32px"| [[File:Oak Pressure Plate.png|30px]] [[压力板|橡木压力板]] 
+| <code>oak_pressure_plate</code> 
+|-
+| height="32px"| [[File:Spruce Pressure Plate.png|30px]] [[压力板|云杉木压力板]] 
+| <code>spruce_pressure_plate</code>
+|-
+| height="32px"| [[File:Birch Pressure Plate.png|30px]] [[压力板|白桦木压力板]] 
+| <code>birch_pressure_plate</code> 
+|-
+| height="32px"| [[File:Jungle Pressure Plate.png|30px]] [[压力板|丛林木压力板]] 
+| <code>jungle_pressure_plate</code>
+|-
+| height="32px"| [[File:Acacia Pressure Plate.png|30px]] [[压力板|金合欢木压力板]] 
+| <code>acacia_pressure_plate</code>
+|-
+| height="32px"| [[File:Dark Oak Pressure Plate.png|30px]] [[压力板|深色橡木压力板]] 
+| <code>dark_oak_pressure_plate</code> 
+|-
+| height="32px"| [[File:Light Weighted Pressure Plate.png|30px]] [[压力板|轻质测重压力板]] 
+| <code>light_weighted_pressure_plate</code>
+|-
+| height="32px"| [[File:Heavy Weighted Pressure Plate.png|30px]] [[压力板|重质测重压力板]] 
+| <code>heavy_weighted_pressure_plate</code> 
+
+|-
+| height="32px"| [[File:Stone Button.png|30px]] [[按钮|石质按钮]] 
+| <code>stone_button</code>
+|-
+| height="32px"| [[File:Oak Button.png|30px]] [[按钮|橡木按钮]] 
+| <code>oak_button</code> 
+|-
+| height="32px"| [[File:Spruce Button.png|30px]] [[按钮|云杉木按钮]] 
+| <code>spruce_button</code>
+|-
+| height="32px"| [[File:Birch Button.png|30px]] [[按钮|白桦木按钮]] 
+| <code>birch_button</code> 
+|-
+| height="32px"| [[File:Jungle Button.png|30px]] [[按钮|丛林木按钮]] 
+| <code>jungle_button</code>
+|-
+| height="32px"| [[File:Acacia Button.png|30px]] [[按钮|金合欢木按钮]] 
+| <code>acacia_button</code>
+|-
+| height="32px"| [[File:Dark Oak Button.png|30px]] [[按钮|深色橡木按钮]] 
+| <code>dark_oak_button</code>
+|-
+| height="32px"| [[File:Trapped Chest.png|30px]] [[陷阱箱|機關匣]]
+| <code>trapped_chest</code>
+|-
+| height="32px"| [[File:Tripwire Hook.png|30px]] [[绊线钩]] 
+| <code>tripwire_hook</code> 
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Tripwire.png|30px]] [[绊线]]
+| style="background-color: #D3D3D3;"| <code>tripwire</code>
+|-
+| height="32px"| [[File:Detector Rail.png|30px]] [[探测铁轨]] 
+| <code>detector_rail</code>
+|-
+| height="32px"| [[File:Observer.png|30px]] [[侦测器]]
+| <code>observer</code>
+|-
+| height="32px"| [[File:Daylight Detector.png|30px]] [[阳光传感器]] 
+| <code>daylight_detector</code>
+
+|-
+| height="32px"| [[File:Redstone Repeater.png|30px]] [[红石中继器]]
+| <code>repeater</code>
+|-
+| height="32px"| [[File:Redstone Comparator.png|30px]] [[红石比较器]]
+| <code>comparator</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Redstone Wire.png|30px]] [[红石粉|紅石粉]] 
+| style="background-color: #D3D3D3;"| <code>redstone_wire</code>
+|-
+| height="32px"| [[File:Dispenser.png|30px]] [[发射器]] 
+| <code>dispenser</code>
+|-
+| height="32px"| [[File:Dropper.png|30px]] [[投掷器]] 
+| <code>dropper</code>
+|-
+| height="32px"| [[File:Note Block.png|30px]] [[音符盒]] 
+| <code>note_block</code>
+|-
+| height="32px"| [[File:Powered Rail.png|30px]] [[充能铁轨]] 
+| <code>powered_rail</code>
+|-
+| height="32px"| [[File:Activator Rail.png|30px]] [[激活铁轨]] 
+| <code>activator_rail</code>
+|-
+| height="32px"| [[File:Sticky Piston.png|30px]] [[活塞|粘性活塞]] 
+| <code>sticky_piston</code>
+|-
+| height="32px"| [[File:Piston.png|30px]] [[活塞]] 
+| <code>piston</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Piston Head.png|30px]] [[活塞#活塞头|活塞头]] 
+| style="background-color: #D3D3D3;" | <code>piston_head</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[活塞#活塞臂|移动中的活塞]] 
+| style="background-color: #D3D3D3;" | <code>moving_piston</code>
+|-
+| height="32px"| [[File:Redstone Lamp.png|30px]] [[红石灯|紅石燈]] 
+| <code>redstone_lamp</code>
+|-
+| height="32px"| [[File:Iron Bars.png|30px]] [[铁栏杆]] 
+| <code>iron_bars</code>
+|-
+| height="32px"| [[File:Oak Fence.png|30px]] [[栅栏|橡木栅栏]] 
+| <code>oak_fence</code> 
+|-
+| height="32px"| [[File:Spruce Fence.png|30px]] [[栅栏|云杉木栅栏]] 
+| <code>spruce_fence</code>
+|-
+| height="32px"| [[File:Birch Fence.png|30px]] [[栅栏|白桦木栅栏]] 
+| <code>birch_fence</code> 
+|-
+| height="32px"| [[File:Jungle Fence.png|30px]] [[栅栏|丛林木栅栏]] 
+| <code>jungle_fence</code>
+|-
+| height="32px"| [[File:Acacia Fence.png|30px]] [[栅栏|金合欢栅栏]] 
+| <code>acacia_fence</code>
+|-
+| height="32px"| [[File:Dark Oak Fence.png|30px]] [[栅栏|深色橡木栅栏]] 
+| <code>dark_oak_fence</code> 
+|-
+| height="32px"| [[File:Nether Brick Fence.png|30px]] [[栅栏|地狱砖栅栏]] 
+| <code>nether_brick_fence</code>
+|-
+| height="32px"| [[File:Oak Trapdoor.png|30px]] [[活板门|橡木活板门]] 
+| <code>oak_trapdoor</code> 
+|-
+| height="32px"| [[File:Spruce Trapdoor.png|30px]] [[活板门|云杉木活板门]] 
+| <code>spruce_trapdoor</code>
+|-
+| height="32px"| [[File:Birch Trapdoor.png|30px]] [[活板门|白桦木活板门]] 
+| <code>birch_trapdoor</code> 
+|-
+| height="32px"| [[File:Jungle Trapdoor.png|30px]] [[活板门|丛林木活板门]] 
+| <code>jungle_trapdoor</code>
+|-
+| height="32px"| [[File:Acacia Trapdoor.png|30px]] [[活板门|金合欢木活板门]] 
+| <code>acacia_trapdoor</code>
+|-
+| height="32px"| [[File:Dark Oak Trapdoor.png|30px]] [[活板门|深色橡木活板门]] 
+| <code>dark_oak_trapdoor</code> 
+|-
+| height="32px"| [[File:Iron Trapdoor.png|30px]] [[活板门|铁活板门]]
+| <code>iron_trapdoor</code>
+|-
+| height="32px"| [[File:Stone.png|30px]] [[被虫蚀的方块|蟲蝕巖]]
+| <code>infested_stone</code>
+|-
+| height="32px"| [[File:Cobblestone.png|30px]] [[被虫蚀的方块|蟲蝕礓]]
+| <code>infested_cobblestone</code>
+|-
+| height="32px"| [[File:Stone Bricks.png|30px]] [[被虫蚀的方块|蟲蝕巖甎]]
+| <code>infested_stone_bricks</code>
+|-
+| height="32px"| [[File:Mossy Stone Bricks.png|30px]] [[被虫蚀的方块|蟲蝕苔甎]]
+| <code>infested_mossy_stone_bricks</code>
+|-
+| height="32px"| [[File:Cracked Stone Bricks.png|30px]] [[被虫蚀的方块|蟲蝕裂甎]]
+| <code>infested_cracked_stone_bricks</code>
+|-
+| height="32px"| [[File:Chiseled Stone Bricks.png|30px]] [[被虫蚀的方块|蟲蝕鏨甎]]
+| <code>infested_chiseled_stone_bricks</code>
+|-
+| height="32px"| [[File:Oak Fence Gate (Closed).png|30px]] [[栅栏门|橡木栅栏门]] 
+| <code>oak_fence_gate</code> 
+|-
+| height="32px"| [[File:Spruce Fence Gate (Closed).png|30px]] [[栅栏门|云杉木栅栏门]] 
+| <code>spruce_fence_gate</code>
+|-
+| height="32px"| [[File:Birch Fence Gate (Closed).png|30px]] [[栅栏门|白桦木栅栏门]] 
+| <code>birch_fence_gate</code> 
+|-
+| height="32px"| [[File:Jungle Fence Gate (Closed).png|30px]] [[栅栏门|丛林木栅栏门]] 
+| <code>jungle_fence_gate</code>
+|-
+| height="32px"| [[File:Acacia Fence Gate (Closed).png|30px]] [[栅栏门|金合欢木栅栏门]] 
+| <code>acacia_fence_gate</code>
+|-
+| height="32px"| [[File:Dark Oak Fence Gate (Closed).png|30px]] [[栅栏门|深色橡木栅栏门]] 
+| <code>dark_oak_fence_gate</code> 
+|-
+| [[File:Granite Wall.png|30px]] [[墙|花崗墻]]
+| {{code|granite_wall}}
+|-
+| [[File:Diorite Wall.png|30px]] [[墙|閃綠墻]]
+| {{code|diorite_wall}}
+|-
+| [[File:Andesite Wall.png|30px]] [[墙|鈉滑墻]]
+| {{code|andesite_wall}}
+|-
+| [[File:Sandstone Wall.png|30px]] [[墙|砂墻]]
+| {{code|sandstone_wall}}
+|-
+| [[File:Red Sandstone Wall.png|30px]] [[墙|赤砂墻]]
+| {{code|red_sandstone_wall}}
+|-
+| height="32px"| [[File:Cobblestone Wall.png|30px]] [[墙|礓墻]]
+| <code>cobblestone_wall</code>
+|-
+| height="32px"| [[File:Mossy Cobblestone Wall.png|30px]] [[墙|苔礓墙]]
+| <code>mossy_cobblestone_wall</code>
+|-
+| [[File:Prismarine Wall.png|30px]] [[墙|海磷墻]]
+| {{code|prismarine_wall}}
+|-
+| [[File:Stone Brick Wall.png|30px]] [[墙|巖甎墻]]
+| {{code|stone_brick_wall}}
+|-
+| [[File:Mossy Stone Brick Wall.png|30px]] [[墙|苔甎墻]]
+| {{code|mossy_stone_brick_wall}}
+|-
+| [[File:End Stone Brick Wall.png|30px]] [[墙|界巖甎墻]]
+| {{code|end_stone_brick_wall}}
+|-
+| [[File:Brick Wall.png|30px]] [[墙|甎墻]]
+| {{code|brick_wall}}
+|-
+| [[File:Nether Brick Wall.png|30px]] [[墙|下界巖甎墻]]
+| {{code|nether_brick_wall}}
+|-
+| [[File:Red Nether Brick Wall.png|30px]] [[墙|下界赤巖甎墻]]
+| {{code|red_nether_brick_wall}}
+|-
+| height="32px"| [[File:Anvil.png|30px]] [[铁砧|砧]]
+| <code>anvil</code>
+|-
+| height="32px"| [[File:Chipped Anvil.png|30px]] [[铁砧|裂砧]]
+| <code>chipped_anvil</code>
+|-
+| height="32px"| [[File:Damaged Anvil.png|30px]] [[铁砧|損砧]]
+| <code>damaged_anvil</code>
+|-
+| height="32px"| [[File:Terracotta.png|30px]] [[陶瓦|陶]]
+| <code>terracotta</code>
+|-
+| height="32px"| [[File:White Terracotta.png|30px]] [[陶瓦|白陶]]
+| <code>white_terracotta</code>
+|-
+| height="32px"| [[File:Orange Terracotta.png|30px]] [[陶瓦|橘陶]]
+| <code>orange_terracotta</code>
+|-
+| height="32px"| [[File:Magenta Terracotta.png|30px]] [[陶瓦|洋紅陶]]
+| <code>magenta_terracotta</code>
+|-
+| height="32px"| [[File:Light Blue Terracotta.png|30px]] [[陶瓦|亮蘭陶]]
+| <code>light_blue_terracotta</code>
+|-
+| height="32px"| [[File:Yellow Terracotta.png|30px]] [[陶瓦|黃陶]]
+| <code>yellow_terracotta</code>
+|-
+| height="32px"| [[File:Lime Terracotta.png|30px]] [[陶瓦|櫻草陶]]
+| <code>lime_terracotta</code>
+|-
+| height="32px"| [[File:Pink Terracotta.png|30px]] [[陶瓦|粉紅陶]]
+| <code>pink_terracotta</code>
+|-
+| height="32px"| [[File:Gray Terracotta.png|30px]] [[陶瓦|灰陶]]
+| <code>gray_terracotta</code>
+|-
+| height="32px"| [[File:Light Gray Terracotta.png|30px]] [[陶瓦|銀陶]]
+| <code>light_gray_terracotta</code>
+|-
+| height="32px"| [[File:Cyan Terracotta.png|30px]] [[陶瓦|青陶]]
+| <code>cyan_terracotta</code>
+|-
+| height="32px"| [[File:Purple Terracotta.png|30px]] [[陶瓦|紫陶]]
+| <code>purple_terracotta</code>
+|-
+| height="32px"| [[File:Blue Terracotta.png|30px]] [[陶瓦|藍陶]]
+| <code>blue_terracotta</code>
+|-
+| height="32px"| [[File:Brown Terracotta.png|30px]] [[陶瓦|褐陶]]
+| <code>brown_terracotta</code>
+|-
+| height="32px"| [[File:Green Terracotta.png|30px]] [[陶瓦|綠陶]]
+| <code>green_terracotta</code>
+|-
+| height="32px"| [[File:Red Terracotta.png|30px]] [[陶瓦|赤陶]]
+| <code>red_terracotta</code>
+|-
+| height="32px"| [[File:Black Terracotta.png|30px]] [[陶瓦|黑陶]]
+| <code>black_terracotta</code>
+|-
+| height="32px"| [[File:White Carpet.png|30px]] [[地毯|白氈]]
+| <code>white_carpet</code>
+|-
+| height="32px"| [[File:Orange Carpet.png|30px]] [[地毯|橘氈]]
+| <code>orange_carpet</code>
+|-
+| height="32px"| [[File:Magenta Carpet.png|30px]] [[地毯|洋紅氈]]
+| <code>magenta_carpet</code>
+|-
+| height="32px"| [[File:Light Blue Carpet.png|30px]] [[地毯|亮蘭氈]]
+| <code>light_blue_carpet</code>
+|-
+| height="32px"| [[File:Yellow Carpet.png|30px]] [[地毯|黃氈]]
+| <code>yellow_carpet</code>
+|-
+| height="32px"| [[File:Lime Carpet.png|30px]] [[地毯|櫻草氈]]
+| <code>lime_carpet</code>
+|-
+| height="32px"| [[File:Pink Carpet.png|30px]] [[地毯|粉紅氈]]
+| <code>pink_carpet</code>
+|-
+| height="32px"| [[File:Gray Carpet.png|30px]] [[地毯|灰氈]]
+| <code>gray_carpet</code>
+|-
+| height="32px"| [[File:Light Gray Carpet.png|30px]] [[地毯|銀氈]]
+| <code>light_gray_carpet</code>
+|-
+| height="32px"| [[File:Cyan Carpet.png|30px]] [[地毯|青氈]]
+| <code>cyan_carpet</code>
+|-
+| height="32px"| [[File:Purple Carpet.png|30px]] [[地毯|紫氈]]
+| <code>purple_carpet</code>
+|-
+| height="32px"| [[File:Blue Carpet.png|30px]] [[地毯|藍氈]]
+| <code>blue_carpet</code>
+|-
+| height="32px"| [[File:Brown Carpet.png|30px]] [[地毯|褐氈]]
+| <code>brown_carpet</code>
+|-
+| height="32px"| [[File:Green Carpet.png|30px]] [[地毯|綠氈]]
+| <code>green_carpet</code>
+|-
+| height="32px"| [[File:red Carpet.png|30px]] [[地毯|赤氈]]
+| <code>red_carpet</code>
+|-
+| height="32px"| [[File:Black Carpet.png|30px]] [[地毯|黑氈]]
+| <code>black_carpet</code>
+|-
+| height="32px"| [[File:Glass.png|30px]] [[玻璃|琉璃]] 
+| <code>glass</code> 
+|-
+| height="32px"| [[File:White Stained Glass.png|30px]] [[玻璃|白琉璃]]
+| <code>white_stained_glass</code>
+|-
+| height="32px"| [[File:Orange Stained Glass.png|30px]] [[玻璃|橘琉璃]]
+| <code>orange_stained_glass</code>
+|-
+| height="32px"| [[File:Magenta Stained Glass.png|30px]] [[玻璃|洋紅琉璃]]
+| <code>magenta_stained_glass</code>
+|-
+| height="32px"| [[File:Light Blue Stained Glass.png|30px]] [[玻璃|亮蘭琉璃]]
+| <code>light_blue_stained_glass</code>
+|-
+| height="32px"| [[File:Yellow Stained Glass.png|30px]] [[玻璃|黃琉璃]]
+| <code>yellow_stained_glass</code>
+|-
+| height="32px"| [[File:Lime Stained Glass.png|30px]] [[玻璃|櫻草琉璃]]
+| <code>lime_stained_glass</code>
+|-
+| height="32px"| [[File:Pink Stained Glass.png|30px]] [[玻璃|粉紅琉璃]]
+| <code>pink_stained_glass</code>
+|-
+| height="32px"| [[File:Gray Stained Glass.png|30px]] [[玻璃|灰琉璃]]
+| <code>gray_stained_glass</code>
+|-
+| height="32px"| [[File:Light Gray Stained Glass.png|30px]] [[玻璃|銀琉璃]]
+| <code>light_gray_stained_glass</code>
+|-
+| height="32px"| [[File:Cyan Stained Glass.png|30px]] [[玻璃|青琉璃]]
+| <code>cyan_stained_glass</code>
+|-
+| height="32px"| [[File:Purple Stained Glass.png|30px]] [[玻璃|紫琉璃]]
+| <code>purple_stained_glass</code>
+|-
+| height="32px"| [[File:Blue Stained Glass.png|30px]] [[玻璃|藍琉璃]]
+| <code>blue_stained_glass</code>
+|-
+| height="32px"| [[File:Brown Stained Glass.png|30px]] [[玻璃|褐琉璃]]
+| <code>brown_stained_glass</code>
+|-
+| height="32px"| [[File:Green Stained Glass.png|30px]] [[玻璃|綠琉璃]]
+| <code>green_stained_glass</code>
+|-
+| height="32px"| [[File:Red Stained Glass.png|30px]] [[玻璃|赤琉璃]]
+| <code>red_stained_glass</code>
+|-
+| height="32px"| [[File:Black Stained Glass.png|30px]] [[玻璃|黑琉璃]]
+| <code>black_stained_glass</code>
+|-
+| height="32px"| [[File:Glass Pane.png|30px]] [[玻璃板|琉璃板]] 
+| <code>glass_pane</code>
+|-
+| height="32px"| [[File:White Stained Glass Pane.png|30px]] [[玻璃板|白琉璃板]]
+| <code>white_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Orange Stained Glass Pane.png|30px]] [[玻璃板|橘琉璃板]]
+| <code>orange_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Magenta Stained Glass Pane.png|30px]] [[玻璃板|洋紅琉璃板]]
+| <code>magenta_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Light Blue Stained Glass Pane.png|30px]] [[玻璃板|亮蘭琉璃璃板]]
+| <code>light_blue_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Yellow Stained Glass Pane.png|30px]] [[玻璃板|黄琉璃板]]
+| <code>yellow_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Lime Stained Glass Pane.png|30px]] [[玻璃板|櫻草琉璃板]]
+| <code>lime_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Pink Stained Glass Pane.png|30px]] [[玻璃板|粉紅琉璃板]]
+| <code>pink_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Gray Stained Glass Pane.png|30px]] [[玻璃板|灰琉璃板]]
+| <code>gray_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Light Gray Stained Glass Pane.png|30px]] [[玻璃板|銀琉璃板]]
+| <code>light_gray_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Cyan Stained Glass Pane.png|30px]] [[玻璃板|青琉璃板]]
+| <code>cyan_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Purple Stained Glass Pane.png|30px]] [[玻璃板|紫琉璃板]]
+| <code>purple_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Blue Stained Glass Pane.png|30px]] [[玻璃板|藍琉璃板]]
+| <code>blue_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Brown Stained Glass Pane.png|30px]] [[玻璃板|褐琉璃板]]
+| <code>brown_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Green Stained Glass Pane.png|30px]] [[玻璃板|綠琉璃板]]
+| <code>green_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Red Stained Glass Pane.png|30px]] [[玻璃板|赤琉璃板]]
+| <code>red_stained_glass_pane</code>
+|-
+| height="32px"| [[File:Black Stained Glass Pane.png|30px]] [[玻璃板|黑琉璃板]]
+| <code>black_stained_glass_pane</code>
+|-
+| height="32px"| [[File:White Glazed Terracotta.png|30px]] [[带釉陶瓦|白釉陶]]
+| <code>white_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Orange Glazed Terracotta.png|30px]] [[带釉陶瓦|橘釉陶]]
+| <code>orange_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Magenta Glazed Terracotta.png|30px]] [[带釉陶瓦|洋紅釉陶]]
+| <code>magenta_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Light Blue Glazed Terracotta.png|30px]] [[带釉陶瓦|亮蘭釉陶]]
+| <code>light_blue_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Yellow Glazed Terracotta.png|30px]] [[带釉陶瓦|黃釉陶]]
+| <code>yellow_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Lime Glazed Terracotta.png|30px]] [[带釉陶瓦|櫻草釉陶]]
+| <code>lime_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Pink Glazed Terracotta.png|30px]] [[带釉陶瓦|粉紅釉陶]]
+| <code>pink_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Gray Glazed Terracotta.png|30px]] [[带釉陶瓦|灰釉陶]]
+| <code>gray_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Light Gray Glazed Terracotta.png|30px]] [[带釉陶瓦|銀釉陶]]
+| <code>light_gray_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Cyan Glazed Terracotta.png|30px]] [[带釉陶瓦|青釉陶]]
+| <code>cyan_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Purple Glazed Terracotta.png|30px]] [[带釉陶瓦|紫釉陶]]
+| <code>purple_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Blue Glazed Terracotta.png|30px]] [[带釉陶瓦|藍釉陶]]
+| <code>blue_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Brown Glazed Terracotta.png|30px]] [[带釉陶瓦|褐釉陶]]
+| <code>brown_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Green Glazed Terracotta.png|30px]] [[带釉陶瓦|綠釉陶]]
+| <code>green_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Red Glazed Terracotta.png|30px]] [[带釉陶瓦|赤釉陶]]
+| <code>red_glazed_terracotta</code>
+|-
+| height="32px"| [[File:Black Glazed Terracotta.png|30px]] [[带釉陶瓦|黑釉陶]]
+| <code>black_glazed_terracotta</code>
+|-
+| height="32px"| [[File:White Concrete.png|30px]] [[混凝土|白砼]]
+| <code>white_concrete</code>
+|-
+| height="32px"| [[File:Orange Concrete.png|30px]] [[混凝土|橘砼]]
+| <code>orange_concrete</code>
+|-
+| height="32px"| [[File:Magenta Concrete.png|30px]] [[混凝土|洋紅砼]]
+| <code>magenta_concrete</code>
+|-
+| height="32px"| [[File:Light Blue Concrete.png|30px]] [[混凝土|亮蘭砼]]
+| <code>light_blue_concrete</code>
+|-
+| height="32px"| [[File:Yellow Concrete.png|30px]] [[混凝土|黃砼]]
+| <code>yellow_concrete</code>
+|-
+| height="32px"| [[File:Lime Concrete.png|30px]] [[混凝土|櫻草砼]]
+| <code>lime_concrete</code>
+|-
+| height="32px"| [[File:Pink Concrete.png|30px]] [[混凝土|粉紅砼]]
+| <code>pink_concrete</code>
+|-
+| height="32px"| [[File:Gray Concrete.png|30px]] [[混凝土|灰砼]]
+| <code>gray_concrete</code>
+|-
+| height="32px"| [[File:Light Gray Concrete.png|30px]] [[混凝土|銀砼]]
+| <code>light_gray_concrete</code>
+|-
+| height="32px"| [[File:Cyan Concrete.png|30px]] [[混凝土|青砼]]
+| <code>cyan_concrete</code>
+|-
+| height="32px"| [[File:Purple Concrete.png|30px]] [[混凝土|紫砼]]
+| <code>purple_concrete</code>
+|-
+| height="32px"| [[File:Blue Concrete.png|30px]] [[混凝土|藍砼]]
+| <code>blue_concrete</code>
+|-
+| height="32px"| [[File:Brown Concrete.png|30px]] [[混凝土|褐砼]]
+| <code>brown_concrete</code>
+|-
+| height="32px"| [[File:Green Concrete.png|30px]] [[混凝土|綠砼]]
+| <code>green_concrete</code>
+|-
+| height="32px"| [[File:Red Concrete.png|30px]] [[混凝土|赤砼]]
+| <code>red_concrete</code>
+|-
+| height="32px"| [[File:Black Concrete.png|30px]] [[混凝土|黑砼]]
+| <code>black_concrete</code>
+|-
+| height="32px"| [[File:White Concrete Powder.png|30px]] [[混凝土粉末|白砼粉]]
+| <code>white_concrete_powder</code>
+|-
+| height="32px"| [[File:Orange Concrete Powder.png|30px]] [[混凝土粉末|橘砼粉]]
+| <code>orange_concrete_powder</code>
+|-
+| height="32px"| [[File:Magenta Concrete Powder.png|30px]] [[混凝土粉末|洋紅砼粉]]
+| <code>magenta_concrete_powder</code>
+|-
+| height="32px"| [[File:Light Blue Concrete Powder.png|30px]] [[混凝土粉末|亮蘭砼粉]]
+| <code>light_blue_concrete_powder</code>
+|-
+| height="32px"| [[File:Yellow Concrete Powder.png|30px]] [[混凝土粉末|黃砼粉]]
+| <code>yellow_concrete_powder</code>
+|-
+| height="32px"| [[File:Lime Concrete Powder.png|30px]] [[混凝土粉末|櫻草砼粉]]
+| <code>lime_concrete_powder</code>
+|-
+| height="32px"| [[File:Pink Concrete Powder.png|30px]] [[混凝土粉末|粉紅砼粉]]
+| <code>pink_concrete_powder</code>
+|-
+| height="32px"| [[File:Gray Concrete Powder.png|30px]] [[混凝土粉末|灰砼粉]]
+| <code>gray_concrete_powder</code>
+|-
+| height="32px"| [[File:Light Gray Concrete Powder.png|30px]] [[混凝土粉末|銀砼粉]]
+| <code>light_gray_concrete_powder</code>
+|-
+| height="32px"| [[File:Cyan Concrete Powder.png|30px]] [[混凝土粉末|青砼粉]]
+| <code>cyan_concrete_powder</code>
+|-
+| height="32px"| [[File:Purple Concrete Powder.png|30px]] [[混凝土粉末|紫砼粉]]
+| <code>purple_concrete_powder</code>
+|-
+| height="32px"| [[File:Blue Concrete Powder.png|30px]] [[混凝土粉末|藍砼粉]]
+| <code>blue_concrete_powder</code>
+|-
+| height="32px"| [[File:Brown Concrete Powder.png|30px]] [[混凝土粉末|褐砼粉]]
+| <code>brown_concrete_powder</code>
+|-
+| height="32px"| [[File:Green Concrete Powder.png|30px]] [[混凝土粉末|綠砼粉]]
+| <code>green_concrete_powder</code>
+|-
+| height="32px"| [[File:Red Concrete Powder.png|30px]] [[混凝土粉末|赤砼粉]]
+| <code>red_concrete_powder</code>
+|-
+| height="32px"| [[File:Black Concrete Powder.png|30px]] [[混凝土粉末|黑砼粉]]
+| <code>black_concrete_powder</code>
+|-
+| height="32px"| [[File:Turtle Egg1.png|30px]] [[海龟蛋|龜卵]]
+| <code>turtle_egg</code>
+|-
+| height="32px"| [[File:dragon Egg.png|30px]] [[龙蛋|龍卵]]
+| <code>dragon_egg</code>
+|-
+| height="32px"| [[File:Dead Tube Coral Block.png|30px]] [[珊瑚块|失活的管珊瑚块]]
+| <code>dead_tube_coral_block</code>
+|-
+| height="32px"| [[File:Dead Brain Coral Block.png|30px]] [[珊瑚块|失活的脑纹珊瑚块]]
+| <code>dead_brain_coral_block</code>
+|-
+| height="32px"| [[File:Dead Bubble Coral Block.png|30px]] [[珊瑚块|失活的气泡珊瑚块]]
+| <code>dead_bubble_coral_block</code>
+|-
+| height="32px"| [[File:Dead Fire Coral Block.png|30px]] [[珊瑚块|失活的火珊瑚块]]
+| <code>dead_fire_coral_block</code>
+|-
+| height="32px"| [[File:Dead Horn Coral Block.png|30px]] [[珊瑚块|失活的鹿角珊瑚块]]
+| <code>dead_horn_coral_block</code>
+|-
+| height="32px"| [[File:Tube Coral Block.png|30px]] [[珊瑚块|管珊瑚块]]
+| <code>tube_coral_block</code>
+|-
+| height="32px"| [[File:Brain Coral Block.png|30px]] [[珊瑚块|脑纹珊瑚块]]
+| <code>brain_coral_block</code>
+|-
+| height="32px"| [[File:Bubble Coral Block.png|30px]] [[珊瑚块|气泡珊瑚块]]
+| <code>bubble_coral_block</code>
+|-
+| height="32px"| [[File:Fire Coral Block.png|30px]] [[珊瑚块|火珊瑚块]]
+| <code>fire_coral_block</code>
+|-
+| height="32px"| [[File:Horn Coral Block.png|30px]] [[珊瑚块|鹿角珊瑚块]]
+| <code>horn_coral_block</code>
+|-
+| height="32px"| [[File:Tube Coral.png|30px]] [[珊瑚|管珊瑚]]
+| <code>tube_coral</code>
+|-
+| height="32px"| [[File:Brain Coral.png|30px]] [[珊瑚|脑纹珊瑚]]
+| <code>brain_coral</code>
+|-
+| height="32px"| [[File:Bubble Coral.png|30px]] [[珊瑚|气泡珊瑚]]
+| <code>bubble_coral</code>
+|-
+| height="32px"| [[File:Fire Coral Revision 2.png|30px]] [[珊瑚|火珊瑚]]
+| <code>fire_coral</code>
+|-
+| height="32px"| [[File:Horn Coral.png|30px]] [[珊瑚|鹿角珊瑚]]
+| <code>horn_coral</code>
+|-
+| height="32px"| [[File:Dead Tube Coral.png|30px]] [[珊瑚|失活的管珊瑚]]
+| <code>dead_tube_coral</code>
+|-
+| height="32px"| [[File:Dead Brain Coral.png|30px]] [[珊瑚|失活的脑纹珊瑚]]
+| <code>dead_brain_coral</code>
+|-
+| height="32px"| [[File:Dead Bubble Coral.png|30px]] [[珊瑚|失活的气泡珊瑚]]
+| <code>dead_bubble_coral</code>
+|-
+| height="32px"| [[File:Dead Fire Coral.png|30px]] [[珊瑚|失活的火珊瑚]]
+| <code>dead_fire_coral</code>
+|-
+| height="32px"| [[File:Dead Horn Coral.png|30px]] [[珊瑚|失活的鹿角珊瑚]]
+| <code>dead_horn_coral</code>
+|-
+| height="32px"| [[File:Tube Coral Fan.png|30px]] [[珊瑚扇|管珊瑚扇]]
+| <code>tube_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"|  [[File:Tube Coral Fan.png|30px]] [[珊瑚扇|墙上的管珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>tube_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Brain Coral Fan.png|30px]] [[珊瑚扇|脑纹珊瑚扇]]
+| <code>brain_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Brain Coral Fan.png|30px]] [[珊瑚扇|墙上的脑纹珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>brain_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Bubble Coral Fan.png|30px]] [[珊瑚扇|气泡珊瑚扇]]
+| <code>bubble_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Bubble Coral Fan.png|30px]] [[珊瑚扇|墙上的气泡珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>bubble_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Fire Coral Fan.png|30px]] [[珊瑚扇|火珊瑚扇]]
+| <code>fire_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Fire Coral Fan.png|30px]] [[珊瑚扇|墙上的火珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>fire_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Horn Coral Fan.png|30px]] [[珊瑚扇|鹿角珊瑚扇]]
+| <code>horn_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Horn Coral Fan.png|30px]] [[珊瑚扇|墙上的鹿角珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>horn_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Dead Tube Coral Fan.png|30px]] [[珊瑚扇|失活的管珊瑚扇]]
+| <code>dead_tube_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dead Tube Coral Fan.png|30px]] [[珊瑚扇|墙上的失活的管珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>dead_tube_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Dead Brain Coral Fan.png|30px]] [[珊瑚扇|失活的脑纹珊瑚扇]]
+| <code>dead_brain_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dead Brain Coral Fan.png|30px]] [[珊瑚扇|墙上的失活的脑纹珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>dead_brain_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Dead Bubble Coral Fan.png|30px]] [[珊瑚扇|失活的气泡珊瑚扇]]
+| <code>dead_bubble_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dead Bubble Coral Fan.png|30px]] [[珊瑚扇|墙上的失活的气泡珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>dead_bubble_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Dead Fire Coral Fan.png|30px]] [[珊瑚扇|失活的火珊瑚扇]]
+| <code>dead_fire_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dead Fire Coral Fan.png|30px]] [[珊瑚扇|墙上的失活的火珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>dead_fire_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Dead Horn Coral Fan.png|30px]] [[珊瑚扇|失活的鹿角珊瑚扇]]
+| <code>dead_horn_coral_fan</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dead Horn Coral Fan.png|30px]] [[珊瑚扇|墙上的失活的鹿角珊瑚扇]]
+| style="background-color: #D3D3D3;"| <code>dead_horn_coral_wall_fan</code>
+|-
+| height="32px"| [[File:Oak Door.png|30px]] [[门|橡木门]] 
+| <code>oak_door</code> 
+|-
+| height="32px"| [[File:Iron Door.png|30px]] [[门|铁门]] 
+| <code>iron_door</code> 
+|-
+| height="32px"| [[File:Spruce Door.png|30px]] [[门|云杉木门]] 
+| <code>spruce_door</code>
+|-
+| height="32px"| [[File:Birch Door.png|30px]] [[门|白桦木门]] 
+| <code>birch_door</code> 
+|-
+| height="32px"| [[File:Jungle Door.png|30px]] [[门|丛林木门]] 
+| <code>jungle_door</code>
+|-
+| height="32px"| [[File:Acacia Door.png|30px]] [[门|金合欢木门]] 
+| <code>acacia_door</code>
+|-
+| height="32px"| [[File:Dark Oak Door.png|30px]] [[门|深色橡木门]] 
+| <code>dark_oak_door</code>
+|-
+| [[File:Standing Sign.png|30px]] [[告示牌|橡木告示牌]]
+|{{code|oak_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Wall Sign.png|30px]] [[告示牌|墙上的橡木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|oak_wall_sign}}
+|-
+| [[File:Spruce Standing Sign.png|30px]] [[告示牌|云杉木告示牌]]
+| {{code|spruce_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Spruce Wall Sign.png|30px]] [[告示牌|墙上的云杉木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|spruce_wall_sign}}
+|-
+| [[File:Birch Standing Sign.png|30px]] [[告示牌|白桦木告示牌]]
+| {{code|birch_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Birch Wall Sign.png|30px]] [[告示牌|墙上的白桦木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|birch_wall_sign}}
+|-
+| [[File:Jungle Standing Sign.png|30px]] [[告示牌|丛林木告示牌]]
+| {{code|jungle_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Jungle Wall Sign.png|30px]] [[告示牌|墙上的丛林木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|jungle_wall_sign}}
+|-
+| [[File:Acacia Standing Sign.png|30px]] [[告示牌|金合欢木告示牌]]
+| {{code|acacia_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Acacia Wall Sign.png|30px]] [[告示牌|墙上的金合欢木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|acacia_wall_sign}}
+|-
+| [[File:Dark Oak Standing Sign.png|30px]] [[告示牌|深色橡木告示牌]]
+| {{code|dark_oak_sign}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Dark Oak Wall Sign.png|30px]] [[告示牌|墙上的深色橡木告示牌]]
+| style="background-color: #D3D3D3;"| {{code|dark_oak_wall_sign}}
+|-
+| height="32px"| [[File:White Bed.png|30px]] [[床|白床]]
+| <code>white_bed</code>
+|-
+| height="32px"| [[File:Orange Bed.png|30px]] [[床|橘床]]
+| <code>orange_bed</code>
+|-
+| height="32px"| [[File:Magenta Bed.png|30px]] [[床|洋紅床]]
+| <code>magenta_bed</code>
+|-
+| height="32px"| [[File:Light Blue Bed.png|30px]] [[床|亮蘭床]]
+| <code>light_blue_bed</code>
+|-
+| height="32px"| [[File:Yellow Bed.png|30px]] [[床|黃床]]
+| <code>yellow_bed</code>
+|-
+| height="32px"| [[File:Lime Bed.png|30px]] [[床|櫻草床]]
+| <code>lime_bed</code>
+|-
+| height="32px"| [[File:Pink Bed.png|30px]] [[床|粉紅床]]
+| <code>pink_bed</code>
+|-
+| height="32px"| [[File:Gray Bed.png|30px]] [[床|灰床]]
+| <code>gray_bed</code>
+|-
+| height="32px"| [[File:Light Gray Bed.png|30px]] [[床|銀床]]
+| <code>light_gray_bed</code>
+|-
+| height="32px"| [[File:Cyan Bed.png|30px]] [[床|青床]]
+| <code>cyan_bed</code>
+|-
+| height="32px"| [[File:Purple Bed.png|30px]] [[床|紫床]]
+| <code>purple_bed</code>
+|-
+| height="32px"| [[File:Blue Bed.png|30px]] [[床|藍床]]
+| <code>blue_bed</code>
+|-
+| height="32px"| [[File:Brown Bed.png|30px]] [[床|褐床]]
+| <code>brown_bed</code>
+|-
+| height="32px"| [[File:Green Bed.png|30px]] [[床|綠床]]
+| <code>green_bed</code>
+|-
+| height="32px"| [[File:Red Bed.png|30px]] [[床|赤床]]
+| <code>red_bed</code>
+|-
+| height="32px"| [[File:Black Bed.png|30px]] [[床|黑床]]
+| <code>black_bed</code>
+|-
+| height="32px"| [[File:Grass.png|30px]] [[草丛|草]]
+| <code>grass</code>
+|-
+| height="32px"| [[File:Tall Grass.png|15px]] [[草|高草]] 
+| <code>tall_grass</code>
+|-
+| height="32px"| [[File:Fern.png|30px]] [[蕨]] 
+| <code>fern</code>
+|-
+| height="32px"| [[File:Large Fern.png|15px]] [[草|大蕨]]
+| <code>large_fern</code> 
+|-
+| height="32px"| [[File:Dead Bush.png|30px]] [[枯萎的灌木|死木]] 
+| <code>dead_bush</code>
+|-
+| height="32px"| [[File:Cactus.png|30px]] [[仙人掌]] 
+| <code>cactus</code>
+|-
+| style="background-color: #D3D3D3;"| [[File:Sweet Berry Bush.png|30px]] [[甜浆果丛]]
+| style="background-color: #D3D3D3;"| {{code|sweet_berry_bush‌}}
+|-
+| height="32px"| [[File:Seagrass.png|30px]] [[海草]] 
+| <code>seagrass</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Tall Seagrass.png|30px]] [[海草|高海草]] 
+| style="background-color: #D3D3D3;" | <code>tall_seagrass</code> 
+|-
+| height="32px"| {{BlockSprite|kelp}} [[海带]]
+| <code>kelp</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| {{BlockSprite|kelp-plant}} [[海带|海带植物]]
+| style="background-color: #D3D3D3;"| <code>kelp_plant</code>
+|-
+| height="32px"| [[File:Sea Pickle.png|30px]] [[海泡菜]] 
+| <code>sea_pickle</code>
+|-
+| height="32px"| [[File:Nether Wart.png|30px]] [[地狱疣]]
+| <code>nether_wart</code>
+|-
+| height="32px"| [[File:Chorus Plant.png|30px]] [[紫颂植物]]
+| <code>chorus_plant</code>
+|-
+| height="32px"| [[File:Chorus Flower.png|30px]] [[紫颂花]]
+| <code>chorus_flower</code>
+|-
+| height="32px"| [[File:Dandelion.png|30px]] [[花|蒲公英]]
+| <code>dandelion</code>
+|-
+| height="32px"| [[File:Poppy.png|30px]] [[花|虞美人]]
+| <code>poppy</code>
+|-
+| height="32px"| [[File:Blue Orchid.png|30px]] [[花|兰花]]
+| <code>blue_orchid</code>
+|-
+| height="32px"| [[File:Allium.png|30px]] [[花|绒球葱]]
+| <code>allium</code>
+|-
+| height="32px"| [[File:Azure Bluet.png|30px]] [[花|茜草花]]
+| <code>azure_bluet</code>
+|-
+| height="32px"| [[File:Red Tulip.png|30px]] [[花|红色郁金香]]
+| <code>red_tulip</code>
+|-
+| height="32px"| [[File:Orange Tulip.png|30px]] [[花|橙色郁金香]]
+| <code>orange_tulip</code>
+|-
+| height="32px"| [[File:White Tulip.png|30px]] [[花|白色郁金香]]
+| <code>white_tulip</code>
+|-
+| height="32px"| [[File:Pink Tulip.png|30px]] [[花|粉红色郁金香]]
+| <code>pink_tulip</code>
+|-
+| height="32px"| [[File:Oxeye Daisy.png|30px]] [[花|滨菊]]
+| <code>oxeye_daisy</code>
+|-
+| [[File:Cornflower.png|30px]] [[花|矢车菊]]
+| {{code|cornflower}}
+|-
+| [[File:Lily of the Valley.png|30px]] [[花|铃兰]]
+| {{code|lily_of_the_valley}}
+|-
+| [[File:Wither Rose.png|30px]] [[花|凋零玫瑰]]
+| {{code|wither_rose}}
+|-
+| height="32px"| [[File:Sunflower.png|15px]] [[花|向日葵]]
+| <code>sunflower</code>
+|-
+| height="32px"| [[File:Lilac.png|15px]] [[花|丁香]]
+| <code>lilac</code>
+|-
+| height="32px"| [[File:Rose Bush.png|15px]] [[花|玫瑰丛]]
+| <code>rose_bush</code>
+|-
+| height="32px"| [[File:Peony.png|15px]] [[花|牡丹]]
+| <code>peony</code>
+|-
+| height="32px"| [[File:Brown Mushroom.png|30px]] [[蘑菇|棕色蘑菇]]
+| <code>brown_mushroom</code>
+|-
+| height="32px"| [[File:Red Mushroom.png|30px]] [[蘑菇|红色蘑菇]]
+| <code>red_mushroom</code>
+|-
+| height="32px"| [[File:Brown Mushroom Block.png|30px]] [[巨型蘑菇|棕色蘑菇方块]] 
+| <code>brown_mushroom_block</code>
+|-
+| height="32px"| [[File:Red Mushroom Block.png|30px]] [[巨型蘑菇|红色蘑菇方块]] 
+| <code>red_mushroom_block</code>
+|-
+| height="32px"| [[File:Mushroom Stem.png|30px]] [[巨型蘑菇|蘑菇柄]] 
+| <code>mushroom_stem</code>
+|-
+| height="32px"| [[File:Flower Pot.png|30px]] [[花盆]]
+| <code>flower_pot</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Poppy.png|30px]] [[花盆|虞美人盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_poppy</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Dandelion.png|30px]] [[花盆|蒲公英盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_dandelion</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Oak Sapling.png|30px]] [[花盆|橡树树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_oak_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Spruce Sapling.png|30px]] [[花盆|云杉树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_spruce_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Birch Sapling.png|30px]] [[花盆|白桦树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_birch_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Jungle Sapling.png|30px]] [[花盆|丛林树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_jungle_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Red Mushroom.png|30px]] [[花盆|红色蘑菇盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_red_mushroom</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Brown Mushroom.png|30px]] [[花盆|棕色蘑菇盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_brown_mushroom</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Cactus.png|30px]] [[花盆|仙人掌盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_cactus</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Dead Bush.png|30px]] [[花盆|枯萎的灌木盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_dead_bush</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Fern.png|30px]] [[花盆|蕨盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_fern</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Acacia Sapling.png|30px]] [[花盆|金合欢树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_acacia_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Dark Oak Sapling.png|30px]] [[花盆|深色橡树树苗盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_dark_oak_sapling</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Blue Orchid.png|30px]] [[花盆|兰花盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_blue_orchid</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Allium.png|30px]] [[花盆|绒球葱盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_allium</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Azure Bluet.png|30px]] [[花盆|茜草花盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_azure_bluet</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Red Tulip.png|30px]] [[花盆|红色郁金香盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_red_tulip</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Orange Tulip.png|30px]] [[花盆|橙色郁金香盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_orange_tulip</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted White Tulip.png|30px]] [[花盆|白色郁金香盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_white_tulip</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Pink Tulip.png|30px]] [[花盆|粉红色郁金香盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_pink_tulip</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potted Oxeye Daisy.png|30px]] [[花盆|滨菊盆栽]]
+| style="background-color: #D3D3D3;"| <code>potted_oxeye_daisy</code>
+|-
+| style="background-color: #D3D3D3;" | [[File:Potted Bamboo.png|30px]] [[花盆|竹子盆栽]]
+| style="background-color: #D3D3D3;"| {{code|potted_bamboo}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Potted Cornflower.png|30px]] [[花盆|矢车菊盆栽]]
+| style="background-color: #D3D3D3;"| {{code|potted_cornflower}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Potted Lily of the Valley.png|30px]] [[花盆|铃兰盆栽]]
+| style="background-color: #D3D3D3;"| {{code|potted_lily_of_the_valley}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Potted Wither Rose.png|30px]] [[花盆|凋灵玫瑰盆栽]]
+| style="background-color: #D3D3D3;"| {{code|potted_wither_rose}}
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Seed Stem.png|15px]] [[南瓜种子|南瓜茎]]
+| style="background-color: #D3D3D3;"| <code>pumpkin_stem</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Seed Stem Grown.png|30px]] [[南瓜种子|结果的南瓜茎]]
+| style="background-color: #D3D3D3;"| <code>attached_pumpkin_stem</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Seed Stem.png|15px]] [[西瓜种子|西瓜茎]]
+| style="background-color: #D3D3D3;"| <code>melon_stem</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Seed Stem Grown.png|30px]] [[西瓜种子|结果的西瓜茎]]
+| style="background-color: #D3D3D3;"| <code>attached_melon_stem</code>
+|-
+| height="32px"| [[File:Melon.png|30px]] [[西瓜|瓜]] 
+| <code>melon</code>
+|-
+| height="32px"| [[File:Pumpkin.png|30px]] [[南瓜]] 
+| <code>pumpkin</code>
+|-
+| height="32px"| [[File:Carved Pumpkin.png|30px]] [[雕刻过的南瓜]] 
+| <code>carved_pumpkin</code>
+|-
+| height="32px"| [[File:Sugar Cane.png|30px]] [[甘蔗]]
+| <code>sugar_cane</code>
+|-
+| [[File:Leafless Bamboo.png|30px]] [[竹子|竹]]
+| {{code|bamboo}}
+|-
+| style="background-color: #D3D3D3;" | [[File:Bamboo Sapling.png|30px]] [[竹子|笋]]
+| style="background-color: #D3D3D3;" | {{code|bamboo_sapling}}
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Carrots.png|30px]] [[胡萝卜]]
+| style="background-color: #D3D3D3;"| <code>carrots</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Beetroots.png|30px]] [[甜菜]]
+| style="background-color: #D3D3D3;"| <code>beetroots</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Wheat Crops.png|30px]] [[小麦种子|小麦]]
+| style="background-color: #D3D3D3;"| <code>wheat</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Potatoes.png|30px]] [[马铃薯]]
+| style="background-color: #D3D3D3;"| <code>potatoes</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Cocoa.png|30px]] [[可可果]]
+| style="background-color: #D3D3D3;"| <code>cocoa</code>
+|-
+| height="32px"| [[File:Cake.png|30px]] [[蛋糕]]
+| <code>cake</code>
+|-
+| height="32px"| [[File:Skeleton Skull.png|30px]] [[生物头颅|髑顱]]
+| <code>skeleton_skull</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Skeleton Skull.png|30px]] [[生物头颅|壁中髑顱]]
+| style="background-color: #D3D3D3;"| <code>skeleton_wall_skull</code>
+|-
+| height="32px"| [[File:Wither Skeleton Skull.png|30px]] [[生物头颅|凋髑顱]]
+| <code>wither_skeleton_skull</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Wither Skeleton Skull.png|30px]] [[生物头颅|壁中凋髑顱]]
+| style="background-color: #D3D3D3;"| <code>wither_skeleton_wall_skull</code>
+|-
+| height="32px"| [[File:Zombie Head.png|30px]] [[生物头颅|尸首]]
+| <code>zombie_head</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Zombie Head.png|30px]] [[生物头颅|壁中尸首]]
+| style="background-color: #D3D3D3;"| <code>zombie_wall_head</code>
+|-
+| height="32px"| [[File:Player Head.png|30px]] [[生物头颅|戲者之首]]
+| <code>player_head</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Player Head.png|30px]] [[生物头颅|壁中戲者之首]]
+| style="background-color: #D3D3D3;"| <code>player_wall_head</code>
+|-
+| height="32px"| [[File:Creeper Head.png|30px]] [[生物头颅|苦力怕之首]]
+| <code>creeper_head</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Creeper Head.png|30px]] [[生物头颅|壁中苦力怕之首]]
+| style="background-color: #D3D3D3;"| <code>creeper_wall_head</code>
+|-
+| height="32px"| [[File:Dragon Head.png|30px]] [[龍首]]
+| <code>dragon_head</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Dragon Head.png|30px]] [[生物头颅|壁中龍首]]
+| style="background-color: #D3D3D3;"| <code>dragon_wall_head</code>
+|-
+| height="32px"| [[File:White Banner.png|10px]] [[旗帜|白旗]]
+| <code>white_banner</code>
+|-
+| height="32px"| [[File:Orange Banner.png|10px]] [[旗帜|橘旗]]
+| <code>orange_banner</code>
+|-
+| height="32px"| [[File:Magenta Banner.png|10px]] [[旗帜|洋紅旗]]
+| <code>magenta_banner</code>
+|-
+| height="32px"| [[File:Light Blue Banner.png|10px]] [[旗帜|亮蘭旗]]
+| <code>light_blue_banner</code>
+|-
+| height="32px"| [[File:Yellow Banner.png|10px]] [[旗帜|黃旗]]
+| <code>yellow_banner</code>
+|-
+| height="32px"| [[File:Lime Banner.png|10px]] [[旗帜|櫻草旗]]
+| <code>lime_banner</code>
+|-
+| height="32px"| [[File:Pink Banner.png|10px]] [[旗帜|粉紅旗]]
+| <code>pink_banner</code>
+|-
+| height="32px"| [[File:Gray Banner.png|10px]] [[旗帜|灰旗]]
+| <code>gray_banner</code>
+|-
+| height="32px"| [[File:Light Gray Banner.png|10px]] [[旗帜|銀旗]]
+| <code>light_gray_banner</code>
+|-
+| height="32px"| [[File:Cyan Banner.png|10px]] [[旗帜|青旗]]
+| <code>cyan_banner</code>
+|-
+| height="32px"| [[File:Purple Banner.png|10px]] [[旗帜|紫旗]]
+| <code>purple_banner</code>
+|-
+| height="32px"| [[File:Blue Banner.png|10px]] [[旗帜|藍旗]]
+| <code>blue_banner</code>
+|-
+| height="32px"| [[File:Brown Banner.png|10px]] [[旗帜|褐旗]]
+| <code>brown_banner</code>
+|-
+| height="32px"| [[File:Green Banner.png|10px]] [[旗帜|綠旗]]
+| <code>green_banner</code>
+|-
+| height="32px"| [[File:Red Banner.png|10px]] [[旗帜|赤旗]]
+| <code>red_banner</code>
+|-
+| height="32px"| [[File:Black Banner.png|10px]] [[旗帜|黑旗]]
+| <code>black_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:White Banner.png|10px]] [[旗帜|壁中白旗]]
+| style="background-color: #D3D3D3;"| <code>white_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Orange Banner.png|10px]] [[旗帜|壁中橘旗]]
+| style="background-color: #D3D3D3;"| <code>orange_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Magenta Banner.png|10px]] [[旗帜|壁中洋紅旗]]
+| style="background-color: #D3D3D3;"| <code>magenta_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Light Blue Banner.png|10px]] [[旗帜|壁中亮蘭旗]]
+| style="background-color: #D3D3D3;"| <code>light_blue_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Yellow Banner.png|10px]] [[旗帜|壁中黃旗]]
+| style="background-color: #D3D3D3;"| <code>yellow_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Lime Banner.png|10px]] [[旗帜|壁中櫻草旗]]
+| style="background-color: #D3D3D3;"| <code>lime_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Pink Banner.png|10px]] [[旗帜|壁中粉紅旗]]
+| style="background-color: #D3D3D3;"| <code>pink_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Gray Banner.png|10px]] [[旗帜|壁中灰旗]]
+| style="background-color: #D3D3D3;"| <code>gray_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Light Gray Banner.png|10px]] [[旗帜|壁中銀旗]]
+| style="background-color: #D3D3D3;"| <code>light_gray_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Cyan Banner.png|10px]] [[旗帜|壁中青旗]]
+| style="background-color: #D3D3D3;"| <code>cyan_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Purple Banner.png|10px]] [[旗帜|壁中紫旗]]
+| style="background-color: #D3D3D3;"| <code>purple_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Blue Banner.png|10px]] [[旗帜|壁中藍旗]]
+| style="background-color: #D3D3D3;"| <code>blue_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Brown Banner.png|10px]] [[旗帜|壁中褐旗]]
+| style="background-color: #D3D3D3;"| <code>brown_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Green Banner.png|10px]] [[旗帜|壁中綠旗]]
+| style="background-color: #D3D3D3;"| <code>green_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Red Banner.png|10px]] [[旗帜|壁中赤旗]]
+| style="background-color: #D3D3D3;"| <code>red_wall_banner</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Black Banner.png|10px]] [[旗帜|壁中黑旗]]
+| style="background-color: #D3D3D3;"| <code>black_wall_banner</code>
+|-
+| [[File:Bell.png|30px]] [[钟|鐘]]
+| {{code|bell}}
+|-
+| height="32px"| [[File:Spawner.png|30px]] [[刷怪箱]]
+| <code>spawner</code>
+|-
+| height="32px"| [[File:Conduit.png|30px]] [[潮涌核心]]
+| <code>conduit</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:Portal.png|30px]] [[下界传送门方块|下界門]]
+| style="background-color: #D3D3D3;"| <code>nether_portal</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:End Portal.png|30px]] [[末地传送门|終界門]]
+| style="background-color: #D3D3D3;"| <code>end_portal</code>
+|-
+| style="background-color: #D3D3D3;" height="32px"| [[File:End Gateway.png|30px]] [[末地折跃门方块]]
+| style="background-color: #D3D3D3;"| <code>end_gateway</code>
+|-
+| height="32px"| [[File:End Portal Frame.png|30px]] [[末地传送门框架|終界門框]] 
+| <code>end_portal_frame</code>
+|-
+| height="32px"| [[File:Beacon.png|30px]] [[信标]]
+| <code>beacon</code>
+|-
+| height="32px"| [[File:Impulse Command Block.png|30px]] [[命令方块|命令塊]]
+| <code>command_block</code>
+|-
+| height="32px"| [[File:Chain Command Block.png|30px]] [[命令方块|連鎖命令塊]]
+| <code>chain_command_block</code>
+|-
+| height="32px"| [[File:Repeating Command Block.png|30px]] [[命令方块|循環命令塊]]
+| <code>repeating_command_block</code>
+|-
+| height="32px"| [[File:Structure Block.png|30px]] [[结构方块]]
+| <code>structure_block</code>
+|-
+| height="32px"| [[File:Structure Void.png|30px]] [[结构方块#结构空位|结构空位]]
+| <code>structure_void</code>
+|-
+| [[File:Jigsaw Block.png|30px]] [[拼图方块]]
+| {{code|jigsaw_block}}
+|-
+| height="32px"| [[File:Barrier.png|30px]] [[屏障|障]]
+| <code>barrier</code>
+|}
+{{-}}
+
+=== 流体 ===
+
+{| class="wikitable stikitable sortable"
+! 流体 !! ID
+|-
+| [[File:Water.png|30px]] [[水]]
+| <code>water</code>
+|-
+| [[File:Water.png|30px]] [[水|流动的水]]
+| <code>flowing_water</code>
+|-
+| [[File:Lava.png|30px]] [[熔岩]]
+| <code>lava</code>
+|-
+| [[File:Lava.png|30px]] [[熔岩|流动的熔岩]]
+| <code>flowing_lava</code>
+|}
+
+{{-}}
+
+== 物品 ==
+
+{| class="wikitable stikitable sortable"
+! 物品 !! ID
+|-
+| height="32px" | {{ItemSprite|iron-sword}} [[剑|鐵劍]]
+| <code>iron_sword</code>
+|-
+| height="32px" | {{ItemSprite|iron-shovel}} [[锹|鐵鍁]]
+| <code>iron_shovel</code>
+|-
+| height="32px" | {{ItemSprite|iron-pickaxe}} [[镐|鐵鎬]]
+| <code>iron_pickaxe</code>
+|-
+| height="32px" | {{ItemSprite|iron-axe}} [[斧|鐵斧]]
+| <code>iron_axe</code>
+|-
+| height="32px" | {{ItemSprite|iron-hoe}} [[锄|鐵鋤]]
+| <code>iron_hoe</code>
+|-
+| height="32px" | {{ItemSprite|wooden-sword}} [[剑|木劍]]
+| <code>wooden_sword</code>
+|-
+| height="32px" | {{ItemSprite|wooden-shovel}} [[锹|木鍁]]
+| <code>wooden_shovel</code>
+|-
+| height="32px" | {{ItemSprite|wooden-pickaxe}} [[镐|木鎬]]
+| <code>wooden_pickaxe</code>
+|-
+| height="32px" | {{ItemSprite|wooden-axe}} [[斧|木斧]]
+| <code>wooden_axe</code>
+|-
+| height="32px" | {{ItemSprite|wooden-hoe}} [[锄|木鋤]]
+| <code>wooden_hoe</code>
+|-
+| height="32px" | {{ItemSprite|stone-sword}} [[剑|石劍]]
+| <code>stone_sword</code>
+|-
+| height="32px" | {{ItemSprite|stone-shovel}} [[锹|石鍁]]
+| <code>stone_shovel</code>
+|-
+| height="32px" | {{ItemSprite|stone-pickaxe}} [[镐|石鎬]]
+| <code>stone_pickaxe</code>
+|-
+| height="32px" | {{ItemSprite|stone-axe}} [[斧|石斧]]
+| <code>stone_axe</code>
+|-
+| height="32px" | {{ItemSprite|stone-hoe}} [[锄|石鋤]]
+| <code>stone_hoe</code>
+|-
+| height="32px" | {{ItemSprite|diamond-sword}} [[剑|金剛劍]]
+| <code>diamond_sword</code>
+|-
+| height="32px" | {{ItemSprite|diamond-shovel}} [[锹|金剛鍁]]
+| <code>diamond_shovel</code>
+|-
+| height="32px" | {{ItemSprite|diamond-pickaxe}} [[镐|金剛鎬]]
+| <code>diamond_pickaxe</code>
+|-
+| height="32px" | {{ItemSprite|diamond-axe}} [[斧|金剛斧]]
+| <code>diamond_axe</code>
+|-
+| height="32px" | {{ItemSprite|diamond-hoe}} [[锄|金剛鋤]]
+| <code>diamond_hoe</code>
+|-
+| height="32px" | {{ItemSprite|golden-sword}} [[剑|金劍]]
+| <code>golden_sword</code>
+|-
+| height="32px" | {{ItemSprite|golden-shovel}} [[锹|金鍁]]
+| <code>golden_shovel</code>
+|-
+| height="32px" | {{ItemSprite|golden-pickaxe}} [[镐|金鎬]]
+| <code>golden_pickaxe</code>
+|-
+| height="32px" | {{ItemSprite|golden-axe}} [[斧|金斧]]
+| <code>golden_axe</code>
+|-
+| height="32px" | {{ItemSprite|golden-hoe}} [[锄|金鋤]]
+| <code>golden_hoe</code>
+|-
+| height="32px" | {{ItemSprite|leather-cap}} [[头盔|革帽]]
+| <code>leather_helmet</code>
+|-
+| height="32px" | {{ItemSprite|leather-tunic}} [[胸甲|革衣]]
+| <code>leather_chestplate</code>
+|-
+| height="32px" | {{ItemSprite|leather-pants}} [[护腿|革褲]]
+| <code>leather_leggings</code>
+|-
+| height="32px" | {{ItemSprite|leather-boots}} [[靴子|革靴]]
+| <code>leather_boots</code>
+|-
+| height="32px" | {{ItemSprite|chainmail-helmet}} [[头盔|環鎖盔]]
+| <code>chainmail_helmet</code>
+|-
+| height="32px" | {{ItemSprite|chainmail-chestplate}} [[胸甲|環鎖胄]]
+| <code>chainmail_chestplate</code>
+|-
+| height="32px" | {{ItemSprite|chainmail-leggings}} [[护腿|環鎖護腿]]
+| <code>chainmail_leggings</code>
+|-
+| height="32px" | {{ItemSprite|chainmail-boots}} [[靴子|環鎖靴]]
+| <code>chainmail_boots</code>
+|-
+| height="32px" | {{ItemSprite|iron-helmet}} [[头盔|鐵盔]]
+| <code>iron_helmet</code>
+|-
+| height="32px" | {{ItemSprite|iron-chestplate}} [[胸甲|鐵胄]]
+| <code>iron_chestplate</code>
+|-
+| height="32px" | {{ItemSprite|iron-leggings}} [[护腿|鐵護腿]]
+| <code>iron_leggings</code>
+|-
+| height="32px" | {{ItemSprite|iron-boots}} [[靴子|鐵靴]]
+| <code>iron_boots</code>
+|-
+| height="32px" | {{ItemSprite|diamond-helmet}} [[头盔|金剛盔]]
+| <code>diamond_helmet</code>
+|-
+| height="32px" | {{ItemSprite|diamond-chestplate}} [[胸甲|金剛胄]]
+| <code>diamond_chestplate</code>
+|-
+| height="32px" | {{ItemSprite|diamond-leggings}} [[护腿|金剛護腿]]
+| <code>diamond_leggings</code>
+|-
+| height="32px" | {{ItemSprite|diamond-boots}} [[靴子|金剛靴]]
+| <code>diamond_boots</code>
+|-
+| height="32px" | {{ItemSprite|golden-helmet}} [[头盔|金盔]]
+| <code>golden_helmet</code>
+|-
+| height="32px" | {{ItemSprite|golden-chestplate}} [[胸甲|金胄]]
+| <code>golden_chestplate</code>
+|-
+| height="32px" | {{ItemSprite|golden-leggings}} [[护腿|金護腿]]
+| <code>golden_leggings</code>
+|-
+| height="32px" | {{ItemSprite|golden-boots}} [[靴子|金靴]]
+| <code>golden_boots</code>
+|-
+| height="32px" | {{ItemSprite|turtle-shell}} [[海龟壳|龜殼]]
+| <code>turtle_helmet</code>
+|-
+| height="32px" | {{ItemSprite|scute}} [[鱗甲]]
+| <code>scute</code>
+|-
+| height="32px" | {{ItemSprite|flint-and-steel}} [[打火石]]
+| <code>flint_and_steel</code>
+|-
+| height="32px" | {{ItemSprite|bow}} [[弓]]
+| <code>bow</code>
+|-
+| height="32px" | {{ItemSprite|arrow}} [[箭]]
+| <code>arrow</code>
+|-
+| height="32px" | {{ItemSprite|apple}} [[苹果|蘋果]]
+| <code>apple</code>
+|-
+| height="32px" | {{ItemSprite|coal}} [[煤炭|煤]]
+| <code>coal</code>
+|-
+| height="32px" | {{ItemSprite|charcoal}} [[煤炭|炭]]
+| <code>charcoal</code>
+|-
+| height="32px" | {{ItemSprite|diamond}} [[钻石|金剛石]]
+| <code>diamond</code>
+|-
+| height="32px" | {{ItemSprite|iron-ingot}} [[铁锭]]
+| <code>iron_ingot</code>
+|-
+| height="32px" | {{ItemSprite|gold-ingot}} [[金锭]]
+| <code>gold_ingot</code>
+|-
+| height="32px" | {{ItemSprite|stick}} [[木棍]]
+| <code>stick</code>
+|-
+| height="32px" | {{ItemSprite|bowl}} [[碗]]
+| <code>bowl</code>
+|-
+| height="32px" | {{ItemSprite|mushroom-stew}} [[蘑菇煲]]
+| <code>mushroom_stew</code>
+|-
+| height="32px" | {{ItemSprite|string}} [[线|絲]]
+| <code>string</code>
+|-
+| height="32px" | {{ItemSprite|feather}} [[羽毛|羽]]
+| <code>feather</code>
+|-
+| height="32px" | {{ItemSprite|gunpowder}} [[火药|火藥]]
+| <code>gunpowder</code>
+|-
+| height="32px" | {{ItemSprite|wheat-seeds}} [[小麦种子]]
+| <code>wheat_seeds</code>
+|-
+| height="32px" | {{ItemSprite|wheat}} [[小麦]]
+| <code>wheat</code>
+|-
+| height="32px" | {{ItemSprite|bread}} [[面包]]
+| <code>bread</code>
+|-
+| height="32px" | {{ItemSprite|flint}} [[燧石]]
+| <code>flint</code>
+|-
+| height="32px" | {{ItemSprite|raw-porkchop}} [[生猪排]]
+| <code>porkchop</code>
+|-
+| height="32px" | {{ItemSprite|cooked-porkchop}} [[熟猪排]]
+| <code>cooked_porkchop</code>
+|-
+| height="32px" | {{ItemSprite|painting}} [[画|畫]]
+| <code>painting</code>
+|-
+| height="32px" | {{ItemSprite|golden-apple}} [[金苹果|金蘋果]]
+| <code>golden_apple</code>
+|-
+| height="32px" | {{ItemSprite|golden-apple}} [[附魔金苹果|術式金蘋果]]
+| <code>enchanted_golden_apple</code>
+|-
+| height="32px" | {{ItemSprite|bucket}} [[桶]]
+| <code>bucket</code>
+|-
+| height="32px" | {{ItemSprite|water-bucket}} [[水桶]]
+| <code>water_bucket</code>
+|-
+| height="32px" | {{ItemSprite|lava-bucket}} [[熔岩桶]]
+| <code>lava_bucket</code>
+|-
+| height="32px" | {{ItemSprite|milk-bucket}} [[牛奶桶]]
+| <code>milk_bucket</code>
+|-
+| height="32px" | {{ItemSprite|minecart}} [[矿车]]
+| <code>minecart</code>
+|-
+| height="32px" | {{ItemSprite|saddle}} [[鞍]]
+| <code>saddle</code>
+|-
+| height="32px" | {{ItemSprite|redstone}} [[红石|紅石粉]]
+| <code>redstone</code>
+|-
+| height="32px" | {{ItemSprite|snowball}} [[雪球]]
+| <code>snowball</code>
+|-
+| height="32px" | {{ItemSprite|oak-boat}} [[船|橡木舟]]
+| <code>oak_boat</code>
+|-
+| height="32px" | {{ItemSprite|spruce-boat}} [[船|杉木舟]]
+| <code>spruce_boat</code>
+|-
+| height="32px" | {{ItemSprite|birch-boat}} [[船|樺木舟]]
+| <code>birch_boat</code>
+|-
+| height="32px" | {{ItemSprite|jungle-boat}} [[船|喬木舟]]
+| <code>jungle_boat</code>
+|-
+| height="32px" | {{ItemSprite|acacia-boat}} [[船|合歡木舟]]
+| <code>acacia_boat</code>
+|-
+| height="32px" | {{ItemSprite|dark-oak-boat}} [[船|老橡木舟]]
+| <code>dark_oak_boat</code>
+|-
+| height="32px" | {{ItemSprite|leather}} [[皮革|革]]
+| <code>leather</code>
+|-
+| height="32px" | {{ItemSprite|pufferfish bucket}} [[鱼桶|河豚桶]]
+| <code>pufferfish_bucket</code>
+|-
+| height="32px" | {{ItemSprite|salmon bucket}} [[鱼桶|鲑鱼桶]]
+| <code>salmon_bucket</code>
+|-
+| height="32px" | {{ItemSprite|cod bucket}} [[鱼桶|鳕鱼桶]]
+| <code>cod_bucket</code>
+|-
+| height="32px" | {{ItemSprite|tropical fish bucket}} [[鱼桶|热带鱼桶]]
+| <code>tropical_fish_bucket</code>
+|-
+| height="32px" | {{ItemSprite|brick}} [[红砖|磚]]
+| <code>brick</code>
+|-
+| height="32px" | {{ItemSprite|clay}} [[粘土|陶土]]
+| <code>clay_ball</code>
+|-
+| height="32px" | {{ItemSprite|sugar-cane}} [[甘蔗]]
+| <code>sugar_cane</code>
+|-
+| height="32px" | {{ItemSprite|kelp}} [[海带]]
+| <code>kelp</code>
+|-
+| height="32px" | {{ItemSprite|paper}} [[纸|紙]]
+| <code>paper</code>
+|-
+| height="32px" | {{ItemSprite|book}} [[书|書]]
+| <code>book</code>
+|-
+| height="32px" | {{ItemSprite|slimeball}} [[粘液球]]
+| <code>slime_ball</code>
+|-
+| height="32px" | {{ItemSprite|minecart-with-chest}} [[运输矿车]]
+| <code>chest_minecart</code>
+|-
+| height="32px" | {{ItemSprite|minecart-with-furnace}} [[动力矿车]]
+| <code>furnace_minecart</code>
+|-
+| height="32px" | {{ItemSprite|minecart-with-TNT}} [[TNT矿车]]
+| <code>tnt_minecart</code>
+|-
+| height="32px" | {{ItemSprite|minecart-with-hopper}} [[漏斗矿车]]
+| <code>hopper_minecart</code>
+|-
+| height="32px" | {{ItemSprite|minecart-with-command-block}} [[命令方块矿车]]
+| <code>command_block_minecart</code>
+|-
+| height="32px" | {{ItemSprite|egg}} [[鸡蛋|卵]]
+| <code>egg</code>
+|-
+| height="32px" | {{ItemSprite|compass}} [[指南针|司南]]
+| <code>compass</code>
+|-
+| height="32px" | {{ItemSprite|fishing-rod}} [[钓鱼竿]]
+| <code>fishing_rod</code>
+|-
+| height="32px" | {{ItemSprite|clock}} [[时钟|表]]
+| <code>clock</code>
+|-
+| height="32px" | {{ItemSprite|glowstone-dust}} [[荧石粉]]
+| <code>glowstone_dust</code>
+|-
+| height="32px" | {{ItemSprite|raw-cod}} [[生鳕鱼]]
+| <code>cod</code>
+|-
+| height="32px" | {{ItemSprite|raw-salmon}} [[生鲑鱼]]
+| <code>salmon</code>
+|-
+| height="32px" | {{ItemSprite|tropical-fish}} [[热带鱼]]
+| <code>tropical_fish</code>
+|-
+| height="32px" | {{ItemSprite|pufferfish}} [[河豚]]
+| <code>pufferfish</code>
+|-
+| height="32px" | {{ItemSprite|cooked-cod}} [[熟鳕鱼]]
+| <code>cooked_cod</code>
+|-
+| height="32px" | {{ItemSprite|cooked-salmon}} [[熟鲑鱼]]
+| <code>cooked_salmon</code>
+|-
+| height="32px" | {{ItemSprite|ink-sac}} [[墨囊]]
+| <code>ink_sac</code>
+|-
+| {{ItemSprite|rose-red}} [[红色染料]]
+| {{code|red_dye}}
+|-
+| {{ItemSprite|cactus-green}} [[绿色染料]]
+| {{code|green_dye}}
+|-
+| height="32px" | {{ItemSprite|cocoa-beans}} [[可可豆]]
+| <code>cocoa_beans</code>
+|-
+| height="32px" | {{ItemSprite|lapis-lazuli}} [[青金石]]
+| <code>lapis_lazuli</code>
+|-
+| height="32px" | {{ItemSprite|purple-dye}} [[紫色染料]]
+| <code>purple_dye</code>
+|-
+| height="32px" | {{ItemSprite|cyan-dye}} [[青色染料]]
+| <code>cyan_dye</code>
+|-
+| height="32px" | {{ItemSprite|light-gray-dye}} [[淡灰色染料]]
+| <code>light_gray_dye</code>
+|-
+| height="32px" | {{ItemSprite|gray-dye}} [[灰色染料]]
+| <code>gray_dye</code>
+|-
+| height="32px" | {{ItemSprite|pink-dye}} [[粉红色染料]]
+| <code>pink_dye</code>
+|-
+| height="32px" | {{ItemSprite|lime-dye}} [[黄绿色染料]]
+| <code>lime_dye</code>
+|-
+| {{ItemSprite|dandelion-yellow}} [[黄色染料]]
+| {{code|yellow_dye}}
+|-
+| height="32px" | {{ItemSprite|light-blue-dye}} [[淡蓝色染料]]
+| <code>light_blue_dye</code>
+|-
+| height="32px" | {{ItemSprite|magenta-dye}} [[品红色染料]]
+| <code>magenta_dye</code>
+|-
+| height="32px" | {{ItemSprite|orange-dye}} [[橙色染料]]
+| <code>orange_dye</code>
+|-
+| height="32px" | {{ItemSprite|bone-meal}} [[骨粉]]
+| <code>bone_meal</code>
+|-
+| {{ItemSprite|blue-dye}} [[蓝色染料]]
+| {{code|blue_dye}}
+|-
+| {{ItemSprite|brown-dye}} [[棕色染料]]
+| {{code|brown_dye}}
+|-
+| {{ItemSprite|black-dye}} [[黑色染料]]
+| {{code|black_dye}}
+|-
+| {{ItemSprite|white-dye}} [[白色染料]]
+| {{code|white_dye}}
+|-
+| height="32px" | {{ItemSprite|bone}} [[骨头]]
+| <code>bone</code>
+|-
+| height="32px" | {{ItemSprite|sugar}} [[糖]]
+| <code>sugar</code>
+|-
+| height="32px" | {{ItemSprite|cookie}} [[曲奇]]
+| <code>cookie</code>
+|-
+| height="32px" | {{ItemSprite|shears}} [[剪刀]]
+| <code>shears</code>
+|-
+| height="32px" | {{ItemSprite|melon-slice}} [[西瓜片]]
+| <code>melon_slice</code>
+|-
+| height="32px" | {{ItemSprite|dried-kelp}} [[干海带]]
+| <code>dried_kelp</code>
+|-
+| height="32px" | {{ItemSprite|pumpkin-seeds}} [[南瓜种子]]
+| <code>pumpkin_seeds</code>
+|-
+| height="32px" | {{ItemSprite|melon-seeds}} [[西瓜种子]]
+| <code>melon_seeds</code>
+|-
+| height="32px" | {{ItemSprite|raw-beef}} [[生牛肉]]
+| <code>beef</code>
+|-
+| height="32px" | {{ItemSprite|steak}} [[牛排]]
+| <code>cooked_beef</code>
+|-
+| height="32px" | {{ItemSprite|raw-chicken}} [[生鸡肉]]
+| <code>chicken</code>
+|-
+| height="32px" | {{ItemSprite|cooked-chicken}} [[熟鸡肉]]
+| <code>cooked_chicken</code>
+|-
+| height="32px" | {{ItemSprite|rotten-flesh}} [[腐肉]]
+| <code>rotten_flesh</code>
+|-
+| height="32px" | {{ItemSprite|ender-pearl}} [[末影珍珠]]
+| <code>ender_pearl</code>
+|-
+| height="32px" | {{ItemSprite|blaze-rod}} [[烈焰棒]]
+| <code>blaze_rod</code>
+|-
+| height="32px" | {{ItemSprite|ghast-tear}} [[恶魂之泪]]
+| <code>ghast_tear</code>
+|-
+| height="32px" | {{ItemSprite|gold-nugget}} [[金粒]]
+| <code>gold_nugget</code>
+|-
+| height="32px" | {{ItemSprite|nether-wart}} [[地狱疣]]
+| <code>nether_wart</code>
+|-
+| height="32px" | {{ItemSprite|glass-bottle}} [[玻璃瓶]]
+| <code>glass_bottle</code>
+|-
+| height="32px" | {{ItemSprite|potion}} [[药水]]
+| <code>potion</code>
+|-
+| height="32px" | {{ItemSprite|splash-potion}} [[喷溅药水]]
+| <code>splash_potion</code>
+|-
+| height="32px" | {{ItemSprite|lingering-potion}} [[滞留药水]]
+| <code>lingering_potion</code>
+|-
+| height="32px" | {{ItemSprite|tipped-arrow}} [[箭|药箭]]
+| <code>tipped_arrow</code>
+|-
+| height="32px" | {{ItemSprite|spectral-arrow}} [[箭|光灵箭]]
+| <code>spectral_arrow</code>
+|-
+| height="32px" | {{ItemSprite|spider-eye}} [[蜘蛛眼]]
+| <code>spider_eye</code>
+|-
+| height="32px" | {{ItemSprite|fermented-spider-eye}} [[发酵蛛眼]]
+| <code>fermented_spider_eye</code>
+|-
+| height="32px" | {{ItemSprite|blaze-powder}} [[烈焰粉]]
+| <code>blaze_powder</code>
+|-
+| height="32px" | {{ItemSprite|magma-cream}} [[岩浆膏]]
+| <code>magma_cream</code>
+|-
+| height="32px" | {{ItemSprite|ender-eye}} [[末影之眼]]
+| <code>ender_eye</code>
+|-
+| height="32px" | {{ItemSprite|glistering-melon-slice}} [[闪烁的西瓜片]]
+| <code>glistering_melon_slice</code>
+|-
+| height="32px" | {{ItemSprite|bottle-o'-enchanting}} [[附魔之瓶|施術瓶]]
+| <code>experience_bottle</code>
+|-
+| height="32px" | {{ItemSprite|fire-charge}} [[火焰弹]]
+| <code>fire_charge</code>
+|-
+| height="32px" | {{ItemSprite|book-and-quill}} [[书与笔]]
+| <code>writable_book</code>
+|-
+| height="32px" | {{ItemSprite|written-book}} [[成书]]
+| <code>written_book</code>
+|-
+| height="32px" | {{ItemSprite|emerald}} [[绿宝石|祖母綠]]
+| <code>emerald</code>
+|-
+| height="32px" | {{ItemSprite|item-frame}} [[物品展示框]]
+| <code>item_frame</code>
+|-
+| height="32px" | {{ItemSprite|carrot}} [[胡萝卜]]
+| <code>carrot</code>
+|-
+| height="32px" | {{ItemSprite|potato}} [[马铃薯]]
+| <code>potato</code>
+|-
+| height="32px" | {{ItemSprite|baked-potato}} [[烤马铃薯]]
+| <code>baked_potato</code>
+|-
+| height="32px" | {{ItemSprite|poisonous-potato}} [[毒马铃薯]]
+| <code>poisonous_potato</code>
+|-
+| height="32px" | {{ItemSprite|empty-map}} [[地图|空地图]]
+| <code>map</code>
+|-
+| height="32px" | {{ItemSprite|map}} [[地图]]或[[探险家地图]]
+| <code>filled_map</code>
+|-
+| height="32px" | {{ItemSprite|golden-carrot}} [[金胡萝卜]]
+| <code>golden_carrot</code>
+|-
+| height="32px" | {{ItemSprite|carrot-on-a-stick}} [[胡萝卜钓竿]]
+| <code>carrot_on_a_stick</code>
+|-
+| height="32px" | {{ItemSprite|nether-star}} [[下界之星]]
+| <code>nether_star</code>
+|-
+| height="32px" | {{ItemSprite|pumpkin-pie}} [[南瓜派]]
+| <code>pumpkin_pie</code>
+|-
+| height="32px" | {{ItemSprite|firework-rocket}} [[烟花火箭]]
+| <code>firework_rocket</code>
+|-
+| height="32px" | {{ItemSprite|firework-star}} [[烟火之星]]
+| <code>firework_star</code>
+|-
+| height="32px" | {{ItemSprite|enchanted-book}} [[附魔书|術式本]]
+| <code>enchanted_book</code>
+|-
+| height="32px" | {{ItemSprite|nether-brick}} [[地狱砖|下界磚]]
+| <code>nether_brick</code>
+|-
+| height="32px" | {{ItemSprite|nether-quartz}} [[下界石英|石英]]
+| <code>quartz</code>
+|-
+| height="32px" | {{ItemSprite|prismarine-shard}} [[海晶碎片|海磷片]]
+| <code>prismarine_shard</code>
+|-
+| height="32px" | {{ItemSprite|prismarine-crystals}} [[海晶砂粒|海磷晶]]
+| <code>prismarine_crystals</code>
+|-
+| height="32px" | {{ItemSprite|raw-rabbit}} [[生兔肉]]
+| <code>rabbit</code>
+|-
+| height="32px" | {{ItemSprite|cooked-rabbit}} [[熟兔肉]]
+| <code>cooked_rabbit</code>
+|-
+| height="32px" | {{ItemSprite|rabbit-stew}} [[兔肉煲]]
+| <code>rabbit_stew</code>
+|-
+| height="32px" | {{ItemSprite|rabbit's-foot}} [[兔子脚]]
+| <code>rabbit_foot</code>
+|-
+| height="32px" | {{ItemSprite|rabbit-hide}} [[兔子皮]]
+| <code>rabbit_hide</code>
+|-
+| height="32px" | {{ItemSprite|armor-stand}} [[盔甲架]]
+| <code>armor_stand</code>
+|-
+| height="32px" | {{ItemSprite|iron-horse-armor}} [[马铠|铁马铠]]
+| <code>iron_horse_armor</code>
+|-
+| height="32px" | {{ItemSprite|golden-horse-armor}} [[马铠|金马铠]]
+| <code>golden_horse_armor</code>
+|-
+| height="32px" | {{ItemSprite|diamond-horse-armor}} [[马铠|钻石马铠]]
+| <code>diamond_horse_armor</code>
+|-
+| height="32px" | {{ItemSprite|lead}} [[拴绳]]
+| <code>lead</code>
+|-
+| height="32px" | {{ItemSprite|name-tag}} [[命名牌]]
+| <code>name_tag</code>
+|-
+| height="32px" | {{ItemSprite|raw-mutton}} [[生羊肉]]
+| <code>mutton</code>
+|-
+| height="32px" | {{ItemSprite|cooked-mutton}} [[熟羊肉]]
+| <code>cooked_mutton</code>
+|-
+| height="32px" | {{ItemSprite|end-crystal}} [[末地水晶]]
+| <code>end_crystal</code>
+|-
+| height="32px" | {{ItemSprite|chorus-fruit}} [[紫颂果]]
+| <code>chorus_fruit</code>
+|-
+| height="32px" | {{ItemSprite|popped-chorus-fruit}} [[爆裂紫颂果]]
+| <code>popped_chorus_fruit</code>
+|-
+| height="32px" | {{ItemSprite|beetroot}} [[甜菜根]]
+| <code>beetroot</code>
+|-
+| height="32px" | {{ItemSprite|beetroot-seeds}} [[甜菜种子]]
+| <code>beetroot_seeds</code>
+|-
+| height="32px" | {{ItemSprite|beetroot-soup}} [[甜菜汤]]
+| <code>beetroot_soup</code>
+|-
+| height="32px" | {{ItemSprite|dragon's-breath}} [[龙息]]
+| <code>dragon_breath</code>
+|-
+| height="32px" | {{ItemSprite|shield}} [[盾牌]]
+| <code>shield</code>
+|-
+| height="32px" | {{ItemSprite|elytra}} [[鞘翅]]
+| <code>elytra</code>
+|-
+| height="32px" | {{ItemSprite|totem-of-undying}} [[不死图腾]]
+| <code>totem_of_undying</code>
+|-
+| height="32px" | {{ItemSprite|shulker-shell}} [[潜影壳]]
+| <code>shulker_shell</code>
+|-
+| height="32px" | {{ItemSprite|iron-nugget}} [[铁粒]]
+| <code>iron_nugget</code>
+|-
+| height="32px" | {{ItemSprite|Knowledge Book}} [[知识之书]]
+| <code>knowledge_book</code>
+|-
+| height="32px" | {{ItemSprite|trident}} [[三叉戟]]
+| <code>trident</code>
+|-
+| height="32px" | {{ItemSprite|phantom-membrane}} [[幻翼膜]]
+| <code>phantom_membrane</code>
+|-
+| height="32px" | {{ItemSprite|nautilus-shell}} [[鹦鹉螺壳]]
+| <code>nautilus_shell</code>
+|-
+| height="32px" | {{ItemSprite|heart-of-the-sea}} [[海洋之心]]
+| <code>heart_of_the_sea</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-13}} [[音乐唱片|唱盤]]13
+| <code>music_disc_13</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-cat}} [[音乐唱片|唱盤]]Cat
+| <code>music_disc_cat</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-blocks}} [[音乐唱片|唱盤]]Blocks
+| <code>music_disc_blocks</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-chirp}} [[音乐唱片|唱盤]]Chirp
+| <code>music_disc_chirp</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-far}} [[音乐唱片|唱盤]]Far
+| <code>music_disc_far</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-mall}} [[音乐唱片|唱盤]]Mall
+| <code>music_disc_mall</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-mellohi}} [[音乐唱片|唱盤]]Mellohi
+| <code>music_disc_mellohi</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-stal}} [[音乐唱片|唱盤]]Stal
+| <code>music_disc_stal</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-strad}} [[音乐唱片|唱盤]]Strad
+| <code>music_disc_strad</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-ward}} [[音乐唱片|唱盤]]Ward
+| <code>music_disc_ward</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-11}} [[音乐唱片|唱盤]]11
+| <code>music_disc_11</code>
+|-
+| height="32px" | {{ItemSprite|music-disc-wait}} [[音乐唱片|唱盤]]Wait
+| <code>music_disc_wait</code>
+|-
+| height="32px" | {{ItemSprite|stick}} [[调试棒]]
+| <code>debug_stick</code>
+|-
+| height="32px" | {{ItemSprite|bat-spawn-egg}} 蝙蝠[[刷怪蛋]]
+| <code>bat_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|blaze-spawn-egg}} 烈焰人[[刷怪蛋]]
+| <code>blaze_spawn_egg</code>
+|-
+| {{ItemSprite|cat-spawn-egg}} 猫[[刷怪蛋]]
+| {{code|cat_spawn_egg}}
+|-
+| height="32px" | {{ItemSprite|cave-spider-spawn-egg}} 洞穴蜘蛛[[刷怪蛋]]
+| <code>cave_spider_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|chicken-spawn-egg}} 鸡[[刷怪蛋]]
+| <code>chicken_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|cod-spawn-egg}} 鳕鱼[[刷怪蛋]]
+| <code>cod_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|cow-spawn-egg}} 牛[[刷怪蛋]]
+| <code>cow_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|creeper-spawn-egg}} 苦力怕[[刷怪蛋]]
+| <code>creeper_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|dolphin-spawn-egg}} 海豚[[刷怪蛋]]
+| <code>dolphin_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|donkey-spawn-egg}} 骡[[刷怪蛋]]
+| <code>donkey_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|drowned-spawn-egg}} 溺尸[[刷怪蛋]]
+| <code>drowned_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|elder-guardian-spawn-egg}} 远古守卫者[[刷怪蛋]]
+| <code>elder_guardian_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|enderman-spawn-egg}} 末影人[[刷怪蛋]]
+| <code>enderman_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|endermite-spawn-egg}} 末影螨[[刷怪蛋]]
+| <code>endermite_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|evoker-spawn-egg}} 唤魔者[[刷怪蛋]]
+| <code>evoker_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|ghast-spawn-egg}} 恶魂[[刷怪蛋]]
+| <code>ghast_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|guardian-spawn-egg}} 守卫者[[刷怪蛋]]
+| <code>guardian_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|horse-spawn-egg}} 马[[刷怪蛋]]
+| <code>horse_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|husk-spawn-egg}} 尸壳[[刷怪蛋]]
+| <code>husk_spawn_egg</code>
+|-
+| {{ItemSprite|ravager-spawn-egg}} 劫掠兽[[刷怪蛋]]
+| {{code|ravager_spawn_egg}}
+|-
+| height="32px" | {{ItemSprite|llama-spawn-egg}} 羊驼[[刷怪蛋]]
+| <code>llama_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|magma-cube-spawn-egg}} 岩浆怪[[刷怪蛋]]
+| <code>magma_cube_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|mooshroom-spawn-egg}} 哞菇[[刷怪蛋]]
+| <code>mooshroom_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|mule-spawn-egg}} 骡[[刷怪蛋]]
+| <code>mule_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|ocelot-spawn-egg}} 豹猫[[刷怪蛋]]
+| <code>ocelot_spawn_egg</code>
+|-
+| {{ItemSprite|panda-spawn-egg}} 熊猫[[刷怪蛋]]
+| {{code|panda_spawn_egg}}
+|-
+| height="32px" | {{ItemSprite|parrot-spawn-egg}} 鹦鹉[[刷怪蛋]]
+| <code>parrot_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|phantom-spawn-egg}} 幻翼[[刷怪蛋]]
+| <code>phantom _spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|pig-spawn-egg}} 猪[[刷怪蛋]]
+| <code>pig_spawn_egg</code>
+|-
+| {{ItemSprite|pillager-spawn-egg}} 掠夺者[[刷怪蛋]]
+| {{code|pillager_spawn_egg}}
+|-
+| height="32px" | {{ItemSprite|polar-bear-spawn-egg}} 北极熊[[刷怪蛋]]
+| <code>polar_bear_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|pufferfish-spawn-egg}} 河豚[[刷怪蛋]]
+| <code>pufferfish_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|rabbit-spawn-egg}} 兔子[[刷怪蛋]]
+| <code>rabbit_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|salmon-spawn-egg}} 鲑鱼[[刷怪蛋]]
+| <code>salmon_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|sheep-spawn-egg}} 羊[[刷怪蛋]]
+| <code>sheep_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|shulker-spawn-egg}} 潜影贝[[刷怪蛋]]
+| <code>shulker_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|silverfish-spawn-egg}} 蠹虫[[刷怪蛋]]
+| <code>silverfish_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|skeleton-spawn-egg}} 骷髅[[刷怪蛋]]
+| <code>skeleton_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|skeleton-horse-spawn-egg}} 骷髅马[[刷怪蛋]]
+| <code>skeleton_horse_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|slime-spawn-egg}} 史莱姆[[刷怪蛋]]
+| <code>slime_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|spider-spawn-egg}} 蜘蛛[[刷怪蛋]]
+| <code>spider_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|squid-spawn-egg}} 鱿鱼[[刷怪蛋]]
+| <code>squid_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|stray-spawn-egg}} 流浪者[[刷怪蛋]]
+| <code>stray_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|tropical-fish-spawn-egg}} 热带鱼[[刷怪蛋]]
+| <code>tropical_fish_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|turtle-spawn-egg}} 海龟[[刷怪蛋]]
+| <code>turtle_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|vex-spawn-egg}} 恼鬼[[刷怪蛋]]
+| <code>vex_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|villager-spawn-egg}} 村民[[刷怪蛋]]
+| <code>villager_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|vindicator-spawn-egg}} 卫道士[[刷怪蛋]]
+| <code>vindicator_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|witch-spawn-egg}} 女巫[[刷怪蛋]]
+| <code>witch_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|wither-skeleton-spawn-egg}} 凋灵骷髅[[刷怪蛋]]
+| <code>wither_skeleton_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|wolf-spawn-egg}} 狼[[刷怪蛋]]
+| <code>wolf_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|zombie-spawn-egg}} 僵尸[[刷怪蛋]]
+| <code>zombie_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|zombie-horse-spawn-egg}} 僵尸马[[刷怪蛋]]
+| <code>zombie_horse_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|zombie-pigman-spawn-egg}} 僵尸猪人[[刷怪蛋]]
+| <code>zombie_pigman_spawn_egg</code>
+|-
+| height="32px" | {{ItemSprite|zombie-villager-spawn-egg}} 僵尸村民[[刷怪蛋]]
+| <code>zombie_villager_spawn_egg</code>
+|-
+| {{ItemSprite|crossbow}} [[弩]]
+| {{code|crossbow}}
+|-
+| {{ItemSprite|banner-pattern}} [[旗帜图案]]（花盾徽）
+| {{code|flower_banner_pattern}}
+|-
+| {{ItemSprite|banner-pattern}} [[旗帜图案]]（苦力怕盾徽）
+| {{code|creeper_banner_pattern}}
+|-
+| {{ItemSprite|banner-pattern}} [[旗帜图案]]（头颅盾徽）
+| {{code|skull_banner_pattern}}
+|-
+| {{ItemSprite|banner-pattern}} [[旗帜图案]]（Mojang盾徽）
+| {{code|mojang_banner_pattern}}
+|-
+| {{ItemSprite|suspicious-stew}} [[迷之炖菜]]
+| {{code|suspicious_stew}}
+|}
+
+{{-}}
+
+== 实体 ==
+
+{| class="wikitable stikitable sortable"
+! 实体 !! ID
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 生物
+|-
+| height="32px" | {{EntitySprite|blaze}} [[烈焰人]]
+| <code>blaze</code>
+|-
+| height="32px" | {{EntitySprite|cave-spider}} [[洞穴蜘蛛]]
+| <code>cave_spider</code>
+|-
+| height="32px" | {{EntitySprite|creeper}} [[苦力怕]]
+| <code>creeper</code>
+|-
+| height="32px" | {{EntitySprite|drowned}} [[溺尸]]
+| <code>drowned</code>
+|-
+| height="32px" | {{EntitySprite|elder-guardian}} [[远古守卫者]]
+| <code>elder_guardian</code>
+|-
+| height="32px" | {{EntitySprite|ender-dragon}} [[末影龙]]
+| <code>ender_dragon</code>
+|-
+| height="32px" | {{EntitySprite|enderman}} [[末影人]]
+| <code>enderman</code>
+|-
+| height="32px" | {{EntitySprite|endermite}} [[末影螨]]
+| <code>endermite</code>
+|-
+| height="32px" | {{EntitySprite|evoker}} [[唤魔者]]
+| <code>evoker</code>
+|-
+| height="32px" | {{EntitySprite|ghast}} [[恶魂]]
+| <code>ghast</code>
+|-
+| height="32px" | {{EntitySprite|giant}} [[巨人]]
+| <code>giant</code>
+|-
+| height="32px" | {{EntitySprite|guardian}} [[守卫者]]
+| <code>guardian</code>
+|-
+| height="32px" | {{EntitySprite|husk}} [[尸壳]]
+| <code>husk</code>
+|-
+| {{EntitySprite|ravager}} [[劫掠兽]]
+| {{code|ravager}}
+|-
+| height="32px" | {{EntitySprite|illusioner}} [[幻术师]]
+| <code>illusioner</code>
+|-
+| height="32px" | {{EntitySprite|magma-cube}} [[岩浆怪]]
+| <code>magma_cube</code>
+|-
+| height="32px" | {{EntitySprite|phantom}} [[幻翼]]
+| <code>phantom</code>
+|-
+| {{EntitySprite|pillager}} [[掠夺者]]
+| {{code|pillager}}
+|-
+| height="32px" | {{EntitySprite|pufferfish}} [[河豚]]
+| <code>pufferfish</code>
+|-
+| height="32px" | {{EntitySprite|shulker}} [[潜影贝]]
+| <code>shulker</code>
+|-
+| height="32px" | {{EntitySprite|silverfish}} [[蠹虫|蠹蟲]]
+| <code>silverfish</code>
+|-
+| height="32px" | {{EntitySprite|skeleton}} [[骷髅|髑]]
+| <code>skeleton</code>
+|-
+| height="32px" | {{EntitySprite|slime}} [[史莱姆]]
+| <code>slime</code>
+|-
+| height="32px" | {{EntitySprite|spider}} [[蜘蛛]]
+| <code>spider</code>
+|-
+| height="32px" | {{EntitySprite|stray}} [[流浪者|流髑]]
+| <code>stray</code>
+|-
+| height="32px" | {{EntitySprite|vex}} [[恼鬼]]
+| <code>vex</code>
+|-
+| height="32px" | {{EntitySprite|vindicator}} [[卫道士]]
+| <code>vindicator</code>
+|-
+| height="32px" | {{EntitySprite|witch}} [[女巫|巫]]
+| <code>witch</code>
+|-
+| height="32px" | {{EntitySprite|wither}} [[凋灵|凋靈]]
+| <code>wither</code>
+|-
+| height="32px" | {{EntitySprite|wither-skeleton}} [[凋灵骷髅|凋髑]]
+| <code>wither_skeleton</code>
+|-
+| height="32px" | {{EntitySprite|zombie}} [[僵尸|尸]]
+| <code>zombie</code>
+|-
+| height="32px" | {{EntitySprite|zombie-pigman}} [[僵尸猪人]]
+| <code>zombie_pigman</code>
+|-
+| height="32px" | {{EntitySprite|zombie-villager}} [[僵尸村民]]
+| <code>zombie_villager</code>
+|-
+| height="32px" | {{EntitySprite|bat}} [[蝙蝠]]
+| <code>bat</code>
+|-
+| {{EntitySprite|cat}} [[猫|貓]]
+| {{code|cat}}
+|-
+| height="32px" | {{EntitySprite|chicken}} [[鸡|雞]]
+| <code>chicken</code>
+|-
+| height="32px" | {{EntitySprite|cod}} [[鳕鱼]]
+| <code>cod</code>
+|-
+| height="32px" | {{EntitySprite|cow}} [[牛]]
+| <code>cow</code>
+|-
+| height="32px" | {{EntitySprite|dolphin}} [[海豚]]
+| <code>dolphin</code>
+|-
+| height="32px" | {{EntitySprite|donkey}} [[驴|馿]]
+| <code>donkey</code>
+|-
+| height="32px" | {{EntitySprite|horse}} [[马|馬]]
+| <code>horse</code>
+|-
+| height="32px" | {{EntitySprite|iron-golem}} [[铁傀儡]]
+| <code>iron_golem</code>
+|-
+| height="32px" | {{EntitySprite|llama}} [[羊驼]]
+| <code>llama</code>
+|-
+| height="32px" | {{EntitySprite|mooshroom}} [[哞菇]]
+| <code>mooshroom</code>
+|-
+| height="32px" | {{EntitySprite|mule}} [[骡|騾]]
+| <code>mule</code>
+|-
+| height="32px" | {{EntitySprite|ocelot}} [[豹猫|豹貓]]
+| <code>ocelot</code>
+|-
+| {{EntitySprite|panda}} [[熊猫]]
+| {{code|panda}}
+|-
+| height="32px" | {{EntitySprite|parrot}} [[鹦鹉]]
+| <code>parrot</code>
+|-
+| height="32px" | {{EntitySprite|pig}} [[猪|豕]]
+| <code>pig</code>
+|-
+| height="32px" | {{EntitySprite|polar-bear}} [[北极熊]]
+| <code>polar_bear</code>
+|-
+| height="32px" | {{EntitySprite|rabbit}} [[兔子|兔]]
+| <code>rabbit</code>
+|-
+| height="32px" | {{EntitySprite|salmon}} [[鲑鱼]]
+| <code>salmon</code>
+|-
+| height="32px" | {{EntitySprite|sheep}} [[羊|羊]]
+| <code>sheep</code>
+|-
+| height="32px" | {{EntitySprite|skeleton-horse}} [[骷髅马|髑馬]]
+| <code>skeleton_horse</code>
+|-
+| height="32px" | {{EntitySprite|snow-golem}} [[雪傀儡]]
+| <code>snow_golem</code>
+|-
+| height="32px" | {{EntitySprite|squid}} [[鱿鱼]]
+| <code>squid</code>
+|-
+| height="32px" | {{EntitySprite|tropical-fish}} [[热带鱼]]
+| <code>tropical_fish</code>
+|-
+| height="32px" | {{EntitySprite|turtle}} [[海龟|龜]]
+| <code>turtle</code>
+|-
+| height="32px" | {{EntitySprite|villager}} [[村民]]
+| <code>villager</code>
+|-
+| height="32px" | {{EntitySprite|wolf}} [[狼]]
+| <code>wolf</code>
+|-
+| height="32px" | {{EntitySprite|zombie-horse}} [[僵尸马|尸馬]]
+| <code>zombie_horse</code>
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 杂项
+|-
+| height="32px" |{{EffectSprite|particle-water-breathing}} [[滞留药水#效果区域云|效果区域云]]
+| <code>area_effect_cloud</code>
+|-
+| height="32px" | {{EntitySprite|leash-knot}} [[拴绳]]
+| <code>leash_knot</code>
+|-
+| height="32px" | {{EntitySprite|painting}} [[画]] 
+| <code>painting</code>
+|-
+| height="32px" | {{EntitySprite|item-frame}} [[物品展示框]] 
+| <code>item_frame</code>
+|-
+| height="32px" | {{EntitySprite|armor-stand}} [[盔甲架]] 
+| <code>armor_stand</code>
+|-
+| height="32px" | {{EntitySprite|evoker-fangs}} [[唤魔者#尖牙|唤魔者尖牙]]
+| <code>evoker_fangs</code>
+|-
+| height="32px" | {{EntitySprite|end-crystal}} [[末地水晶]]
+| <code>end_crystal</code>
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 弹射物
+|-
+| height="32px" | {{EntitySprite|egg}} 掷出的[[鸡蛋]]
+| <code>egg</code>
+|-
+| height="32px" | {{EntitySprite|arrow}} 射出的[[箭]]或[[药箭]]
+| <code>arrow</code>
+|-
+| height="32px" | {{EntitySprite|spectral-arrow}}  射出的[[光灵箭]]
+| <code>spectral_arrow</code>
+|-
+| height="32px" | {{EntitySprite|trident}} [[三叉戟]]
+| <code>trident</code>
+|-
+| height="32px" | {{EntitySprite|snowball}}  掷出的[[雪球]]
+| <code>snowball</code>
+|-
+| height="32px" | {{EntitySprite|fireball}} [[恶魂火球]]
+| <code>fireball</code>
+|-
+| height="32px" | {{EntitySprite|fireball}} [[烈焰人#烈焰人火球|烈焰人火球]]或[[火焰弹]]
+| <code>small_fireball</code>
+|-
+| height="32px" | {{EntitySprite|ender-pearl}} 掷出的[[末影珍珠]]
+| <code>ender_pearl</code>
+|-
+| height="32px" | {{EntitySprite|eye-of-ender}} 掷出的[[末影之眼]]
+| <code>eye_of_ender</code>
+|-
+| height="32px" | {{EntitySprite|splash-potion}} 掷出的[[药水]]
+| <code>potion</code>
+|-
+| height="32px" | {{ItemSprite|bottle-o'-enchanting}} 掷出的[[附魔之瓶]]
+| <code>experience_bottle</code>
+|-
+| height="32px" | {{EntitySprite|wither-skull}} [[凋灵之首]]
+| <code>wither_skull</code>
+|-
+| height="32px" | {{ItemSprite|firework-rocket}} [[烟花火箭]]
+| <code>firework_rocket</code>
+|-
+| height="32px" | {{EntitySprite|shulker-bullet}} [[潜影贝#潜影贝导弹|潜影贝导弹]]
+| <code>shulker_bullet</code>
+|-
+| height="32px" | {{EntitySprite|dragon-fireball}} [[末影龙火球]]
+| <code>dragon_fireball</code>
+|-
+| height="32px" | {{EntitySprite|llama-spit}} [[羊驼#口水|羊驼的口水]]
+| <code>llama_spit</code>
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 载具
+|-
+| height="32px" | {{EntitySprite|minecart-with-command-block}} [[命令方块矿车]]
+| <code>command_block_minecart</code>
+|-
+| height="32px" | {{EntitySprite|oak-boat}} [[船|舟]]
+| <code>boat</code>
+|-
+| height="32px" | {{EntitySprite|minecart}} [[矿车]]
+| <code>minecart</code>
+|-
+| height="32px" | {{EntitySprite|minecart-with-chest}} [[运输矿车]]
+| <code>chest_minecart</code>
+|-
+| height="32px" | {{EntitySprite|minecart-with-furnace}} [[动力矿车]]
+| <code>furnace_minecart</code>
+|-
+| height="32px" | {{EntitySprite|minecart-with-TNT}} [[TNT矿车]]
+| <code>tnt_minecart</code>
+|-
+| height="32px" | {{EntitySprite|minecart-with-hopper}} [[漏斗矿车]]
+| <code>hopper_minecart</code>
+|-
+| height="32px" | {{EntitySprite|minecart-with-spawner}} [[刷怪箱矿车]]
+| <code>spawner_minecart</code>
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 方块
+|-
+| height="32px" | {{EntitySprite|tnt}} [[TNT|激活的TNT]]
+| <code>tnt</code>
+|-
+| height="32px" | {{EntitySprite|sand}} {{EntitySprite|gravel}} {{EntitySprite|anvil}} {{EntitySprite|dragon-egg}} {{BlockSprite|white-concrete-powder}} 掉落中的方块
+| <code>falling_block</code>
+|-
+| height="32px" colspan="2" align="center" style="background-color: #eee;" | 物品
+|-
+| height="32px" |{{EnvSprite|items}} [[物品（实体）|物品]]
+| <code>item</code>
+|-
+| height="32px" | {{EntitySprite|experience-orb}} [[经验球]]
+| <code>experience_orb</code>
+|}
+
+{{-}}
+
+== 状态效果 ==
+
+{| class="wikitable stikitable sortable"
+! 效果 !! [[命名空间ID]] !! 数字ID !! 颗粒
+|-
+| {{EffectSprite|speed}} 速度
+| {{code|speed}} 
+| {{code|1}}
+| {{EffectSprite|particle-speed}}
+|-
+| {{EffectSprite|slowness}} 缓慢
+|  {{code|slowness}}
+| {{code|2}}
+| {{EffectSprite|particle-slowness}}
+|-
+| {{EffectSprite|haste}} 急迫
+| {{code|haste}}
+| {{code|3}}
+| {{EffectSprite|particle-haste}}
+|-
+| {{EffectSprite|mining-fatigue}} 挖掘疲劳
+| {{code|mining_fatigue}}
+| {{code|4}}
+| {{EffectSprite|particle-mining-fatigue}}
+|-
+| {{EffectSprite|strength}} 力量
+| {{code|strength}}
+| {{code|5}}
+| {{EffectSprite|particle-strength}}
+|-
+| 瞬间治疗
+| {{code|instant_health}}
+| {{code|6}}
+| {{EffectSprite|particle-healing}}
+|-
+| 瞬间伤害
+| {{code|instant_damage}}
+| {{code|7}}
+| {{EffectSprite|particle-instant damage}}
+|-
+| {{EffectSprite|jump-boost}} 跳跃提升
+| {{code|jump_boost}}
+| {{code|8}}
+| {{EffectSprite|particle-jump-boost}}
+|-
+| {{EffectSprite|nausea}} 反胃
+| {{code|nausea}}
+| {{code|9}}
+| {{EffectSprite|particle-nausea}}
+|-
+| {{EffectSprite|regeneration}} 再生
+| {{code|regeneration}}
+| {{code|10}}
+| {{EffectSprite|particle-regeneration}}
+|-
+| {{EffectSprite|resistance}} 抗性提升
+| {{code|resistance}}
+| {{code|11}}
+| {{EffectSprite|particle-resistance}}
+|-
+| {{EffectSprite|fire-resistance}} 抗火
+| {{code|fire_resistance}}
+| {{code|12}}
+| {{EffectSprite|particle-fire-resistance}}
+|-
+| {{EffectSprite|water-breathing}} 水下呼吸
+| {{code|water_breathing}}
+| {{code|13}}
+| {{EffectSprite|particle-water-breathing}}
+|-
+| {{EffectSprite|invisibility}} 隐形
+| {{code|invisibility}}
+| {{code|14}}
+| {{EffectSprite|particle-invisibility}}
+|-
+| {{EffectSprite|blindness}} 失明
+| {{code|blindness}}
+| {{code|15}}
+| {{EffectSprite|particle-blindness}}
+|-
+| {{EffectSprite|night-vision}} 夜视
+| {{code|night_vision}}
+| {{code|16}}
+| {{EffectSprite|particle-night-vision}}
+|-
+| {{EffectSprite|hunger}} 饥饿
+| {{code|hunger}}
+| {{code|17}}
+| {{EffectSprite|particle-hunger}}
+|-
+| {{EffectSprite|weakness}} 虚弱
+| {{code|weakness}}
+| {{code|18}}
+| {{EffectSprite|particle-weakness}}
+|-
+| {{EffectSprite|poison}} 中毒
+| {{code|poison}} 
+| {{code|19}}
+| {{EffectSprite|particle-poison}}
+|-
+| {{EffectSprite|wither}} 凋零
+| {{code|wither}}
+| {{code|20}}
+| {{EffectSprite|particle-wither}}
+|-
+| {{EffectSprite|health-boost}} 生命提升
+| {{code|health_boost}}
+| {{code|21}}
+| {{EffectSprite|particle-health boost}}
+|-
+| {{EffectSprite|absorption}} 伤害吸收
+| {{code|absorption}}
+| {{code|22}}
+| {{EffectSprite|particle-absorption}}
+|-
+| 饱和
+| {{code|saturation}}
+| {{code|23}}
+| {{EffectSprite|particle-saturation}}
+|-
+| {{EffectSprite|glowing}} 发光
+| {{code|glowing}}
+| {{code|24}}
+| {{EffectSprite|particle-glowing}}
+|-
+| {{EffectSprite|levitation}} 漂浮
+| {{code|levitation}}
+| {{code|25}}
+| {{EffectSprite|particle-levitation}}
+|-
+| {{EffectSprite|luck}} 幸运
+| {{code|luck}}
+| {{code|26}}
+| {{EffectSprite|particle-luck}}
+|-
+| {{EffectSprite|bad-luck}} 霉运
+| {{code|unluck}}
+| {{code|27}}
+| {{EffectSprite|particle-bad-luck}}
+|-
+| {{EffectSprite|slow-falling}} 缓降
+| {{code|slow_falling}}
+| {{code|28}}
+| {{EffectSprite|particle-slow-falling}}
+|-
+| {{EffectSprite|conduit-power}} 潮涌能量
+| {{code|conduit_power}}
+| {{code|29}}
+| {{EffectSprite|particle-conduit-power}}
+|-
+| {{EffectSprite|dolphins-grace}} 海豚的恩惠
+| {{code|dolphins_grace}}
+| {{code|30}}
+| {{EffectSprite|particle-dolphins-grace}}
+|-
+| {{EffectSprite|bad-omen}} 不祥之兆
+| {{code|bad_omen}}
+| {{code|31}}
+| 
+|}
+
+{{-}}
+
+== 魔咒 ==
+
+{| class="wikitable stikitable sortable"
+! 魔咒 !! ID
+|-
+| height="32px" | [[横扫之刃]]
+| <code>sweeping</code> 
+|-
+| height="32px" | [[水下速掘]]
+| <code>aqua_affinity</code> 
+|-
+| height="32px" | [[深海探索者]]
+| <code>depth_strider</code> 
+|-
+| height="32px" | [[水下呼吸]]
+| <code>respiration</code>
+|-
+| height="32px" | [[饵钓]]
+| <code>lure</code>
+|-
+| height="32px" | [[火焰附加]]
+| <code>fire_aspect</code>
+|-
+| height="32px" | [[抢夺]]
+| <code>looting</code>
+|-
+| height="32px" | [[引雷]]
+| <code>channeling</code>
+|-
+| height="32px" | [[海之眷顾]]
+| <code>luck_of_the_Sea</code>
+|-
+| height="32px" | 剋亡
+| <code>smite</code>
+|-
+| height="32px" | 羽落
+| <code>feather_falling</code>
+|-
+| height="32px" | [[效率]]
+| <code>efficiency</code>
+|-
+| height="32px" | [[穿刺]]
+| <code>impaling</code>
+|-
+| height="32px" | [[荆棘]]
+| <code>thorns</code>
+|-
+| height="32px" | [[火矢]]
+| <code>flame</code>
+|-
+| height="32px" | 剋節
+| <code>bane_of_arthropods</code>
+|-
+| height="32px" | [[时运]]
+| <code>fortune</code>
+|-
+| height="32px" | [[附魔#冲击|冲击]]
+| <code>punch</code>
+|-
+| height="32px" | [[激流]]
+| <code>riptide</code>
+|-
+| height="32px" | [[无限]]
+| <code>infinity</code>
+|-
+| height="32px" | 忠
+| <code>loyalty</code> 
+|-
+| height="32px" | 綁咒
+| <code>binding_curse</code> 
+|-
+| height="32px" | 失咒
+| <code>vanishing_curse</code> 
+|-
+| height="32px" | 護
+| <code>protection</code>
+|-
+| height="32px" | 爆護
+| <code>blast_protection</code>
+|-
+| height="32px" | 火護
+| <code>fire_protection</code>
+|-
+| height="32px" | 彈護
+| <code>projectile_protection</code>
+|-
+| height="32px" | 勁
+| <code>power</code>
+|-
+| height="32px" | [[经验修补]]
+| <code>mending</code>
+|-
+| height="32px" | 退
+| <code>knockback</code>
+|-
+| height="32px" | [[冰霜行者]]
+| <code>frost_walker</code>
+|-
+| height="32px" | 恆
+| <code>unbreaking</code>
+|-
+| height="32px" | [[精准采集]]
+| <code>silk_touch</code>
+|-
+| height="32px" | 銳
+| <code>sharpness</code>
+|}
+
+{{-}}
+
+== 生物群系 ==
+
+{| class="wikitable stikitable sortable"
+! 名称
+! [[命名空间ID]]
+! 数字ID{{only|bedrock|short=y}}
+|-
+| {{BiomeSprite|ocean}} [[海洋]]
+| <code>ocean</code>
+| 0
+|-
+| {{BiomeSprite|plains}} [[平原]]
+| <code>plains</code>
+| 1
+|-
+| {{BiomeSprite|desert}} [[沙漠]]
+| <code>desert</code>
+| 2
+|-
+| {{BiomeSprite|mountains}} [[山地]]
+| <code>mountains</code>
+| 3
+|-
+| {{BiomeSprite|forest}} [[森林]]
+| <code>forest</code>
+| 4
+|-
+| {{BiomeSprite|taiga}} [[针叶林]]
+| <code>taiga</code>
+| 5
+|-
+| {{BiomeSprite|swamp}} [[沼泽]]
+| <code>swamp</code>
+| 6
+|-
+| {{BiomeSprite|river}} [[河流]]
+| <code>river</code>
+| 7
+|-
+| {{BiomeSprite|nether}} [[下界（生物群系）|下界]]{{Until|1.16}}<br>[[下界（生物群系）|下界荒地]]{{upcoming|1.16}}
+| <code>nether</code>{{until|1.16}}<br><code>nether_wastes</code>{{upcoming|1.16}}
+| 8
+|-
+| {{BiomeSprite|the-end}} [[末路之地#生物群系|末地]]
+| <code>the_end</code>
+| 9
+|-
+| {{BiomeSprite|frozen-ocean}} [[冻洋]]
+| <code>frozen_ocean</code>
+| 10
+|-
+| {{BiomeSprite|frozen-river}} [[冻河]]
+| <code>frozen_river</code>
+| 11
+|-
+| {{BiomeSprite|snowy-tundra}} [[积雪的冻原]]
+| <code>snowy_tundra</code>
+| 12
+|-
+| {{BiomeSprite|snowy-mountains}} [[雪山]]
+| <code>snowy_mountains</code>
+| 13
+|-
+| {{BiomeSprite|mushroom-fields}} [[蘑菇岛]]
+| <code>mushroom_fields</code>
+| 14
+|-
+| {{BiomeSprite|mushroom-field-shore}} [[蘑菇岛岸]]
+| <code>mushroom_field_shore</code>
+| 15
+|-
+| {{BiomeSprite|beach}} [[沙滩]]
+| <code>beach</code>
+| 16
+|-
+| {{BiomeSprite|desert-hills}} [[沙漠丘陵]]
+| <code>desert_hills</code>
+| 17
+|-
+| {{BiomeSprite|wooded-hills}} [[繁茂的丘陵]]
+| <code>wooded_hills</code>
+| 18
+|-
+| {{BiomeSprite|taiga-hills}} [[针叶林丘陵]]
+| <code>taiga_hills</code>
+| 19
+|-
+| {{BiomeSprite|mountain-edge}} [[山地边缘]]
+| <code>mountain_edge</code>
+| 20
+|-
+| {{BiomeSprite|jungle}} [[丛林]]
+| <code>jungle</code>
+| 21
+|-
+| {{BiomeSprite|jungle-hills}} [[丛林丘陵]]
+| <code>jungle_hills</code>
+| 22
+|-
+| {{BiomeSprite|jungle-edge}} [[丛林边缘]]
+| <code>jungle_edge</code>
+| 23
+|-
+| {{BiomeSprite|deep-ocean}} [[深海]]
+| <code>deep_ocean</code>
+| 24
+|-
+| {{BiomeSprite|stone-shore}} [[石岸]]
+| <code>stone_shore</code>
+| 25
+|-
+| {{BiomeSprite|snowy-beach}} [[积雪的沙滩]]
+| <code>snowy_beach</code>
+| 26
+|-
+| {{BiomeSprite|birch-forest}} [[桦木森林]]
+| <code>birch_forest</code>
+| 27
+|-
+| {{BiomeSprite|birch-forest-hills}} [[桦木森林丘陵]]
+| <code>birch_forest_hills</code>
+| 28
+|-
+| {{BiomeSprite|dark-forest}} [[黑森林]]
+| <code>dark_forest</code>
+| 29
+|-
+| {{BiomeSprite|snowy-taiga}} [[积雪的针叶林]]
+| <code>snowy_taiga</code>
+| 30
+|-
+| {{BiomeSprite|snowy-taiga-hills}} [[积雪的针叶林丘陵]]
+| <code>snowy_taiga_hills</code>
+| 31
+|-
+| {{BiomeSprite|giant-tree-taiga}} [[巨型针叶林]]
+| <code>giant_tree_taiga</code>
+| 32
+|-
+| {{BiomeSprite|giant-tree-taiga-hills}} [[巨型针叶林丘陵]]
+| <code>giant_tree_taiga_hills</code>
+| 33
+|-
+| {{BiomeSprite|wooded-mountains}} [[繁茂的山地]]
+| <code>wooded_mountains</code>
+| 34
+|-
+| {{BiomeSprite|savanna}} [[热带草原]]
+| <code>savanna</code>
+| 35
+|-
+| {{BiomeSprite|savanna-plateau}} [[热带高原]]
+| <code>savanna_plateau</code>
+| 36
+|-
+| {{BiomeSprite|badlands}} [[恶地]]
+| <code>badlands</code>
+| 37
+|-
+| {{BiomeSprite|wooded-badlands-plateau}} [[繁茂的恶地高原]]
+| <code>wooded_badlands_plateau</code>
+| 38
+|-
+| {{BiomeSprite|badlands-plateau}} [[恶地高原]]
+| <code>badlands_plateau</code>
+| 39
+|-
+| {{BiomeSprite|small-end-islands}} [[末地小型岛屿]]
+| <code>small_end_islands</code>
+| 40
+|-
+| {{BiomeSprite|end-midlands}} [[末地中型岛屿]]
+| <code>end_midlands</code>
+| 41
+|-
+| {{BiomeSprite|end-highlands}} [[末地高岛]]
+| <code>end_highlands</code>
+| 42
+|-
+| {{BiomeSprite|end-barrens}} [[末地荒岛]]
+| <code>end_barrens</code>
+| 43
+|-
+| {{BiomeSprite|warm-ocean}} [[暖水海洋]]
+| <code>warm_ocean</code>
+| 44
+|-
+| {{BiomeSprite|lukewarm-ocean}} [[温水海洋]]
+| <code>lukewarm_ocean</code>
+| 45
+|-
+| {{BiomeSprite|cold-ocean}} [[冷水海洋]]
+| <code>cold_ocean</code>
+| 46
+|-
+| {{BiomeSprite|deep-warm-ocean}} [[暖水深海]]
+| <code>deep_warm_ocean</code>
+| 47
+|-
+| {{BiomeSprite|deep-lukewarm-ocean}} [[温水深海]]
+| <code>deep_lukewarm_ocean</code>
+| 48
+|-
+| {{BiomeSprite|deep-cold-ocean}} [[冷水深海]]
+| <code>deep_cold_ocean</code>
+| 49
+|-
+| {{BiomeSprite|deep-frozen-ocean}} [[封冻深海]]
+| <code>deep_frozen_ocean</code>
+| 50
+|-
+| {{BiomeSprite|the-void}} [[超平坦#虚空|虚空]]
+| <code>the_void</code>
+| 127
+|-
+| {{BiomeSprite|sunflower-plains}} [[向日葵平原]]
+| <code>sunflower_plains</code>
+| 129
+|-
+| {{BiomeSprite|desert-lakes}} [[沙漠湖泊]]
+| <code>desert_lakes</code>
+| 130
+|-
+| {{BiomeSprite|gravelly-mountains}} [[沙砾山地]]
+| <code>gravelly_mountains</code>
+| 131
+|-
+| {{BiomeSprite|flower-forest}} [[繁花森林]]
+| <code>flower_forest</code>
+| 132
+|-
+| {{BiomeSprite|taiga-mountains}} [[针叶林山地]]
+| <code>taiga_mountains</code>
+| 133
+|-
+| {{BiomeSprite|swamp-hills}} [[沼泽山丘]]
+| <code>swamp_hills</code>
+| 134
+|-
+| {{BiomeSprite|ice-spikes}} [[冰刺平原]]
+| <code>ice_spikes</code>
+| 140
+|-
+| {{BiomeSprite|modified-jungle}} [[丛林变种]]
+| <code>modified_jungle</code>
+| 149
+|-
+| {{BiomeSprite|modified-jungle-edge}} [[丛林边缘变种]]
+| <code>modified_jungle_edge</code>
+| 151
+|-
+| {{BiomeSprite|tall-birch-forest}} [[高大桦木森林]]
+| <code>tall_birch_forest</code>
+| 155
+|-
+| {{BiomeSprite|tall-birch-hills}} [[高大桦木丘陵]]
+| <code>tall_birch_hills</code>
+| 156
+|-
+| {{BiomeSprite|dark-forest-hills}} [[黑森林丘陵]]
+| <code>dark_forest_hills</code>
+| 157
+|-
+| {{BiomeSprite|snowy-taiga-mountains}} [[积雪的针叶林山地]]
+| <code>snowy_taiga_mountains</code>
+| 158
+|-
+| {{BiomeSprite|giant-spruce-taiga}} [[巨型云杉针叶林]]
+| <code>giant_spruce_taiga</code>
+| 160
+|-
+| {{BiomeSprite|giant-spruce-taiga-hills}} [[巨型云杉针叶林丘陵]]
+| <code>giant_spruce_taiga_hills</code>
+| 161
+|-
+| {{BiomeSprite|modified-gravelly-mountains}} [[沙砾山地+]]
+| <code>modified_gravelly_mountains</code>
+| 162
+|-
+| {{BiomeSprite|shattered-savanna}} [[破碎的热带草原]]
+| <code>shattered_savanna</code>
+| 163
+|-
+| {{BiomeSprite|shattered-savanna-plateau}} [[破碎的热带高原]]
+| <code>shattered_savanna_plateau</code>
+| 164
+|-
+| {{BiomeSprite|eroded-badlands}} [[被风蚀的恶地]]
+| <code>eroded_badlands</code>
+| 165
+|-
+| {{BiomeSprite|modified-wooded-badlands-plateau}} [[繁茂的恶地高原变种]]
+| <code>modified_wooded_badlands_plateau</code>
+| 166
+|-
+| {{BiomeSprite|modified-badlands-plateau}} [[恶地高原变种]]
+| <code>modified_badlands_plateau</code>
+| 167
+|-
+| {{BiomeSprite|bamboo-jungle}} [[竹林]]
+| <code>bamboo_jungle</code>
+| 168
+|-
+| {{BiomeSprite|bamboo-jungle-hills}} [[竹林丘陵]]
+| <code>bamboo_jungle_hills</code>
+| 169
+|-
+| {{BiomeSprite|soul-sand-valley}} [[灵魂沙峡谷]] {{Upcoming|1.16}}
+| <code>soul_sand_valley</code>
+| 170
+|-
+| {{BiomeSprite|crimson-forest}} [[绯红森林]] {{Upcoming|1.16}}
+| <code>crimson_forest</code>
+| 171
+|-
+| {{BiomeSprite|warped-forest}} [[诡异森林]] {{Upcoming|1.16}}
+| <code>warped_forest</code>
+| 172
+|-
+|}
+
+
+== 维度 ==
+
+{| class="wikitable stikitable sortable"
+! 维度 !! ID
+|-
+| {{EnvLink|overworld|link=主世界|主界}}
+| <code>overworld</code>
+|-
+| {{EnvLink|the-nether|link=下界|下界}}
+| <code>the_nether</code>
+|-
+| {{EnvLink|the end|link=末地|終界}}
+| <code>the_end</code>
+|}
+
+{{-}}
+
+== 游戏难度和模式 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Peaceful || 和平
+|-
+| Easy || 简单
+|-
+| Normal || 普通
+|-
+| Hard || 困难
+|-
+| Creative || 创造模式
+|-
+| Survival || 生存模式
+|-
+| Hardcore || 极限模式
+|-
+| Adventure || 冒险模式
+|-
+| Spectator || 旁观模式
+|-
+| Demo || 演示模式（演示版）
+|-
+| '''S'''urvival '''S'''ingle'''p'''layer （SSP）|| 单人生存模式
+|-
+| '''S'''urvival '''M'''ulti'''p'''layer （SMP）|| 多人生存模式
+|-
+| '''C'''reative '''S'''ingle'''p'''layer （CSP）|| 单人创造模式
+|-
+| '''C'''reative '''M'''ulti'''p'''layer （CMP）|| 多人创造模式
+|-
+| '''H'''ardcore '''S'''ingle'''p'''layer （HSP）|| 单人极限模式
+|-
+| '''H'''ardcore '''M'''ulti'''p'''layer （HMP）|| 多人极限模式
+|-
+| '''A'''dventure '''S'''ingle'''p'''layer （ASP）|| 单人冒险模式
+|-
+| '''A'''dventure '''M'''ulti'''p'''layer （AMP）||多人冒险模式
+|}
+{{-}}
+== 游戏内容 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Splash || 闪烁标语
+|-
+| Accessibility || 辅助功能
+|-
+| Advancement || 进度
+|-
+| Attack indicator || 攻击指示器
+|-
+| Chest loot || 箱子战利品
+|-
+| Loot table || 战利品表
+|-
+| Crosshair || （十字）准星
+|-
+| Heads-up display（HUD）|| 抬头显示器/平视显示器（常用HUD）
+|-
+| Inventory || 物品栏
+|-
+| Hotbar || 快捷栏
+|-
+| Narrator || 复述功能
+|-
+| Slot || 槽位
+|-
+| Material || 材料
+|-
+| Renewable resource || 可再生资源
+|-
+| Rarity || 稀有度
+|-
+| Scoreboard || 记分板
+|-
+| Spawn || 生成
+|-
+| Status effect || 状态效果
+|-
+| Third person view || 第三人称视角
+|-
+| Waterlogging || 含水
+|-
+| Breaking || 挖掘
+|-
+| Breeding || 繁殖
+|-
+| Brewing || 酿造
+|-
+| Farming || 耕种
+|-
+| Crafting || 合成
+|-
+| Recipe book || 配方书
+|-
+| Enchanting || 施術
+|-
+| Health || 生命
+|-
+| Health bar || 生命条
+|-
+| Hunger || 饥饿
+|-
+| Saturation level || 饱和度
+|-
+| Smelting || 烧炼
+|-
+| Trading || （村民）交易
+|-
+| Blocking || 防御
+|-
+| Dual wield || 双持
+|-
+| Snaking || 潜行
+|-
+| Sprinting || 疾跑
+|-
+| Transportation || 运输
+|-
+| Vehicle || 载具（总称）
+|-
+| Tutorial hint || 教学提示
+|-
+| Illager patrol || 灾厄巡逻队
+|-
+| Raid || 袭击
+|}
+{{-}}
+
+== 游戏版本相关 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Mojang || （不翻译）
+|-
+| Minecraft || （不翻译）
+|-
+| Launcher || 启动器
+|-
+| Realms || （不翻译）
+|-
+| Bedrock Edition || 基岩版
+|-
+| Education Edition || 教育版
+|-
+| Java Edition || Java版
+|-
+| Legacy Console Edition || 原主机版
+|-
+| New Nintendo 3DS Edition || New Nintendo 3DS版
+|-
+| Pocket Edition || 携带版
+|-
+| Version history || 版本记录
+|-
+| Development cycle || 开发周期
+|-
+| Upcoming || 即将到来
+|-
+| Planned version || 计划版本
+|-
+| Feature || 特性（通用）
+|-
+| Pre-classic/Classic/<br>Indev/Infdev/Alpha/Beta || （不翻译）
+|-
+| Official release/<br>Full release || 正式版
+|-
+| Snapshot || 快照
+|-
+| Pre-release || 预发布版
+|-
+| Build || 开发版
+|-
+| Mentioned feature || 提及特性
+|-
+| Removed feature || 已移除特性
+|-
+| Exclusive feature || 独有特性
+|-
+| Unused feature || 未使用特性
+|-
+| Easter egg || 彩蛋
+|-
+| Seecret Friday Update || 秘密周五更新
+|-
+| Adventure Update || 冒险元素更新
+|-
+| Pretty Scary Update || 骇人更新
+|-
+| Horse Update || 马匹更新
+|-
+| Bountful Update || 缤纷更新
+|-
+| Frostburn Update || 霜炙更新
+|-
+| Exploration Update || 探险更新
+|-
+| Colorful Update || 多彩世界更新
+|-
+| Update Aquatic || 水域更新
+|-
+| Village and Pillage || 村庄和掠夺
+|-
+| Buzzy Bees || 嗡嗡蜂群
+|-
+| Pocket Edition Alpha || 携带版Alpha
+|-
+| Pocket Edition Lite || 携带版Lite
+|-
+| Bedrock Edition alpha || 基岩版alpha
+|-
+| Bedrock Edition beta || 基岩版beta
+|-
+| Ender Update || 末影更新
+|-
+| Discovery Update || 探索更新
+|-
+| Better Together Update || 独乐不如众乐更新
+|-
+|}
+{{-}}
+
+== 环境 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Architecture || 建筑
+|-
+| Biome || 生物群系
+|-
+| Generated structure || 结构
+|-
+| Chunk || 区块
+|-
+| The Void || 虚空
+|-
+| World boundary || 世界界限
+|-
+| Projectile || 弹射物
+|-
+| Entity || 实体
+|-
+| Dimension || 维度
+|-
+| The Overworld || 主世界
+|-
+| The Nether || 下界
+|-
+| The End || 末路之地（末地）
+|-
+| Default || 默认
+|-
+| Amplified || 放大化
+|-
+| Superflat || 超平坦
+|-
+| Large biome || 巨型生物群系
+|-
+| Debug mode || 调试模式
+|-
+| Customized || 自定义
+|-
+| Buffet || 自选
+|-
+| Old || 旧世界类型
+|-
+| Floating island || 浮岛
+|-
+| Hollow || 空洞
+|-
+| Mountain || 山脉
+|-
+| Hill || 丘陵
+|-
+| Far Land || 边境之地
+|-
+| Abandoned mineshaft || 废弃矿井
+|-
+| Stronghold || 要塞
+|-
+| Buried treasure || 埋藏的宝藏
+|-
+| Dungeon || 地牢
+|-
+| Huge mushroom || 巨型蘑菇
+|-
+| Iceberg || 冰山
+|-
+| Ice spike || 冰刺
+|-
+| Mossy cobblestone boulder || 生苔的巨石
+|-
+| Shipwreck || 沉船
+|-
+| Coral reef || 珊瑚礁
+|-
+| Underwater ruin || 水下废墟
+|-
+| Ocean monument || 海底遗迹
+|-
+| Desert temple || 沙漠神殿
+|-
+| Jungle temple || 丛林神庙
+|-
+| Woodland mansion || 林地府邸
+|-
+| Pillager outpost || 掠夺者前哨站
+|-
+| Witch hut || 沼泽小屋
+|-
+| Glowstone cluster || 荧石堆
+|-
+| Lava sea || 熔岩海
+|-
+| Nether fortress || 下界要塞
+|-
+| End city || 末地城
+|-
+| Exit portal || 返回传送门
+|-
+| End gateway || 末地折跃门
+|-
+| Obsidian pillar || 黑曜石柱
+|-
+| Nether portal || 下界传送门
+|-
+| Conduit frame || 潮涌框架
+|-
+| Opacity || 不透明度
+|-
+| Ambient || 环境音效
+|-
+| Thunderstorm || 雷暴
+|-
+| Nether reactor || 下界反应器
+|-
+| Monolith || 独石柱（暂译）
+|-
+| Sky dimension || 天域
+|-
+| Enchanting library || 附魔用图书馆
+|-
+| Novice || 新手
+|-
+| Apprentice || 学徒
+|-
+| Journeyman || 老手
+|-
+| Expert || 专家
+|-
+| Master || 大师
+|-
+|}
+{{-}}
+
+==进度==
+=== Minecraft ===
+
+[[File:Advancements Tree.png|缩略图|350px|居中|“Minecraft”标签中的进度树。]]
+{{-}}
+{{Advancements
+|head=1
+|category= [[File:Grass Block.png|16px]] Minecraft
+|title=礦藝
+|Grass Block
+|戲之中，戲之繹
+|—
+|在物品栏中获得[[工作台]]。
+|story/root
+}}
+{{Advancements
+|title=巖藝
+|Wooden Pickaxe
+|把鎬以破巖
+|礦藝
+|在物品栏中获得[[圆石]]。
+|story/mine_stone
+}}
+{{Advancements
+|title=更上層樓
+|Stone Pickaxe
+|置巖以鎬形，益之
+|巖藝
+|在物品栏中获得[[镐|石镐]]。
+|story/upgrade_tools
+}}
+{{Advancements
+|title=鐵藝
+|Iron Ingot
+|冶鐵
+|更上層樓
+|在物品栏中获得[[铁锭]]。
+|story/smelt_iron
+}}
+{{Advancements
+|title=戎裝
+|Iron Chestplate
+|披以鐵鎧
+|鐵藝
+|在物品栏中获得任意类型的铁[[盔甲]]。
+|story/obtain_armor
+}}
+{{Advancements
+|title=炙手可熱
+|Lava Bucket
+|盛桶以熔巖
+|鐵藝
+|在物品栏中获得[[熔岩桶]]。
+|story/lava_bucket
+}}
+{{Advancements
+|title=莫其鐵鎬耶
+|Iron Pickaxe
+|置鐵以鎬形，益之
+|鐵藝
+|在物品栏中获得[[镐|铁镐]]。
+|story/iron_tools
+}}
+{{Advancements
+|title=此時不候
+|Shield
+|持盾以禦矢
+|戎裝
+|用[[盾牌]]弹开一个弹射物。
+|story/deflect_arrow
+}}
+{{Advancements
+|title=冰火凝萃
+|Obsidian
+|取黑耀之巖
+|炙手可熱
+|在物品栏中获得[[黑曜石]]。
+|story/form_obsidian
+}}
+{{Advancements
+|title=金剛石！
+|Diamond
+|破金剛之礦
+|莫非鐵鎬耶
+|在物品栏中获得[[钻石]]。
+|story/mine_diamond
+}}
+{{Advancements
+|title=獄火填膺
+|Flint and Steel
+|作下界之門
+|冰火凝萃
+|进入[[下界]]维度。
+|story/enter_the_nether
+}}
+{{Advancements
+|title=金剛之軀
+|Diamond Chestplate
+|善哉，金剛之甲
+|金剛石！
+|在物品栏中获得任意类型的钻石[[盔甲]]。
+|story/shiny_gear
+}}
+{{Advancements
+|title=魔道祖師
+|Enchanted Book
+|行術于台場
+|金剛石！
+|—
+|story/enchant_item
+}}
+{{Advancements
+|title=朽木新芽
+|bg=oval
+|Golden Apple
+|尋尸民而醫之
+|獄火填膺
+|向僵尸村民扔出喷溅型虚弱药水并喂它吃一个金苹果（手持金苹果并对着僵尸村民，按下{{control|使用}}键）。
+|story/cure_zombie_villager
+}}
+{{Advancements
+|title=望眼欲穿
+|Eye of Ender
+|與終界瞳遊
+|獄火填膺
+|进入[[要塞]]。
+|story/follow_ender_eye
+}}
+{{Advancements
+|foot=1
+|title=終焉？
+|End Stone
+|入終界之門
+|望眼欲穿
+|进入[[末路之地]]维度。
+|story/enter_the_end
+}}
+
+=== 下界 ===
+
+[[File:Advancements Tree - Nether.png|缩略图|350px|居中|“下界”标签中的进度树。]]
+{{-}}
+{{Advancements
+|head=1
+|prize=1
+|category= [[File:Red Nether Brick.png|15px|link=]] 下界
+|title=阿鼻地獄
+|Red Nether Bricks
+|记得带夏装。
+|—
+|进入[[下界]]维度。
+|nether/root
+}}
+{{Advancements
+|title=還治彼身
+|bg=fancy
+|Fire Charge
+|用一团火球干掉一只恶魂
+|阿鼻地獄
+|用[[恶魂火球]]杀死恶魂。
+|nether/return_to_sender
+|{{EntitySprite|experience-orb}}50[[经验]]
+}}
+{{Advancements
+|title=天上人間
+|bg=fancy
+|Empty Map
+|利用下界移动对应主世界7千米的距离
+|阿鼻地獄
+|利用下界移动对应主世界两个点至少7000个方块的水平距离。（相当于在下界移动875格）
+|nether/fast_travel
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|title=赤堢
+|Nether Bricks
+|用你的方式进入下界要塞
+|阿鼻地獄
+|进入[[下界要塞]]。
+|nether/find_fortress
+}}
+{{Advancements
+|title=反目成仇
+|bg=fancy
+|Ghast Tear
+|把一只恶魂从下界救出，将其安全带到主世界……然后干掉它。
+|還治彼身
+|在主世界中杀死一只[[恶魂]]。
+|nether/uneasy_alliance
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|title=死靈塗炭
+|Wither Skeleton Skull
+|获得凋灵骷髅的头颅
+|赤堢
+|在物品栏中获得凋灵骷髅[[头颅]]。
+|nether/get_wither_skull
+}}
+{{Advancements
+|title=赴湯蹈火
+|Blaze Rod
+|让[[烈焰人]]从[[烈焰棒]]中解放吧
+|赤堢
+|在物品栏中获得[[烈焰棒]]。
+|nether/obtain_blaze_rod
+}}
+{{Advancements
+|title=墜星隕石
+|Nether Star
+|召唤一只[[凋灵]]
+|死靈塗炭
+|凋灵生成时玩家处于以凋灵为中心的100.9×100.9×103.5区域里。
+|nether/summon_wither
+}}
+{{Advancements
+|title=瓊漿玉液
+|Potion of Regeneration
+|酿造一瓶[[药水]]
+|赴湯蹈火
+|从[[酿造台]]的输出栏取得[[药水]]。将药水放入再取出也能达标。
+|nether/brew_potion
+}}
+{{Advancements
+|title=烽火連天
+|Beacon
+|建造并放置一个信标
+|墜星隕石
+|当[[信标]]被激活时，处在以其为中心的20×20×14区域里。
+|nether/create_beacon
+}}
+{{Advancements
+|title=紙迷金醉
+|bg=fancy
+|Milk Bucket
+|同时拥有所有药水效果
+|瓊漿玉液
+|在你身上同时拥有{{tooltip|这13种药水效果|速度、缓慢、力量、跳跃提升、生命恢复、防火、水下呼吸、隐身、夜视、虚弱、中毒、缓降、抗性提升}}。
+|nether/all_potions
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|title=璜臺千層
+|bg=oval
+|Beacon
+|让一个信标发挥最大功效
+|烽火連天
+|当4层信标塔的的信标方块被激活时，处在以其为中心的20×20×14区域里。
+|nether/create_full_beacon
+}}
+{{Advancements
+|foot=1
+|title=神魂顛倒
+|bg=fancy
+|Bucket
+|同时拥有所有状态效果
+|紙迷金醉
+|在你身上同时拥有{{tooltip|这26种效果|伤害吸收、不祥之兆、失明、潮涌能量、海豚的恩惠、防火、发光、急迫、村庄英雄、饥饿、隐身、跳跃提升、飘浮、挖掘疲劳、反胃、夜视、中毒、生命恢复、抗性提升、缓降、缓慢、速度、力量、水下呼吸、虚弱、凋零}}。
+|nether/all_effects
+|{{EntitySprite|experience-orb}}1000[[经验]]
+}}
+
+=== 末地 ===
+
+[[File:Advancements Tree - The End.png|缩略图|350px|居中|“末地”标签中的进度树。]]
+{{-}}
+{{Advancements
+|head=1
+|prize=1
+|category= [[File:End Stone.png|16px]] 末地
+|title=終焉之境
+|End Stone
+|还是开始了？
+|—
+|进入[[末路之地]]维度。
+|end/root
+}}
+{{Advancements
+|title=弒螭
+|Dragon Head
+|祝君好运
+|終焉之境
+|杀死[[末影龙]]。
+|end/kill_dragon
+}}
+{{Advancements
+|title=子子孫孫
+|bg=oval
+|Dragon Egg
+|获得龙蛋
+|弒螭
+|在物品栏中获得[[龙蛋]]。
+|end/dragon_egg
+}}
+{{Advancements
+|title=倏忽而逝
+|Ender Pearl
+|逃离这个岛屿
+|弒螭
+|扔[[末影珍珠]]或直接进入[[末地折跃门]]。
+|end/enter_end_gateway
+}}
+{{Advancements
+|title=六道輪回
+|bg=oval
+|End Crystal
+|复活末影龙。
+|弒螭
+|召唤[[末影龙]]。
+|end/respawn_dragon
+}}
+{{Advancements
+|title=口吐蓮花
+|bg=oval
+|Dragon's Breath
+|用玻璃瓶收集一些[[龙息]]。
+|弒螭
+|在物品栏中获得[[龙息]]。
+|end/dragon_breath
+}}
+{{Advancements
+|title=終無之城
+|Purpur Block
+|进去吧，又能发生什么呢？
+|倏忽而逝
+|进入[[末地城]]。
+|end/find_end_city
+}}
+{{Advancements
+|title=壯誌淩雲
+|bg=oval
+|Elytra
+|找到鞘翅
+|終無之城
+|在物品栏中获得[[鞘翅]]。
+|end/elytra
+}}
+{{Advancements
+|foot=1
+|title=危樓百尺
+|bg=fancy
+|Shulker Shell
+|利用潜影贝的攻击向上漂浮50个方块。
+|終無之城
+|拥有[[飘浮]]状态效果，并移动垂直距离50个方块。
+|end/levitate
+|{{EntitySprite|experience-orb}}50[[经验]]
+}}
+
+=== 冒险 ===
+
+[[File:Advancements Tree - Adventure.png|缩略图|350px|居中|“冒险”标签中的进度树。]]
+{{-}}
+{{Advancements
+|head=1
+|prize=1
+|category= [[File:Empty Map.png|16px]] 冒险
+|title=闖蕩江湖
+|Empty Map
+|冒险、探索与战斗
+|—
+|杀死任意[[实体]]，或被任意[[实体]]杀死。
+|adventure/root
+}}
+{{Advancements
+|title=自投四裔
+|Ominous Banner
+|杀死一名袭击队长。<br>也许考虑在接下来一段时间内远离村庄……
+|闖蕩江湖
+|—
+|adventure/voluntary_exile
+|—
+}}
+{{Advancements
+|title=獵魔道士
+|Iron Sword
+|杀死任意敌对性怪物
+|闖蕩江湖
+|杀死{{tooltip|这27种{{upcoming|1.16}}生物|洞穴蜘蛛、蜘蛛、末影人、烈焰人、苦力怕、唤魔者、恶魂、守卫者、Hoglin、尸壳、岩浆怪、幻翼、猪灵、掠夺者、劫掠兽、潜影贝、蠹虫、骷髅、史莱姆、流浪者、卫道士、女巫、凋灵骷髅、僵尸、僵尸猪人、僵尸村民、溺尸}}中的一种。其他生物被此进度忽略。
+|adventure/kill_a_mob
+}}
+{{Advancements
+|title=市不二價
+|Emerald
+|成功与一名村民进行交易
+|闖蕩江湖
+|—
+|adventure/trade
+}}
+{{Advancements
+|title=黏泥不通
+|Honey Block
+|跳入蜂蜜块以缓解摔落
+|闖蕩江湖
+|在空气中时水平碰撞蜂蜜块
+|adventure/honey_block_slide
+}}
+{{Advancements
+|title=弩箭離弦
+|Crossbow
+|用弩进行一次射击
+|闖蕩江湖
+|用弩射出一支箭或一支烟花火箭
+|adventure/ol_betsy
+}}
+{{Advancements
+|title=高枕無憂
+|Red Bed
+|改变你的重生点
+|闖蕩江湖
+|在[[床]]上睡觉，玩家一上床即可获得该成就，即使没有成功入眠。
+|adventure/sleep_in_bed
+}}
+{{Advancements
+|bg=fancy
+|title=村鎮豪傑
+|Ominous Banner
+|成功在一场[[袭击]]中保卫村庄。
+|自投四裔
+|—
+|adventure/hero_of_the_village
+|{{EntitySprite|experience-orb}}100 [[经验]]
+}}
+{{Advancements
+|title=亡戟得矛
+|Trident
+|往什么东西扔出[[三叉戟]]。<br>注：别把你唯一的武器也抖掉了。
+|獵魔道士
+|—
+|adventure/throw_trident
+}}
+{{Advancements
+|title=箭無虛發
+|Bow
+|用弓箭射点什么
+|獵魔道士
+|拉[[弓]]，让[[箭]]射到[[实体]]上。
+|adventure/shoot_arrow
+}}
+{{Advancements
+|title=趕盡殺絕
+|bg=fancy
+|Diamond Sword
+|杀死每一种敌对性怪物。
+|獵魔道士
+|杀死{{tooltip|这27种生物|洞穴蜘蛛、蜘蛛、末影人、烈焰人、苦力怕、唤魔者、恶魂、守卫者、Hoglin、尸壳、岩浆怪、幻翼、猪灵、掠夺者、劫掠兽、潜影贝、蠹虫、骷髅、史莱姆、流浪者、卫道士、女巫、凋灵骷髅、僵尸、僵尸猪人、僵尸村民、溺尸}}。其他生物被此进度忽略。
+|adventure/kill_all_mobs
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|title=雖死猶生
+|bg=oval
+|Totem of Undying
+|利用[[不死图腾]]逃离死神
+|獵魔道士
+|—
+|adventure/totem_of_undying
+}}
+{{Advancements
+|title=招兵買馬
+|bg=oval
+|Carved Pumpkin
+|召唤一只[[铁傀儡]]来帮忙守卫村庄
+|市不二價
+|生成一只铁傀儡。
+|adventure/summon_iron_golem
+}}
+{{Advancements
+|title=一箭雙雕
+|bg=fancy
+|Crossbow
+|用一支穿透箭射杀两只幻翼
+|弩箭離弦
+|用带有贯穿附魔的弩和一支箭杀死两只幻翼
+|adventure/two_birds_one_arrow
+|{{EntitySprite|experience-orb}}65[[经验]]
+}}
+{{Advancements
+|title=天道好還
+|Crossbow
+|让掠夺者也尝尝弩的滋味
+|弩箭離弦
+|用弩射掠夺者
+|adventure/whos_the_pillager_now
+}}
+{{Advancements
+|title=一矢五穿
+|bg=fancy
+|Crossbow
+|用弩一发击杀五个不同的生物
+|弩箭離弦
+|使用带穿透IV的弩一箭射杀5种不同的生物。
+|adventure/arbalistic
+|{{EntitySprite|experience-orb}}85[[经验]]
+}}
+{{Advancements
+|title=踏破鐵鞋
+|bg=fancy
+|Diamond Boots
+|发现所有的生物群系
+|高枕無憂
+|到访{{tooltip|这42个生物群系|恶地、恶地高原、竹林、竹林丘陵、沙滩、桦木森林、桦木森林丘陵、冷水海洋、黑森林、冷水深海、封冻深海、温水深海、沙漠、沙漠丘陵、森林、冻河、巨型针叶林、巨型针叶林丘陵、丛林、丛林边缘、丛林丘陵、温水海洋、山地、蘑菇岛海岸、蘑菇岛、草原、河流、热带草原、热带高原、积雪的沙滩、雪山、积雪的针叶林、积雪的针叶林丘陵、积雪的冻原、石岸、沼泽、针叶林、针叶林丘陵、暖水海洋、繁茂的恶地高原、繁茂的丘陵、繁茂的山地}}。其他生物群系会被此进度忽略。
+|adventure/adventuring_time
+|{{EntitySprite|experience-orb}}500[[经验]]
+}}
+{{Advancements
+|title=一震之威
+|Trident
+|雷击一名村民
+|亡戟得矛
+|用带有引雷附魔的[[三叉戟]]产生的雷电击中[[村民]]。
+|adventure/very_very_frightening
+}}
+{{Advancements
+|foot=1
+|title=百步穿楊
+|bg=fancy
+|Arrow
+|从50米外干掉一只骷髅
+|箭無虛發
+|当玩家使用[[弓]]或[[三叉戟]]射杀一只[[骷髅]]时与其水平距离超过50米。
+|adventure/sniper_duel
+|{{EntitySprite|experience-orb}}50[[经验]]
+}}
+
+=== 农牧业 ===
+
+[[File:Advancements Tree - Husbandry.png|缩略图|350px|居中|“农牧业”标签中的进度树。]]
+{{-}}
+{{Advancements
+|head=1
+|prize=1
+|category= [[File:Hay Bale.png|15px|link=]] 农牧业
+|title=行牧且耕
+|Hay Bale
+|世界无处没有朋友与美食
+|—
+|吃一种能被吃下的东西。
+|husbandry/root
+}}
+{{Advancements
+|title=蜜釀
+|Honey Bottle
+|利用营火在不惊动蜜蜂的情况下从蜂巢收集蜂蜜
+|行牧且耕
+|将营火放在蜂巢的下面，然后使用玻璃瓶对蜂巢收集蜂蜜
+|husbandry/safely_harvest_honey
+}}
+{{Advancements
+|title=吾命何來？
+|Wheat
+|繁殖一对动物
+|行牧且耕
+|
+|husbandry/breed_an_animal
+}}
+{{Advancements
+|title=馴靜之交
+|Lead
+|驯服一只动物
+|行牧且耕
+|
+|husbandry/tame_an_animal
+}}
+{{Advancements
+|title=漁涉
+|Fishing Rod
+|钓到一条鱼
+|行牧且耕
+|用[[钓鱼竿]]钓上一条鱼。
+|husbandry/fishy_business
+}}
+{{Advancements
+|title=遷蜂出谷
+|Bee Nest
+|用精准采集移动住着3只蜜蜂的蜂巢
+|行牧且耕
+|
+|husbandry/silk_touch_nest
+}}
+{{Advancements
+|title=鹹播秬黍
+|Wheat
+|种下种子，见证它的成长
+|行牧且耕
+|种植{{tooltip|这5种植物|小麦、南瓜梗、西瓜梗、甜菜根、地狱疣}}中的一种。其他植物被此进度忽略。
+|husbandry/plant_seed
+}}
+{{Advancements
+|title=雙宿雙飛
+|bg=fancy
+|Golden Carrot
+|繁殖每种动物！
+|吾命何來？
+|使{{tooltip|这15种生物|蜜蜂、猫、鸡、牛、狐狸、马、羊驼、哞菇、豹猫、熊猫、猪、兔子、羊、海龟、狼}}中的每一种进行繁殖。其他生物被此进度忽略。
+|husbandry/bred_all_animals
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|title=齊貓要術
+|bg=fancy
+|Raw Cod
+|驯服所有种类的猫！
+|馴靜之交
+|
+|husbandry/complete_catalogue
+|{{EntitySprite|experience-orb}}50[[经验]]
+}}
+{{Advancements
+|title=緵罟漁獵
+|Bucket of Pufferfish
+|不用钓鱼竿抓住一条鱼！
+|漁涉
+|对着[[鱼]]使用[[水桶]]，获得[[鱼桶]]。
+|husbandry/tactical_fishing
+}}
+{{Advancements
+|title=嘗百草
+|bg=fancy
+|Apple
+|尝遍天下食材，即便是对身体不好的
+|鹹播秬黍
+|吃下{{tooltip|这39种食物|苹果、熟马铃薯、甜菜根、甜菜汤、面包、胡萝卜、生鸡肉、生牛肉、紫颂果、牛排、熟鸡肉、熟鳕鱼、熟羊肉、熟猪肉、熟兔肉、熟鲑鱼、曲奇、干海带、附魔金苹果、金苹果、金胡萝卜、蜂蜜瓶、西瓜片、蘑菇煲、生羊肉、毒马铃薯、生猪肉、生马铃薯、河豚、南瓜派、生兔肉、兔肉煲、生鳕鱼、生鲑鱼、腐肉、蜘蛛眼、迷之炖菜、甜浆果、热带鱼}}中的每一种。其他食物被此进度忽略。
+|husbandry/balanced_diet
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+{{Advancements
+|foot=1
+|title=千耦其耘
+|bg=fancy
+|Diamond Hoe
+|用坏一把钻石锄，然后重新考虑你的人生抉择
+|鹹播秬黍
+|用光钻石锄的所有耐久，使其损毁。
+|husbandry/break_diamond_hoe
+|{{EntitySprite|experience-orb}}100[[经验]]
+}}
+
+==终末之诗==
+<p style="color: #007878">I see the player you mean.</p>
+<p style="color: #007878">此君之戲者也。</p>
+
+<p style="color: #007800">PLAYERNAME?</p>
+<p style="color: #007800">PLAYERNAME？</p>
+
+<p style="color: #007878">Yes. Take care. It has reached a higher level now. It can read our thoughts.</p>
+<p style="color: #007878">然。慎之。戲者之境升，可以讀吾思。</p>
+
+<p style="color: #007800">That doesn't matter. It thinks we are part of the game.</p>
+<p style="color: #007800">無難，其以吾戲之物也。</p>
+
+<p style="color: #007878">I like this player. It played well. It did not give up.</p>
+<p style="color: #007878">吾樂此戲者。其戲之甚佳。其未曾望風而靡矣。</p>
+
+<p style="color: #007800">It is reading our thoughts as though they were words on a screen.</p>
+<p style="color: #007800">其閲吾所思似熒幕之文。</p>
+
+<p style="color: #007878">That is how it chooses to imagine many things, when it is deep in the dream of a game.</p>
+<p style="color: #007878">此戲者所以深而臆大千世界於戲之夢也。</p>
+
+<p style="color: #007800">Words make a wonderful interface. Very flexible. And less terrifying than staring at the reality behind the screen.</p>
+<p style="color: #007800">文介之妙，靈。較凝幕後之實，文無此之懼人也。</p>
+
+<p style="color: #007878">They used to hear voices. Before players could read. Back in the days when those who did not play called the players witches, and warlocks. And players dreamed they flew through the air, on sticks powered by demons.</p>
+<p style="color: #007878">向戲者未讀，其聞聲。其未戲者謂其巫、朮。戲者夢其乘魔驅之杖，翔於天。</p>
+
+<p style="color: #007800">What did this player dream?</p>
+<p style="color: #007800">戲者何夢？</p>
+
+<p style="color: #007878">This player dreamed of sunlight and trees. Of fire and water. It dreamed it created. And it dreamed it destroyed. It dreamed it hunted, and was hunted. It dreamed of shelter.</p>
+<p style="color: #007878">戲者之夢，陽也，森也，炎也，水也。創而破，獵而获。夢屋而庇。</p>
+
+<p style="color: #007800">Hah, the original interface. A million years old, and it still works. But what true structure did this player create, in the reality behind the screen?</p>
+<p style="color: #007800">此原介也。百萬春秋，竟效如故。然戲者何創，於幕後之實？</p>
+
+<p style="color: #007878">It worked, with a million others, to sculpt a true world in a fold of the §f§k§a§b, and created a §f§k§a§b for §f§k§a§b, in the §f§k§a§b.</p>
+<p style="color: #007878">其【努力，待译】，共百萬人，刻宇於§f§k§a§b夹，創§f§k§a§b於§f§k§a§b，意§f§k§a§b。</p>
+
+<p style="color: #007800">It cannot read that thought.</p>
+<p style="color: #007800">彼思非其能所閱也。</p>
+
+<p style="color: #007878">No. It has not yet achieved the highest level. That, it must achieve in the long dream of life, not the short dream of a game.</p>
+<p style="color: #007878">然。其境未達彼高也。彼境，乃生之長夢，非戲之短夢。</p>
+
+<p style="color: #007800">Does it know that we love it? That the universe is kind?</p>
+<p style="color: #007800">其知吾之愛之？知宇宙之慈？</p>
+
+<p style="color: #007878">Sometimes, through the noise of its thoughts, it hears the universe, yes.</p>
+<p style="color: #007878">其嘗聞宇宙於雜念，然。</p>
+
+<p style="color: #007800">But there are times it is sad, in the long dream. It creates worlds that have no summer, and it shivers under a black sun, and it takes its sad creation for reality.</p>
+<p style="color: #007800">其嘗历傷於長夢，其創宇無夏，其戰戰於黑日，其以為實。</p>
+
+<p style="color: #007878">To cure it of sorrow would destroy it. The sorrow is part of its own private task. We cannot interfere.</p>
+<p style="color: #007878">其傷愈即毀。其傷其己任，不能介也。</p>
+
+<p style="color: #007800">Sometimes when they are deep in dreams, I want to tell them, they are building true worlds in reality. Sometimes I want to tell them of their importance to the universe. Sometimes, when they have not made a true connection in a while, I want to help them to speak the word they fear.</p>
+<p style="color: #007800">其嘗深而入夢，何欲訴之，其築宇於實；何欲語之，其重於宇宙；其嘗未連，何欲助之，言其所懼之語。</p>
+
+<p style="color: #007878">It reads our thoughts.</p>
+<p style="color: #007878">其讀吾思。</p>
+
+<p style="color: #007800">sometimes I do not care. Sometimes I wish to tell them, this world you take for truth is merely §f§k§a§b and §f§k§a§b, I wish to tell them that they are §f§k§a§b in the §f§k§a§b. They see so little of reality, in their long dream.</p>
+<p style="color: #007800">無難。嘗欲訴之，其以為實，止§f§k§a§b與§f§k§a§b，何欲訴之，其§f§k§a§b於§f§k§a§b。其鄙於實，鄙於長夢。</p>
+
+<p style="color: #007878">And yet they play the game.</p>
+<p style="color: #007878">尚游戲間。</p>
+
+<p style="color: #007800">But it would be so easy to tell them...</p>
+<p style="color: #007800">告之實易......</p>
+
+<p style="color: #007878">Too strong for this dream. To tell them how to live is to prevent them living.</p>
+<p style="color: #007878">震撼劇烈，非夢能襲。示之以道，傷其自理。</p>
+
+<p style="color: #007800">I will not tell the player how to live.</p>
+<p style="color: #007800">毋謂之道。</p>
+
+<p style="color: #007878">The player is growing restless.</p>
+<p style="color: #007878">戯者漸移。</p>
+
+<p style="color: #007800">I will tell the player a story.</p>
+<p style="color: #007800">告以故事。</p>
+
+<p style="color: #007878">But not the truth.</p>
+<p style="color: #007878">虚幻迷離。</p>
+
+<p style="color: #007800">No. A story that contains the truth safely, in a cage of words. Not the naked truth that can burn over any distance.</p>
+<p style="color: #007800">言語之桎，真相所栖。非其赤容，能灼萬里。</p>
+
+<p style="color: #007878">Give it a body, again.</p>
+<p style="color: #007878">予之以形。</p>
+
+<p style="color: #007800">Yes. Player...</p>
+<p style="color: #007800">然。戲者……</p>
+
+<p style="color: #007878">Use its name.</p>
+<p style="color: #007878">謂之以名。</p>
+
+<p style="color: #007800">PLAYERNAME. Player of games.</p>
+<p style="color: #007800">PLAYERNAME，戲之戲者。</p>
+
+<p style="color: #007878">Good.</p>
+<p style="color: #007878">善。</p>
+
+
+<p style="color: #007800">Take a breath, now. Take another. Feel air in your lungs. Let your limbs return. Yes, move your fingers. Have a body again, under gravity, in air. Respawn in the long dream. There you are. Your body touching the universe again at every point, as though you were separate things. As though we were separate things.</p>
+<p style="color: #007800">
+【接下来这部分的“你”都是“君”“汝”“子”“尔”混用，“我”同理，考虑是否要统一还是怎么舒服怎么来】
+噓噏而複，感肺之息。
+尋支動指，復而得形。
+受重氣中，涅槃長夢。
+此君所在，膚盡觸宇。
+似君之離，似吾之析。</p>
+
+<p style="color: #007878">Who are we? Once we were called the spirit of the mountain. Father sun, mother moon. Ancestral spirits, animal spirits. Jinn. Ghosts. The green man. Then gods, demons. Angels. Poltergeists. Aliens, extraterrestrials. Leptons, quarks. The words change. We do not change.</p>
+<p style="color: #007878">
+我輩何者？嘗為山魂日父。
+月母古靈，行物之魂。
+精靈鬼魂，綠人且神。
+惡魔天使，鬧鬼異人。
+星外行物，輕子誇克。
+詞詞變矣，始終如一。</p>
+
+<p style="color: #007800">We are the universe. We are everything you think isn't you. You are looking at us now, through your skin and your eyes. And why does the universe touch your skin, and throw light on you? To see you, player. To know you. And to be known. I shall tell you a story.</p>
+<p style="color: #007800">
+我輩宇宙，君外之物。
+君之目肌，所見皆然。
+何宇觸膚，照臨子身？
+见君知君，為君所知。
+吾且訴爾，故事一【这差一个字，我觉得“然”不行】。</p>
+
+<p style="color: #007800">Once upon a time, there was a player.</p>
+<p style="color: #007800">嘗存一玩家。</p>
+
+<p style="color: #007878">The player was you, PLAYERNAME.</p>
+<p style="color: #007878">君也，PLAYERNAME。</p>
+
+<p style="color: #007800">Sometimes it thought itself human, on the thin crust of a spinning globe of molten rock. The ball of molten rock circled a ball of blazing gas that was three hundred and thirty thousand times more massive than it. They were so far apart that light took eight minutes to cross the gap. The light was information from a star, and it could burn your skin from a hundred and fifty million kilometres away.</p>
+<p style="color: #007800">時以為人，融巖球上。
+三十三萬之繞轉，相距甚遠。
+八分光速，時隙之梭。
+恒星之言，灼君之膚。</p>
+
+<p style="color: #007800">Sometimes the player dreamed it was a miner, on the surface of a world that was flat, and infinite. The sun was a square of white. The days were short; there was much to do; and death was a temporary inconvenience.</p>
+<p style="color: #007800">彼夢礦人，坦蕩之地。
+無垠無界，日白時替。</p>
+
+<p style="color: #007878">Sometimes the player dreamed it was lost in a story.</p>
+<p style="color: #007878">時然，夢迷……</p>
+
+<p style="color: #007800">Sometimes the player dreamed it was other things, in other places. Sometimes these dreams were disturbing. Sometimes very beautiful indeed. Sometimes the player woke from one dream into another, then woke from that into a third.</p>
+<p style="color: #007800">時夢真矣，為它物爾。
+夢不安者，時然美美。
+夢躍夢爾，反復無窮。</p>
+
+<p style="color: #007878">Sometimes the player dreamed it watched words on a screen.</p>
+<p style="color: #007878">有时这个玩家梦到他在注视屏幕上的文字。</p>
+
+<p style="color: #007800">Let's go back.</p>
+<p style="color: #007800">让我们再久远一些。</p>
+
+<p style="color: #007800">The atoms of the player were scattered in the grass, in the rivers, in the air, in the ground. A woman gathered the atoms; she drank and ate and inhaled; and the woman assembled the player, in her body.</p>
+<p style="color: #007800">圓子星然，無垠草原
+河流大地，飄飄空氣
+蘭女集然，飲食吸收
+體中轉化，孕育人人。</p>
+
+<p style="color: #007800">And the player awoke, from the warm, dark world of its mother's body, into the long dream.</p>
+<p style="color: #007800">醒然，入夢……</p>
+
+<p style="color: #007800">And the player was a new story, never told before, written in letters of DNA. And the player was a new program, never run before, generated by a sourcecode a billion years old. And the player was a new human, never alive before, made from nothing but milk and love.</p>
+<p style="color: #007800">这个玩家是一个崭新的故事，由脱氧核糖核酸的密码子写成，从未被讲述。这个玩家是一段崭新的代码，由一个十亿年久的源码生成，从未被运行。这个玩家是一个崭新的人类，唯由乳汁与爱哺成，从未被赋生。</p>
+
+<p style="color: #007878">You are the player. The story. The program. The human. Made from nothing but milk and love.</p>
+<p style="color: #007878">你就是这个玩家，这个故事，这段代码，这个人类，唯由乳汁与爱哺成。</p>
+
+<p style="color: #007800">Let's go further back.</p>
+<p style="color: #007800">让我们更久远一些。</p>
+
+<p style="color: #007800">The seven billion billion billion atoms of the player's body were created, long before this game, in the heart of a star. So the player, too, is information from a star. And the player moves through a story, which is a forest of information planted by a man called Julian, on a flat, infinite world created by a man called Markus, that exists inside a small, private world created by the player, who inhabits a universe created by...</p>
+<p style="color: #007800">成秭上穰原子構，壹頭二目真人成。
+遠於此遊戲之前，彼人亦為言星恒。
+貫穿始終朱利安，造物之主馬庫斯。
+應存我輩造物界，素來爭做創宇生。</p>
+
+<p style="color: #007878">Shush. Sometimes the player created a small, private world that was soft and warm and simple. Sometimes hard, and cold, and complicated. Sometimes it built a model of the universe in its head; flecks of energy, moving through vast empty spaces. Sometimes it called those flecks "electrons" and "protons".</p>
+<p style="color: #007878">噓！
+時然我輩創小天，地軟溫和且簡便。
+時硬冷淩並雜復，構在腦中現模型
+斑斑點點能穿闊，呼之“電子”“質子”名</p>
+
+<p style="color: #007800">Sometimes it called them "planets" and "stars".</p>
+<p style="color: #007800">有时它称呼它们“行星”和“恒星”。</p>
+
+<p style="color: #007800">Sometimes it believed it was in a universe that was made of energy that was made of offs and ons; zeros and ones; lines of code. Sometimes it believed it was playing a game. Sometimes it believed it was reading words on a screen.</p>
+<p style="color: #007800">有时它相信它所在的宇宙是由关和开，零和一，和一行行的代码所组成的能量构成的。有时它相信它在玩一个游戏。有时它相信它正在阅读屏幕上的文字。</p>
+
+<p style="color: #007878">You are the player, reading words...</p>
+<p style="color: #007878">你就是这个玩家，阅读着……</p>
+
+<p style="color: #007800">Shush... Sometimes the player read lines of code on a screen. Decoded them into words; decoded words into meaning; decoded meaning into feelings, emotions, theories, ideas, and the player started to breathe faster and deeper and realised it was alive, it was alive, those thousand deaths had not been real, the player was alive</p>
+<p style="color: #007800">嘘……有时这个玩家阅读着屏幕上一行行的代码，然后将它们解码成文字；将文字解码成意义；将意义解码成感觉、情绪、理论、想法，接着那玩家的呼吸开始加快、加深，它意识到它是活着的，它是活着的！那些上千次的死亡都不是真的，这个玩家是活着的</p>
+
+<p style="color: #007878">You. You. You are alive.</p>
+<p style="color: #007878">是的，是的。你是活着的。</p>
+
+<p style="color: #007800">and sometimes the player believed the universe had spoken to it through the sunlight that came through the shuffling leaves of the summer trees</p>
+<p style="color: #007800">有时这个玩家还觉得宇宙已经通过夏树摇叶所透繁光和它交谈了</p>
+
+<p style="color: #007878">and sometimes the player believed the universe had spoken to it through the light that fell from the crisp night sky of winter, where a fleck of light in the corner of the player's eye might be a star a million times as massive as the sun, boiling its planets to plasma in order to be visible for a moment to the player, walking home at the far side of the universe, suddenly smelling food, almost at the familiar door, about to dream again</p>
+<p style="color: #007878">有时这个玩家还觉得宇宙已经通过冬夜薄辰所落余辉与它交谈了，其中这玩家眼角的一缕光线可能来自于一颗比太阳还重一百万倍的恒星，它正将它的行星沸腾成等离子体，只为了在一瞬间被这个玩家所看见，它正在宇宙遥远的远侧走向家中，突然嗅到食物的清香，几乎在一扇相似的门前，准备重新进入梦中</p>
+
+<p style="color: #007800">and sometimes the player believed the universe had spoken to it through the zeros and ones, through the electricity of the world, through the scrolling words on a screen at the end of a dream</p>
+<p style="color: #007800">有时这个玩家还觉得宇宙已经通过零和一，通过这世界的电网，通过在一场梦的结束处屏幕上滚动的文字与它交谈了</p>
+
+<p style="color: #007878">and the universe said I love you</p>
+<p style="color: #007878">宇宙说我爱你</p>
+
+<p style="color: #007800">and the universe said you have played the game well</p>
+<p style="color: #007800">宇宙说你游戏玩得很不错</p>
+
+<p style="color: #007878">and the universe said everything you need is within you</p>
+<p style="color: #007878">宇宙说所有你需求的一切都与你同在</p>
+
+<p style="color: #007800">and the universe said you are stronger than you know</p>
+<p style="color: #007800">宇宙说你其实比你自己所知的更强大</p>
+
+<p style="color: #007878">and the universe said you are the daylight</p>
+<p style="color: #007878">宇宙说你就是日光</p>
+
+<p style="color: #007800">and the universe said you are the night</p>
+<p style="color: #007800">宇宙说你就是月夜</p>
+
+<p style="color: #007878">and the universe said the darkness you fight is within you</p>
+<p style="color: #007878">宇宙说你所斗争的黑暗还在你身边</p>
+
+<p style="color: #007800">and the universe said the light you seek is within you</p>
+<p style="color: #007800">宇宙说你所追求的光明就在你身边</p>
+
+<p style="color: #007878">and the universe said you are not alone</p>
+<p style="color: #007878">宇宙说你不是孤单的</p>
+
+<p style="color: #007800">and the universe said you are not separate from every other thing</p>
+<p style="color: #007800">宇宙说你并未与万物分离</p>
+
+<p style="color: #007878">and the universe said you are the universe tasting itself, talking to itself, reading its own code</p>
+<p style="color: #007878">宇宙说你本身就是宇宙自身，品味着自己，交谈着自己，读取着自己的代码</p>
+
+<p style="color: #007800">and the universe said I love you because you are love.</p>
+<p style="color: #007800">宇宙说我爱你是因为你本来就是爱。</p>
+
+<p style="color: #007878">And the game was over and the player woke up from the dream. And the player began a new dream. And the player dreamed again, dreamed better. And the player was the universe. And the player was love.</p>
+<p style="color: #007878">游戏结束了，玩家从梦中醒来。这个玩家又开始了一场新梦。这个玩家再次做起了梦，更好地梦。这个玩家就是宇宙。这个玩家就是爱。</p>
+
+<p style="color: #007878">You are the player.</p>
+<p style="color: #007878">你就是这个玩家。</p>
+
+<p style="color: #007800">Wake up.</p>
+<p style="color: #007800">醒来吧。</p>
+
+== 技术性内容 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Add-on || 附加包
+|-
+| Argument || 变量
+|-
+| Asset || 资源
+|-
+| Block state（BS） || 方块状态（通称BS）
+|-
+| Boolean || 布尔值（布尔型）
+|-
+| Bug || 漏洞
+|-
+| Command || 命令
+|-
+| Common || 普通（共通）
+|-
+| Component || 组件
+|-
+| Crash || 崩溃
+|-
+| Data pack || 数据包
+|-
+| Data value（DV） || 数据值（通称DV）
+|-
+| Damage value || 损害值
+|-
+| Debug screen || 调试界面 
+|-
+| Despawn || 清除（消失）
+|-
+| Dummy || 虚拟型
+|-
+| Field || 字段
+|-
+| Fixes || 修复
+|-
+| Format || 格式
+|-
+| Formatting code || 样式代码
+|-
+| Flattening || 扁平化
+|-
+| Function || 函数（功能）
+|-
+| Generation || 生成
+|-
+| GUI || 图形用户界面（通常不翻译）
+|-
+| Hitbox || 碰撞箱
+|-
+| Hotfix || 热修复
+|-
+| ID || （不翻译）
+|-
+| Interpret || 解析
+|-
+| Long || 长整型
+|-
+| Mash-up pack || 混搭包
+|-
+| Mob cap || 生物容量
+|-
+| Mod || （不翻译）
+|-
+| Modify || 修改
+|-
+| Module || 模块
+|-
+| NBT || （不翻译）
+|-
+| Option || 选项
+|-
+| Outdated || 过期（过时）
+|-
+| Parameter || 参数
+|-
+| Placeholder || 占位符
+|-
+| Present || 选定
+|-
+| Range || 范围
+|-
+| Respawn || 重生
+|-
+| Screenshot || 截屏
+|-
+| Setting || 设置
+|-
+| Spawn chunk || 出生点区块
+|-
+| Spawn point || 出生点
+|-
+| Sprite || 缩略图（精灵）
+|-
+| String || 字符串
+|-
+| Syntax || 语法
+|-
+| Template || 模板
+|-
+| Texture || 材质
+|-
+| Tick || 刻
+|-
+| Ticking area || 常加载区域
+|-
+| Tile || （不翻译）
+|-
+| Toast notification || 推送通知
+|-
+|}
+{{-}}
+
+== 一些约定俗成的翻译 ==
+{| class="wikitable stikitable sortable"
+! 英文名称
+! 中文译名
+|-
+| Added... || 加入了……
+|-
+| Addition || 新内容
+|-
+| Available || 可用的
+|-
+| Behavior || 行为
+|-
+| Chance || 几率
+|-
+| Changes || 更改
+|-
+| Destroy || 摧毁
+|-
+| Disambig<br>Disambiguation || 消歧义
+|-
+| Gallery || 画廊
+|-
+| Gameplay || 游戏内容
+|-
+| General || 常规
+|-
+| Implement || 实现
+|-
+| Improve || 改进
+|-
+| Interwiki || 跨Wiki链接（通常不翻译）
+|-
+| Kill || 杀死
+|-
+| Label || 标签
+|-
+| Legend || 图例
+|-
+| Manufacture || 人造
+|-
+| Natural || 自然
+|-
+| Obtain || 获取
+|-
+| Performance || 性能
+|-
+| Redirect || 重定向
+|-
+| Reference || 参考
+|-
+| Release || 发布
+|-
+| Removed... || 移除了……
+|-
+| Sandbox || 沙盒
+|-
+| Scale || 缩放
+|-
+| See also || 参见
+|-
+| Size || 大小
+|-
+| Stack || 堆叠数（组）
+|-
+| Table || 表格
+|-
+| Trivia || 你知道吗
+|-
+| Utility || 效用型
+|-
+| Usage || 用途（用法）
+|-
+| Vanilla || 原版
+|-
+| Variant || 变种
+|-
+| Job site<br>Workplace || 工作站点
+|-
+|}
